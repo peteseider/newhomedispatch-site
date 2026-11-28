@@ -1,9 +1,9 @@
 {
   "schema": "nhd-renewal-ledger-v1",
   "metric": "Deadline offers that renew, persist past expiry, or extend (observed behavior, not intent)",
-  "lastUpdated": "2026-11-28T14:02:43.838Z",
-  "runKey": "2026-11-28-AM",
-  "observationRuns": 268,
+  "lastUpdated": "2026-11-28T18:26:46.758Z",
+  "runKey": "2026-11-28-PM",
+  "observationRuns": 269,
   "currentlyExpiredButDisplayed": [
     {
       "id": "inc220",
@@ -131,7 +131,7 @@
     },
     "del-webb": {
       "deadlineExtensions": 0,
-      "expiredButDisplayedObservations": 249,
+      "expiredButDisplayedObservations": 250,
       "deadlinesSet": 0,
       "offersTracked": 7
     },
@@ -149,7 +149,7 @@
     },
     "terrata-homes": {
       "deadlineExtensions": 1,
-      "expiredButDisplayedObservations": 154,
+      "expiredButDisplayedObservations": 155,
       "deadlinesSet": 0,
       "offersTracked": 3
     },
