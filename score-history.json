@@ -3445,8 +3445,22 @@
         "stringFree": 22,
         "deadline": 83
       }
+    },
+    {
+      "t": "2026-11-30T08:02:36-06:00",
+      "label": "Nov 30",
+      "slot": "AM",
+      "score": 66,
+      "band": "High",
+      "components": {
+        "incentive": 75,
+        "competition": 100,
+        "friction": 46,
+        "stringFree": 22,
+        "deadline": 83
+      }
     }
   ],
-  "lastUpdated": "2026-11-29T22:23:22-06:00",
-  "lastUpdatedLabel": "Nov 29, 2026 · 10:23 PM CT"
+  "lastUpdated": "2026-11-30T08:02:36-06:00",
+  "lastUpdatedLabel": "Nov 30, 2026 · 08:02 AM CT"
 }
