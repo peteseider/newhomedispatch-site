@@ -645,14 +645,14 @@
     },
     {
       "date": "2026-12-02",
-      "count30d": 243,
+      "count30d": 275,
       "priorYear30d": 202
     }
   ],
   "current": {
     "from": "2026-11-02",
     "to": "2026-12-02",
-    "count": 243
+    "count": 275
   },
   "priorYear": {
     "from": "2025-11-02",
