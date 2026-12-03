@@ -3529,8 +3529,22 @@
         "stringFree": 22,
         "deadline": 83
       }
+    },
+    {
+      "t": "2026-12-03T07:36:34-06:00",
+      "label": "Dec 3",
+      "slot": "AM",
+      "score": 66,
+      "band": "High",
+      "components": {
+        "incentive": 75,
+        "competition": 100,
+        "friction": 46,
+        "stringFree": 22,
+        "deadline": 83
+      }
     }
   ],
-  "lastUpdated": "2026-12-02T16:41:38-06:00",
-  "lastUpdatedLabel": "Dec 2, 2026 · 04:41 PM CT"
+  "lastUpdated": "2026-12-03T07:36:34-06:00",
+  "lastUpdatedLabel": "Dec 3, 2026 · 07:36 AM CT"
 }
