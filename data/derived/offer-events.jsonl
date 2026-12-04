@@ -991,3 +991,5 @@
 {"t":"2026-12-03T13:36:55.846Z","runKey":"2026-12-03-AM","type":"expired_but_displayed","id":"inc311","builder":"del-webb","community":"","expires":"06/28/25-07/31/2025"}
 {"t":"2026-12-03T20:15:26.345Z","runKey":"2026-12-03-PM","type":"expired_but_displayed","id":"inc220","builder":"terrata-homes","community":"","expires":"12/20/26"}
 {"t":"2026-12-03T20:15:26.345Z","runKey":"2026-12-03-PM","type":"expired_but_displayed","id":"inc311","builder":"del-webb","community":"","expires":"06/28/25-07/31/2025"}
+{"t":"2026-12-04T11:36:41.322Z","runKey":"2026-12-04-AM","type":"expired_but_displayed","id":"inc220","builder":"terrata-homes","community":"","expires":"12/20/26"}
+{"t":"2026-12-04T11:36:41.322Z","runKey":"2026-12-04-AM","type":"expired_but_displayed","id":"inc311","builder":"del-webb","community":"","expires":"06/28/25-07/31/2025"}
