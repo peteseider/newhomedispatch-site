@@ -1,7 +1,7 @@
 {
   "schema": "nhd-renewal-ledger-v1",
   "metric": "Deadline offers that renew, persist past expiry, or extend (observed behavior, not intent)",
-  "lastUpdated": "2026-12-08T06:30:52.877Z",
+  "lastUpdated": "2026-12-08T08:24:47.067Z",
   "runKey": "2026-12-08-AM",
   "observationRuns": 288,
   "currentlyExpiredButDisplayed": [
