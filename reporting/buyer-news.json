@@ -1,38 +1,37 @@
 {
- "updated": "2026-11-19",
+ "updated": "2026-12-09",
  "sectionTitle": "What changed beyond the sales office",
  "primary": {
-  "headline": "Foreclosure Looms for Georgetown Housing Project With Unfinished Homes (Rocking Wilco / Onx Homes)",
-  "publisher": "Austin American-Statesman",
-  "publishedAt": "2026-11-14",
-  "sourceUrl": "https://www.statesman.com/business/real-estate/article/georgetown-housing-project-foreclosure-22281464.php",
+  "headline": "Travis County Approves $6.8 Million in Turner's Crossing PID Bonds, With Lower Assessments Expected for Future Homeowners",
+  "publisher": "My Neighborhood News",
+  "publishedAt": "2026-11-27",
+  "sourceUrl": "https://myneighborhoodnews.com/travis-county-approves-6-8-million-in-turner-s-crossing-pid-bonds-with-lower-assessments-expected-for-future-homeowners",
   "geography": [
-   "Georgetown, TX",
-   "Williamson County",
-   "North Austin / Central Texas corridor"
+   "Austin, TX",
+   "Travis County",
+   "Turner's Crossing (PID Improvement Area No. 4)"
   ],
   "topics": [
-   "builder failure",
-   "construction halt",
-   "buyer trust",
-   "foreclosure",
-   "new-construction risk"
+   "PID bonds",
+   "assessment rate",
+   "infrastructure financing",
+   "buyer pocketbook",
+   "new-construction supply"
   ],
   "affectedAreas": [
-   "Georgetown",
-   "Williamson County new-construction corridor"
+   "Turner's Crossing"
   ],
-  "summary": "The planned 921-home Rocking Wilco subdivision in Georgetown, built by Onx Homes using a modular/tech-forward construction method, has sat with dozens of unfinished, abandoned homes since construction halted roughly nine months ago. The project is now headed to a foreclosure auction after no buyer stepped in to take over the site, per reporting corroborated by KXAN and KVUE.",
-  "buyerImplication": "A builder abandoning a subdivision mid-construction is one of the clearest new-construction buyer-trust failures this market has seen in 2026: buyers under contract or already closed in Rocking Wilco are now dealing with an unfinished, foreclosure-bound neighborhood, and the builder (Onx Homes) is not positioned to complete the work. It is a concrete illustration of why builder financial stability and track record matter as much as price or incentives.",
-  "buyerAction": "Before contracting with any builder -- especially a newer, smaller, or tech-forward entrant -- check how long they have operated in the Austin market, whether they have completed prior subdivisions start-to-finish, and whether their earnest money/deposit structure protects you if construction stalls. Ask directly about the builder's financial backing and request to see other completed communities in person, not just renderings.",
+  "summary": "The Travis County Development Authority approved, at its November 17 meeting, the issuance and sale of approximately $6.8 million in contract assessment revenue bonds for Turner's Crossing Improvement Area No. 4 -- a roughly 49-acre, 199-planned-single-family-home section of the Turner's Crossing PID, which is also an active Tri Pointe Homes community currently advertising incentives in this sweep. Pricing carried a reported true interest cost of about 6.35%, with bond closing planned for December 15, 2026. The county says the pricing is expected to reduce annual per-lot assessments by roughly $235-$260 versus September's earlier financing-schedule estimates, putting the revised estimated annual assessment at about $2,674 for certain 45-foot lots and $2,988 for certain 50-foot lots.",
+  "buyerImplication": "This is a concrete, dollar-specific example of what a Public Improvement District (PID) assessment actually costs a homeowner annually, in an active new-construction community (Turner's Crossing) that this sweep already tracks for builder incentives. PID assessments are a separate, multi-year obligation layered on top of the home price and standard property taxes -- the article is explicit that the lower figures are not a rebate or credit, just a revised (still real) annual bill. Builder-advertised rate buydowns and closing-cost credits at Turner's Crossing do not offset this separate PID obligation.",
+  "buyerAction": "Before buying any PID- or MUD-financed new-construction home, ask the builder or sales office for the actual current assessment roll and the specific per-lot annual PID/MUD assessment for the lot you are considering -- not just the city/county property tax rate. Estimates can and do change between a bond's initial pricing and its final sale (as this story shows), so get the number that applies to your specific lot, in writing, before signing.",
   "localityScore": 28,
-  "buyerImpactScore": 24,
-  "newConstructionScore": 20,
-  "recencyScore": 10,
-  "sourceQualityScore": 9,
-  "totalScore": 91,
-  "confidence": "High on the underlying story (Austin American-Statesman, corroborated by KXAN and KVUE). Exact publication date is approximate, placed in the week of 2026-11-10 to 2026-11-15; recommend a human spot-check.",
-  "reviewedAt": "2026-11-19",
+  "buyerImpactScore": 19,
+  "newConstructionScore": 19,
+  "recencyScore": 8,
+  "sourceQualityScore": 7,
+  "totalScore": 81,
+  "confidence": "High on the underlying story (My Neighborhood News, 2026-11-27). It reports a Travis County Development Authority vote on Nov. 17, 2026; bond closing is planned for Dec. 15, 2026. The article does not name the developer or state the per-lot total over the life of the bond.",
+  "reviewedAt": "2026-12-09",
   "status": "approved"
  },
  "secondary": []
