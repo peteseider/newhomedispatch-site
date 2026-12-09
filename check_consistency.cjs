@@ -39,21 +39,12 @@ const noBldrPage = inc.records.filter(r => !r.builderSlug || !fs.existsSync('bui
 ok('Every tracked community has a profile page', noCommPage.length === 0, [...new Set(noCommPage)].join(', '));
 ok('Every tracked builder has a profile page', noBldrPage.length === 0, [...new Set(noBldrPage)].join(', '));
 
-// 3. Dispatch median row matches the dataset
-function medianAt(i) {
-  const v = inc.records.map(r => (r.history[i] ? r.history[i].value : r.advertisedValue)).filter(x => x != null && !isNaN(x)).sort((a, b) => a - b); // fixed 2026-07-30: promos without a dollar value were counting as 0, dragging the computed median far below the real ~$20k figure the site actually publishes.
-  const m = Math.floor(v.length / 2);
-  return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2;
-}
-const n = inc.dates.length;
-const k = v => '$' + (Math.round(v / 100) / 10).toFixed(1).replace(/\.0$/, '') + 'k';
-const curK = k(medianAt(n - 1)), prevK = k(medianAt(n - 2));
-for (const f of ['weekly-dispatch-01-email.html', 'weekly-dispatch-01-email-safe.html', 'weekly-dispatch-01-email.txt']) {
-  const t = fs.readFileSync(f, 'utf8');
-  const hasRow = t.includes('Median incentive (tracked)');
-  const hasVals = t.includes(curK) && t.includes(prevK);
-  ok('Issue median row matches dataset (' + f + ')', hasRow && hasVals, 'expected ' + prevK + ' → ' + curK);
-}
+// 3. Removed 2026-12-09: this compared the archived Weekly Dispatch Issue No. 01
+// (weekly-dispatch-01-email*.html/.txt, a frozen past issue) against the LIVE
+// dataset's latest two medians. Any change to the live data failed it, so the
+// publish workflow stopped merging new sweep feeds into incentives.json after
+// Nov 19 and the site kept showing Nov 19 offers. An archived issue is supposed
+// to keep its original numbers; live-data integrity is covered by checks 1, 2, 4 and 5.
 
 // 4. verification is earned
 const verifiedRows = inc.records.filter(r => r.confidence === 'verified').length;
