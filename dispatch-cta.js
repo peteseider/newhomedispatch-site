@@ -1,4 +1,4 @@
-/* New Home Dispatch — shared Weekly Dispatch call-to-action (injected).
+/* New Home Dispatch: shared Weekly Dispatch call-to-action (injected).
    Places ONE consistent Weekly Dispatch signup band just above the <footer> on
    content pages, so the flagship email capture appears at every warm reading exit
    without duplicating markup across ~40 files.
@@ -30,16 +30,15 @@
 
     if (document.querySelector('.wd-cta-inject')) return;                 // once only
     if (document.body && document.body.hasAttribute('data-no-dispatch-cta')) return; // per-page opt-out
-    var footer = document.querySelector('footer');
-    if (!footer) return;
+    var footer = document.querySelector('footer');   // pages without a footer get the band at the end of the page
 
     // Derive link prefix from our own script src ("" at root, "../" in a subfolder).
     var prefix = '';
     var self = document.querySelector('script[src$="dispatch-cta.js"]');
     if (self) { prefix = (self.getAttribute('src') || '').replace(/dispatch-cta\.js.*$/, ''); }
 
-    var subscribe = prefix + 'subscribe-dispatch.html';
-    var latest = prefix + 'daily-hot-sheet.html';
+    var subscribe = prefix + 'weekly-dispatch.html';
+    var latest = prefix + 'weekly-dispatch-01.html';
 
     var sec = document.createElement('section');
     sec.className = 'wd-cta-inject';
@@ -48,12 +47,12 @@
 
     sec.innerHTML =
       '<div style="max-width:760px;margin:0 auto;text-align:center;">' +
-        '<div style="font-family:\'IBM Plex Mono\',ui-monospace,Menlo,monospace;font-size:0.68rem;letter-spacing:0.16em;text-transform:uppercase;color:#8FB0FF;">The Daily Hot Sheet &middot; By email, every morning</div>' +
-        '<h2 id="wd-cta-inject-title" style="font-family:\'Archivo Expanded\',Arial,sans-serif;font-weight:700;font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.18;color:#fff;margin:12px 0 12px;">One email a morning. Every Austin builder incentive, verified before you read it.</h2>' +
-        '<p style="font-size:1rem;line-height:1.6;color:rgba(255,255,255,.80);max-width:56ch;margin:0 auto 24px;">What moved overnight, the deadlines that are real, and the expired offers still on builder websites. Five minutes, sourced to the builder&rsquo;s own page, free.</p>' +
+        '<div style="font-family:\'IBM Plex Mono\',ui-monospace,Menlo,monospace;font-size:0.68rem;letter-spacing:0.16em;text-transform:uppercase;color:#8FB0FF;">The Weekly Dispatch &middot; By email, every Friday &middot; Free</div>' +
+        '<h2 id="wd-cta-inject-title" style="font-family:\'Archivo Expanded\',Arial,sans-serif;font-weight:700;font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.18;color:#fff;margin:12px 0 12px;">One email every Friday. The market, read for buyers.</h2>' +
+        '<p style="font-size:1rem;line-height:1.6;color:rgba(255,255,255,.80);max-width:56ch;margin:0 auto 24px;">The week&rsquo;s rates, incentives and inventory, the deal of the week, and the one question to ask at the table. A four-minute read, free. Nothing on this site is ever placed behind the email wall, so you lose nothing by skipping this.</p>' +
         '<div style="display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;justify-content:center;">' +
-          '<a href="' + subscribe + '" style="display:inline-block;background:#fff;color:#0A0A0A;font-weight:700;font-size:0.95rem;padding:13px 26px;border-radius:2px;text-decoration:none;">Get the morning Hot Sheet &rarr;</a>' +
-          '<a href="' + latest + '" style="font-family:\'IBM Plex Mono\',ui-monospace,Menlo,monospace;font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;color:#fff;text-decoration:underline;">Read today&rsquo;s first &rarr;</a>' +
+          '<a href="' + subscribe + '" style="display:inline-block;background:#fff;color:#0A0A0A;font-weight:700;font-size:0.95rem;padding:13px 26px;border-radius:2px;text-decoration:none;">Get the Weekly Dispatch &rarr;</a>' +
+          '<a href="' + latest + '" style="font-family:\'IBM Plex Mono\',ui-monospace,Menlo,monospace;font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;color:#fff;text-decoration:underline;">Read Issue No. 01 first &rarr;</a>' +
         '</div>' +
       '</div>';
 
@@ -70,7 +69,8 @@
     // Insert without yanking the page out from under a reader who is already
     // near the bottom: if the insertion point is at/above the current viewport,
     // compensate the scroll position by the band's height so nothing visually moves.
-    var footerTop = footer.getBoundingClientRect().top;
+    var footerTop = footer ? footer.getBoundingClientRect().top : 0;
+    if (!footer) { document.body.appendChild(sec); return; }
     footer.parentNode.insertBefore(sec, footer);
     if (footerTop < window.innerHeight && (window.scrollY || window.pageYOffset) > 0) {
       window.scrollBy(0, sec.offsetHeight);

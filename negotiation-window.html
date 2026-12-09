@@ -294,6 +294,7 @@ header:has(.site-nav){position:sticky;top:0;z-index:300}
 </ul>
 </li>
 <li><a href="/free-tools">Tools</a></li>
+<li style="margin-left:14px"><a href="/#deal-desk">Deal Desk</a></li>
 <li style="margin-left:16px"><a href="/methodology">How We Research</a></li>
 <li><a class="nav-cta btn btn-amber" href="/buyer-strategy-call">Ask Pete</a></li>
 </ul>
@@ -307,6 +308,7 @@ header:has(.site-nav){position:sticky;top:0;z-index:300}
 <li><a href="free-tools.html"><svg class="nm-ico" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>Free Tools</a></li>
 <li><a href="reports.html"><svg class="nm-ico" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>Latest Reports</a></li>
 <li><a href="methodology.html"><svg class="nm-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>About &amp; Methodology</a></li>
+<li><a href="/#deal-desk">Deal Desk</a></li>
 <li class="nm-cta-wrap"><a href="/buyer-strategy-call" class="nm-cta-btn">Ask Pete &rarr;</a></li>
 <li class="nm-sec">
 <button type="button" class="nm-sec-btn" aria-expanded="false"><svg class="nm-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>Recurring Publications<svg class="nm-chev" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
@@ -385,8 +387,9 @@ header:has(.site-nav){position:sticky;top:0;z-index:300}
 <footer><div class="wrap">
 <div class="look">Look Closer<b>.</b></div>
 <p style="margin-top:10px">The calendar is public. The tape is ours. Next: run any offer through the calculators, check the district tax on the Atlas, and see who owns the neighborhood before you buy in it.</p>
-<p class="legal">© 2026 New Home Dispatch. Independent education and research, buyer representation available through the Seider Realty Team powered by The Ascend Group at LPT Realty. Sources: SEC filings for fiscal calendars; builder advertised offers from the NHD verified tape. Not lending, legal, or investment advice. newhomedispatch.com</p>
-</div></footer>
+<p class="legal">© 2026 New Home Dispatch. Independent education and research, buyer representation available through Pete and Eugenia Seider, licensed realtors at LPT Realty. Sources: SEC filings for fiscal calendars; builder advertised offers from the NHD verified tape. Not lending, legal, or investment advice. newhomedispatch.com</p>
+</div><div style="text-align:center;font-size:.76rem;padding:10px 16px 18px;"><a href="/#publisher-disclosure">Publisher disclosure</a></div>
+</footer>
 
 <script>
 const BUILDERS = [{"name": "D.R. Horton", "slug": "dr-horton", "fyMonth": 9, "fyDay": 30, "verified": true, "note": "Fiscal year ends September 30. Its biggest close of the year is a Q3 date for everyone else."}, {"name": "Toll Brothers", "slug": "toll-brothers", "fyMonth": 10, "fyDay": 31, "verified": true, "note": "Fiscal year ends October 31, so quarters close at the end of January, April, July, and October."}, {"name": "Lennar", "slug": "lennar", "fyMonth": 11, "fyDay": 30, "verified": true, "note": "Fiscal year ends November 30; quarters close at the end of February, May, August, and November."}, {"name": "KB Home", "slug": "kb-home", "fyMonth": 11, "fyDay": 30, "verified": true, "note": "Fiscal year ends November 30, same rhythm as Lennar."}, {"name": "PulteGroup (Pulte, Centex)", "slug": "pulte-homes", "fyMonth": 12, "fyDay": 31, "verified": true, "note": "Calendar fiscal year."}, {"name": "Meritage Homes", "slug": "meritage", "fyMonth": 12, "fyDay": 31, "verified": false, "note": "Calendar fiscal year per SEC filings."}, {"name": "Taylor Morrison", "slug": "taylor-morrison", "fyMonth": 12, "fyDay": 31, "verified": false, "note": "Calendar fiscal year per SEC filings."}, {"name": "Tri Pointe Homes", "slug": "tri-pointe", "fyMonth": 12, "fyDay": 31, "verified": false, "note": "Calendar fiscal year per SEC filings."}, {"name": "M/I Homes", "slug": "mi-homes", "fyMonth": 12, "fyDay": 31, "verified": false, "note": "Calendar fiscal year per SEC filings."}, {"name": "Century Communities", "slug": "century-communities", "fyMonth": 12, "fyDay": 31, "verified": false, "note": "Calendar fiscal year per SEC filings."}, {"name": "LGI Homes (Terrata)", "slug": "lgi-homes", "fyMonth": 12, "fyDay": 31, "verified": false, "note": "Calendar fiscal year per SEC filings."}, {"name": "Green Brick (Trophy Signature)", "slug": "trophy-signature-homes", "fyMonth": 12, "fyDay": 31, "verified": false, "note": "Calendar fiscal year per SEC filings."}];
@@ -461,4 +464,5 @@ fetch('sweep-inputs.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : nu
 })();
 </script>
 <script>(function(){var nm=document.getElementById("nav-mobile");if(!nm)return;nm.addEventListener("click",function(e){var b=e.target.closest(".nm-sec-btn");if(!b)return;var s=b.parentElement;var o=s.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");});})();</script>
+<script src="dispatch-cta.js" defer></script>
 </body></html>
