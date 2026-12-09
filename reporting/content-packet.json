@@ -1,26 +1,37 @@
 {
   "schema": "nhd-content-packet-v1",
-  "sweepId": "2026-12-09T08:05:37-06:00-AM",
-  "generatedAt": "2026-12-09T08:05:37-06:00",
+  "sweepId": "2026-12-09T08:18:24-06:00-AM",
+  "generatedAt": "2026-12-09T08:18:24-06:00",
   "facts": {
-    "score": 66,
+    "score": 68,
     "band": "High",
-    "scoreDelta": 0,
-    "concessionIndex": 20000,
-    "offersLive": 58,
-    "buildersLive": 36,
-    "expired": 11,
+    "scoreDelta": 2,
+    "concessionIndex": 21000,
+    "offersLive": 61,
+    "buildersLive": 37,
+    "expired": 12,
     "rateDaily": 7.35,
     "ratePmmsWeekly": 7.21
   },
   "changes": {
-    "count": 0,
+    "count": 9,
     "newOffers": [],
-    "improved": [],
-    "reduced": [],
+    "improved": [
+      "Terrata Homes (by LGI)",
+      "United Built Homes",
+      "MODUS / The George (condos)",
+      "Megatel Homes",
+      "D.R. Horton",
+      "Giddens Homes",
+      "Flintrock Builders"
+    ],
+    "reduced": [
+      "Empire Communities",
+      "MileStone Community Builders"
+    ],
     "deadlinesNext7d": []
   },
-  "interpretation": "No material change since the prior sweep. Builders are holding their advertised positions; stability is information, not a gap.",
+  "interpretation": "Movement this sweep: 7 improved, 2 reduced. Market-wide score up 2 (within model noise).",
   "buyerAction": "No hard deadline inside seven days. Use the window to compare delivered prices, not headline credits.",
   "affectedSegments": [
     "no segment needs to act on today’s sweep"
@@ -33,5 +44,5 @@
     "reporting/rate-benchmark.json",
     "reporting/pmms.json"
   ],
-  "publishRecommendation": "record-internal"
+  "publishRecommendation": "publish-broadly"
 }
