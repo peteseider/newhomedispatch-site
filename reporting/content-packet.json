@@ -1,11 +1,11 @@
 {
   "schema": "nhd-content-packet-v1",
-  "sweepId": "2026-12-09T08:18:24-06:00-AM",
-  "generatedAt": "2026-12-09T08:18:24-06:00",
+  "sweepId": "2026-12-09T12:26:32-06:00-PM",
+  "generatedAt": "2026-12-09T12:26:32-06:00",
   "facts": {
     "score": 68,
     "band": "High",
-    "scoreDelta": 2,
+    "scoreDelta": 0,
     "concessionIndex": 21000,
     "offersLive": 61,
     "buildersLive": 37,
@@ -31,7 +31,7 @@
     ],
     "deadlinesNext7d": []
   },
-  "interpretation": "Movement this sweep: 7 improved, 2 reduced. Market-wide score up 2 (within model noise).",
+  "interpretation": "Movement this sweep: 7 improved, 2 reduced. Market-wide score unchanged.",
   "buyerAction": "No hard deadline inside seven days. Use the window to compare delivered prices, not headline credits.",
   "affectedSegments": [
     "no segment needs to act on today’s sweep"
@@ -44,5 +44,5 @@
     "reporting/rate-benchmark.json",
     "reporting/pmms.json"
   ],
-  "publishRecommendation": "publish-broadly"
+  "publishRecommendation": "publish-watchlists"
 }
