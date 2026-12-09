@@ -3798,5 +3798,61 @@
     "advertisedValue": 4880,
     "firstFlagged": "2026-11-19",
     "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "blackburn-homes",
+    "builder": "Blackburn Homes",
+    "community": "Holly / Sycamore / Juniper II",
+    "advertisedValue": 20000,
+    "firstFlagged": "2026-12-09",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "blackburn-homes",
+    "builder": "Blackburn Homes",
+    "community": "Poppy - 5900 Whisper Crk Dr Unit 224",
+    "advertisedValue": 75000,
+    "firstFlagged": "2026-12-09",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "blackburn-homes",
+    "builder": "Blackburn Homes",
+    "community": "Iris / Jasmine / Poppy - Blue Oasis Ln",
+    "advertisedValue": 77732,
+    "firstFlagged": "2026-12-09",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "coventry-homes",
+    "builder": "Coventry Homes",
+    "community": "Lariat - 515 Uphill Court (Motley plan)",
+    "advertisedValue": 131000,
+    "firstFlagged": "2026-12-09",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "coventry-homes",
+    "builder": "Coventry Homes",
+    "community": "Crockett plan (Twisted Tarpley Lane)",
+    "advertisedValue": 108000,
+    "firstFlagged": "2026-12-09",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "tri-pointe-homes",
+    "builder": "Tri Pointe Homes",
+    "community": "Easton Park (Paley Park)",
+    "advertisedValue": 40000,
+    "firstFlagged": "2026-12-09",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "trophy-signature-homes",
+    "builder": "Trophy Signature Homes",
+    "community": "Trinity Ranch, Trinity Ranch 40, Prairie Winds, Evelyn",
+    "advertisedValue": 5037,
+    "firstFlagged": "2026-12-09",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
   }
 ]

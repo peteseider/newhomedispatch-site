@@ -42,9 +42,10 @@
     "2026-10-23",
     "2026-10-26",
     "2026-10-27",
-    "2026-11-19"
+    "2026-11-19",
+    "2026-12-09"
   ],
-  "updated": "2026-11-19",
+  "updated": "2026-12-09",
   "sample": false,
   "leverage": "High",
   "records": [
@@ -768,20 +769,20 @@
       "submarket": "",
       "builder": "Empire Communities",
       "homeType": "Varies (confirm on site)",
-      "incentiveType": "credit-flex",
-      "advertisedValue": null,
+      "incentiveType": "price-cut",
+      "advertisedValue": 34531,
       "transferability": "Low",
       "buyerValueScore": 27500,
-      "lenderTied": true,
+      "lenderTied": "unknown",
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "",
       "expires": "Contracts dated October 1-December 31 (year not stated), closing by December 31",
       "source": "https://empirehomes.com/us/texas/austin/",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-11-19",
-      "prevValue": 34992,
-      "delta": -34992,
+      "lastObserved": "2026-12-09",
+      "prevValue": 71000,
+      "delta": -36469,
       "history": [
         {
           "date": "2026-07-27",
@@ -1022,9 +1023,21 @@
         {
           "value": 34992,
           "asOf": "2026-10-27"
+        },
+        {
+          "value": null,
+          "asOf": "2026-11-19"
+        },
+        {
+          "value": 59992,
+          "asOf": "2026-12-09"
+        },
+        {
+          "value": 71000,
+          "asOf": "2026-12-09"
         }
       ],
-      "note": "Source: https://empirehomes.com/us/texas/austin/ (builder-advertised) verified 2026-11-19.",
+      "note": "Source: https://empirehomes.com/us/texas/austin/ (builder-advertised) verified 2026-12-09.",
       "expired": false,
       "run": "AM"
     },
@@ -1037,20 +1050,20 @@
       "submarket": "",
       "builder": "Terrata Homes (by LGI)",
       "homeType": "Varies (confirm on site)",
-      "incentiveType": "rate-special",
-      "advertisedValue": null,
+      "incentiveType": "credit-flex",
+      "advertisedValue": 25000,
       "transferability": "Medium",
       "buyerValueScore": 20000,
-      "lenderTied": true,
+      "lenderTied": "unknown",
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "",
-      "expires": "12/20/26",
+      "expires": "under contract by 12/31/2026",
       "source": "https://www.terratahomes.com/texas/austin",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-11-19",
-      "prevValue": 25000,
-      "delta": -25000,
+      "lastObserved": "2026-12-09",
+      "prevValue": null,
+      "delta": 25000,
       "history": [
         {
           "date": "2026-07-27",
@@ -1063,9 +1076,13 @@
         {
           "value": 25000,
           "asOf": "2026-11-19"
+        },
+        {
+          "value": null,
+          "asOf": "2026-11-19"
         }
       ],
-      "note": "Source: https://www.terratahomes.com/texas/austin (builder-advertised) verified 2026-11-19.",
+      "note": "Source: https://www.terratahomes.com/texas/austin (builder-advertised) verified 2026-12-09.",
       "expired": false,
       "run": "AM"
     },
@@ -1111,8 +1128,8 @@
       "submarket": "",
       "builder": "United Built Homes",
       "homeType": "Varies (confirm on site)",
-      "incentiveType": "unspecified",
-      "advertisedValue": null,
+      "incentiveType": "credit-flex",
+      "advertisedValue": 10000,
       "transferability": "Medium",
       "buyerValueScore": 8000,
       "lenderTied": "unknown",
@@ -1122,9 +1139,9 @@
       "expires": "none stated",
       "source": "https://www.ubh.com/2026-cash-back/",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-11-19",
-      "prevValue": 10000,
-      "delta": -10000,
+      "lastObserved": "2026-12-09",
+      "prevValue": null,
+      "delta": 10000,
       "history": [
         {
           "date": "2026-07-27",
@@ -1137,9 +1154,13 @@
         {
           "value": 10000,
           "asOf": "2026-11-19"
+        },
+        {
+          "value": null,
+          "asOf": "2026-11-19"
         }
       ],
-      "note": "Source: https://www.ubh.com/2026-cash-back/ (builder-advertised) verified 2026-11-19.",
+      "note": "Source: https://www.ubh.com/2026-cash-back/ (builder-advertised) verified 2026-12-09.",
       "expired": false,
       "run": "AM"
     },
@@ -2356,20 +2377,20 @@
       "submarket": "",
       "builder": "MileStone Community Builders",
       "homeType": "Varies (confirm on site)",
-      "incentiveType": "credit-flex",
-      "advertisedValue": 25000,
+      "incentiveType": "price-cut",
+      "advertisedValue": 50009,
       "transferability": null,
       "buyerValueScore": null,
-      "lenderTied": "unknown",
+      "lenderTied": false,
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "4.50% (7/6 ARM / 5/1 ARM)",
       "expires": "September 30",
-      "source": "https://www.mymilestone.com/shocktober",
+      "source": "https://live.mymilestone.com/fall-into-savings",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-10-27",
-      "prevValue": 20000,
-      "delta": 5000,
+      "lastObserved": "2026-12-09",
+      "prevValue": 52009,
+      "delta": -2000,
       "history": [
         {
           "date": "2026-07-29",
@@ -2382,9 +2403,17 @@
         {
           "value": 20000,
           "asOf": "2026-09-18"
+        },
+        {
+          "value": 25000,
+          "asOf": "2026-10-27"
+        },
+        {
+          "value": 52009,
+          "asOf": "2026-12-09"
         }
       ],
-      "note": "Source: https://www.mymilestone.com/shocktober (builder-advertised) verified 2026-10-27.",
+      "note": "Source: https://live.mymilestone.com/fall-into-savings (builder-advertised) verified 2026-12-09.",
       "expired": false,
       "run": "AM"
     },
@@ -2597,19 +2626,19 @@
       "builder": "MODUS / The George (condos)",
       "homeType": "Varies (confirm on site)",
       "incentiveType": "credit-flex",
-      "advertisedValue": 30000,
+      "advertisedValue": 40000,
       "transferability": "Unknown",
       "buyerValueScore": 20000,
-      "lenderTied": true,
+      "lenderTied": "unknown",
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "4.99% (structure not specified) -- alternative to the flex cash",
-      "expires": "October",
-      "source": "https://www.liveatgeorgeatx.com/buyers-choice/",
+      "expires": "December (verbatim, no specific end date)",
+      "source": "https://www.liveatgeorgeatx.com/",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-11-19",
-      "prevValue": 40000,
-      "delta": -10000,
+      "lastObserved": "2026-12-09",
+      "prevValue": 30000,
+      "delta": 10000,
       "history": [
         {
           "date": "2026-07-29",
@@ -2630,9 +2659,13 @@
         {
           "value": 40000,
           "asOf": "2026-11-19"
+        },
+        {
+          "value": 30000,
+          "asOf": "2026-11-19"
         }
       ],
-      "note": "Source: https://www.liveatgeorgeatx.com/buyers-choice/ (builder-advertised) verified 2026-11-19.",
+      "note": "Source: https://www.liveatgeorgeatx.com/ (builder-advertised) verified 2026-12-09.",
       "expired": false,
       "run": "AM"
     },
@@ -2645,8 +2678,8 @@
       "submarket": "",
       "builder": "Megatel Homes",
       "homeType": "Varies (confirm on site)",
-      "incentiveType": "credit-flex",
-      "advertisedValue": 12000,
+      "incentiveType": "closing-costs",
+      "advertisedValue": 22000,
       "transferability": "Unknown",
       "buyerValueScore": 5000,
       "lenderTied": "unknown",
@@ -2656,9 +2689,9 @@
       "expires": "For a Limited Time (no specific date)",
       "source": "https://www.megatelhomes.com/communities/austin-tx/austin",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-11-19",
-      "prevValue": 10000,
-      "delta": 2000,
+      "lastObserved": "2026-12-09",
+      "prevValue": 12000,
+      "delta": 10000,
       "history": [
         {
           "date": "2026-07-29",
@@ -2711,9 +2744,13 @@
         {
           "value": 10000,
           "asOf": "2026-11-19"
+        },
+        {
+          "value": 12000,
+          "asOf": "2026-11-19"
         }
       ],
-      "note": "Source: https://www.megatelhomes.com/communities/austin-tx/austin (builder-advertised) verified 2026-11-19.",
+      "note": "Source: https://www.megatelhomes.com/communities/austin-tx/austin (builder-advertised) verified 2026-12-09.",
       "expired": false,
       "run": "AM"
     },
@@ -2726,20 +2763,20 @@
       "submarket": "",
       "builder": "D.R. Horton",
       "homeType": "Varies (confirm on site)",
-      "incentiveType": "price-cut",
-      "advertisedValue": 5120,
+      "incentiveType": "closing-costs",
+      "advertisedValue": 10000,
       "transferability": "Unknown",
       "buyerValueScore": 25000,
-      "lenderTied": false,
+      "lenderTied": true,
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "",
-      "expires": "Purchase a select home between November 3-29, 2026 and close by January 30, 2027",
+      "expires": "Contracts signed 12/01/2026-12/31/2026; close by 2/28/2027",
       "source": "https://www.drhorton.com/texas/austin/manor/palomino",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-11-19",
-      "prevValue": 10000,
-      "delta": -4880,
+      "lastObserved": "2026-12-09",
+      "prevValue": 5120,
+      "delta": 4880,
       "history": [
         {
           "date": "2026-07-29",
@@ -2784,9 +2821,13 @@
         {
           "value": 10000,
           "asOf": "2026-11-19"
+        },
+        {
+          "value": 5120,
+          "asOf": "2026-11-19"
         }
       ],
-      "note": "Source: https://www.drhorton.com/texas/austin/manor/palomino (builder-advertised) verified 2026-11-19.",
+      "note": "Source: https://www.drhorton.com/texas/austin/manor/palomino (builder-advertised) verified 2026-12-09.",
       "expired": false,
       "run": "AM"
     },
@@ -2799,20 +2840,20 @@
       "submarket": "",
       "builder": "Giddens Homes",
       "homeType": "Varies (confirm on site)",
-      "incentiveType": "credit-flex",
-      "advertisedValue": null,
+      "incentiveType": "upgrades",
+      "advertisedValue": 40000,
       "transferability": "Unknown",
       "buyerValueScore": null,
       "lenderTied": "unknown",
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "",
-      "expires": "none stated",
+      "expires": "limited time",
       "source": "https://giddenshomes.com/",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-11-19",
-      "prevValue": 40000,
-      "delta": -40000,
+      "lastObserved": "2026-12-09",
+      "prevValue": null,
+      "delta": 40000,
       "history": [
         {
           "date": "2026-07-29",
@@ -2833,9 +2874,13 @@
         {
           "value": 40000,
           "asOf": "2026-11-19"
+        },
+        {
+          "value": null,
+          "asOf": "2026-11-19"
         }
       ],
-      "note": "Source: https://giddenshomes.com/ (builder-advertised) verified 2026-11-19.",
+      "note": "Source: https://giddenshomes.com/ (builder-advertised) verified 2026-12-09.",
       "expired": false,
       "run": "AM"
     },
@@ -2881,20 +2926,20 @@
       "submarket": "",
       "builder": "Flintrock Builders",
       "homeType": "Varies (confirm on site)",
-      "incentiveType": "rate-special",
-      "advertisedValue": null,
+      "incentiveType": "credit-flex",
+      "advertisedValue": 50000,
       "transferability": "Unknown",
       "buyerValueScore": null,
-      "lenderTied": "unknown",
+      "lenderTied": true,
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "",
       "expires": "November 30, 2026",
-      "source": "https://flintrockbuilders.com/gold-key-event/",
+      "source": "https://flintrockbuilders.com/promotions/",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-11-19",
-      "prevValue": 9191,
-      "delta": -9191,
+      "lastObserved": "2026-12-09",
+      "prevValue": null,
+      "delta": 50000,
       "history": [
         {
           "date": "2026-07-29",
@@ -2927,17 +2972,77 @@
         {
           "value": 9191,
           "asOf": "2026-11-19"
+        },
+        {
+          "value": null,
+          "asOf": "2026-11-19"
         }
       ],
-      "note": "Source: https://flintrockbuilders.com/gold-key-event/ (builder-advertised) verified 2026-11-19.",
+      "note": "Source: https://flintrockbuilders.com/promotions/ (builder-advertised) verified 2026-12-09.",
       "expired": false,
       "run": "AM"
     }
   ],
   "promos": [
     {
+      "id": "stylecraft-homes-permanent-5.25-fha",
       "builder": "Stylecraft Homes",
-      "note": "Held for a 4th consecutive flagged run as the only genuine permanent/life-of-loan rate promo identified in this sweep, distinct from ARMs and temporary 2-1/3-2-1 buydowns offered by other builders."
+      "community": null,
+      "promo": "Season of Savings: promotional financing rate offer of 5.25% (6.017% APR), 30-year fixed FHA, paid for by Stylecraft via featured lender Kangaroo Home Lending; new contracts must close by December 28, 2026.",
+      "expires": "December 28, 2026 (close-by deadline)",
+      "lastObserved": "2026-12-09",
+      "firstObserved": "at least 2026-11-15 (flagged into promos[] starting 2026-11-16)",
+      "confidence": "unverified",
+      "source": "Builder-reported",
+      "note": "HELD as unverified pending direct confirmation with Stylecraft; 25th consecutive flagged run. Close-by deadline (Dec 28) is now less than 3 weeks away."
+    },
+    {
+      "id": "milestone-permanent-4.99-30yr",
+      "builder": "MileStone Community Builders",
+      "community": null,
+      "promo": "30-year fixed-rate offer: 4.99% (5.116% APR conventional / 5.845% APR FHA), same rate for life of loan, via preferred lender Mission Mortgage; eligible homes closing by December 31, 2026.",
+      "expires": "December 31, 2026 (close-by deadline)",
+      "lastObserved": "2026-12-09",
+      "firstObserved": "2026-12-01",
+      "confidence": "unverified",
+      "source": "Builder-reported",
+      "note": "HELD, 9th consecutive flagged run. Terms unchanged."
+    },
+    {
+      "id": "chesmar-homes-permanent-fha-conv-va",
+      "builder": "Chesmar Homes",
+      "community": null,
+      "promo": "Imagine Happier Bonus: 30-year fixed-rate financing via HomeAmerican Mortgage Corp (Chesmar affiliate) -- FHA 4.999% (5.737% APR), Conventional 5.375% (5.508% APR), VA 4.999% (5.287% APR); purchase agreement signed 10/19/26-12/15/26, close by 12/31/26.",
+      "expires": "December 31, 2026 (close-by deadline); contract-signing window closes December 15, 2026",
+      "lastObserved": "2026-12-09",
+      "firstObserved": "2026-12-02",
+      "confidence": "unverified",
+      "source": "Builder-reported",
+      "note": "HELD, 8th consecutive flagged run. Today's subagent again labeled this record incentiveType 'rate-special' rather than 'permanent-buydown' -- labeling only, terms unchanged. Contract-signing window closes in 6 days (Dec 15)."
+    },
+    {
+      "id": "david-weekley-homes-permanent-5.99-fixed",
+      "builder": "David Weekley Homes",
+      "community": null,
+      "promo": "Fixed-Rate Mortgage option: a fixed interest rate as low as 5.99% (6.296% APR), life of loan, via affiliate lender Priority Home Mortgage, L.P. (80% David Weekley-owned); purchase and close on a select Austin-area Quick Move-In Home between October 7 and December 15, 2026.",
+      "expires": "December 15, 2026 (purchase-and-close deadline)",
+      "lastObserved": "2026-12-09",
+      "firstObserved": "at least 2026-12-03",
+      "confidence": "unverified",
+      "source": "Builder-reported",
+      "note": "HELD, 6th consecutive run. Close-by deadline (Dec 15) is 6 days away -- expect it to roll off or renew soon."
+    },
+    {
+      "id": "starlight-homes-permanent-3.99-30yr",
+      "builder": "Starlight Homes",
+      "community": null,
+      "promo": "Lower your monthly payments by taking advantage of a 3.99% (4.22% APR) 30-year fixed interest rate on select inventory homes (FHA/VA, 3.5% down, min. 640 FICO, primary residence), via affiliated lenders Velocio Mortgage or Trailblazer Mortgage. Contracts executed Dec 1-31, 2026; close by Jan 31, 2027.",
+      "expires": "January 31, 2027 (closing deadline); program may end early if funds are depleted",
+      "lastObserved": "2026-12-09",
+      "firstObserved": "2026-12-08",
+      "confidence": "unverified",
+      "source": "Builder-reported",
+      "note": "HELD, 2nd consecutive run at same terms, reconfirming yesterday's new entry."
     }
   ]
 }
