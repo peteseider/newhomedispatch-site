@@ -95,9 +95,9 @@ function buildEmail(digestHtml, dateISO) {
     '<p>I’m Pete Seider. I publish this sweep every morning and I represent buyers in new construction across Central Texas. Reply to this email with the community and the offer you were quoted, and I’ll tell you what it’s actually worth against today’s rates, what to compare it to, and what to ask for before you sign. No cost, no obligation.</p>',
     '<a class="btn" href="https://calendly.com/pete-seider/phone-call?utm_source=hotsheet-email&utm_medium=email&utm_campaign=daily">Book a 15-minute call</a> ',
     '<a class="alt" href="' + SITE + '/buyer-strategy-call?utm_source=hotsheet-email&utm_medium=email&utm_campaign=daily">or send me what you’re comparing &rarr;</a>',
-    '<p style="font-size:12px;color:#5c6672;margin:14px 0 0">Buyer representation is provided through Seider Realty Team powered by The Ascend Group at LPT Realty, separate from New Home Dispatch’s editorial operation. Nothing about a call changes how any builder is reported here. <a href="' + SITE + '/iabs.html" style="color:#2B4FE0">Texas brokerage disclosure</a>.</p>',
+    '<p style="font-size:12px;color:#5c6672;margin:14px 0 0">Buyer representation is provided through Pete and Eugenia Seider, licensed realtors at LPT Realty, separate from New Home Dispatch’s editorial operation. Nothing about a call changes how any builder is reported here. <a href="' + SITE + '/iabs.html" style="color:#2B4FE0">Texas brokerage disclosure</a>.</p>',
     '</div>',
-    '<div class="nhd-em-foot">You’re receiving this because you asked for the Daily Hot Sheet at newhomedispatch.com. <a href="{$unsubscribe}">Unsubscribe</a> in one click. New Home Dispatch is an independent consumer publication; no builder pays to appear. <a href="' + SITE + '/methodology">Methodology</a>.</div>',
+    '<div class="nhd-em-foot">You’re receiving this because you asked for the Daily Hot Sheet at newhomedispatch.com. <a href="{$unsubscribe}">Unsubscribe</a> in one click. New Home Dispatch is an independent consumer publication; no builder pays to appear. <a href="' + SITE + '/methodology">Methodology</a>. <a href="' + SITE + '/#publisher-disclosure">Publisher disclosure</a>.</div>',
     '</body></html>',
   ].join('\n');
 }
