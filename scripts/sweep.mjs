@@ -27,7 +27,7 @@
  *      accuracy of the public number stays human-gated by design.
  */
 
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 import { dirname } from 'node:path';
 
 const ROOT = new URL('..', import.meta.url).pathname;
@@ -256,6 +256,14 @@ function updateStandingInventory(t) {
   console.log('[sweep] standing-inventory: ' + counted.length + '/' + builders.length + ' builders counted, totalQmi=' + si.totals.totalQmi + ', historyPoints=' + si.history.length);
 }
 
+// Coverage counts written into sweep-latest.json so every count on the site
+// (home page header, Explorer, subscribe and methodology pages) comes from the
+// same file the sweep publishes. Counts the profile pages that exist at sweep time.
+function coverageCounts() {
+  const n = (d) => { try { return readdirSync(p(d)).filter((f) => f.endsWith('.html')).length; } catch { return null; } };
+  return { communities: n('communities'), builderProfiles: n('builders'), source: 'communities/ and builders/ profile pages, counted at sweep time' };
+}
+
 // ---------- main ----------
 (async () => {
   const core = recomputeIndex();
@@ -293,6 +301,7 @@ function updateStandingInventory(t) {
     offers: core.offers,
     builders: core.builders,
     expired: core.expired,
+    coverage: coverageCounts(),
     detection: detect.ran
       ? { ran: true, model: detect.model, changedCount: changed.length, candidates: detect.candidates }
       : { ran: false, reason: detect.reason },
