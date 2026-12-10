@@ -1,7 +1,7 @@
 {
   "schema": "nhd-content-packet-v1",
-  "sweepId": "2026-12-09T23:52:52-06:00-PM",
-  "generatedAt": "2026-12-09T23:52:52-06:00",
+  "sweepId": "2026-12-10T02:29:29-06:00-AM",
+  "generatedAt": "2026-12-10T02:29:29-06:00",
   "facts": {
     "score": 68,
     "band": "High",
@@ -14,24 +14,13 @@
     "ratePmmsWeekly": 7.21
   },
   "changes": {
-    "count": 9,
+    "count": 0,
     "newOffers": [],
-    "improved": [
-      "Terrata Homes (by LGI)",
-      "United Built Homes",
-      "MODUS / The George (condos)",
-      "Megatel Homes",
-      "D.R. Horton",
-      "Giddens Homes",
-      "Flintrock Builders"
-    ],
-    "reduced": [
-      "Empire Communities",
-      "MileStone Community Builders"
-    ],
+    "improved": [],
+    "reduced": [],
     "deadlinesNext7d": []
   },
-  "interpretation": "Movement this sweep: 7 improved, 2 reduced. Market-wide score unchanged.",
+  "interpretation": "No material change since the prior sweep. Builders are holding their advertised positions; stability is information, not a gap.",
   "buyerAction": "No hard deadline inside seven days. Use the window to compare delivered prices, not headline credits.",
   "affectedSegments": [
     "no segment needs to act on today’s sweep"
@@ -44,5 +33,5 @@
     "reporting/rate-benchmark.json",
     "reporting/pmms.json"
   ],
-  "publishRecommendation": "publish-watchlists"
+  "publishRecommendation": "record-internal"
 }
