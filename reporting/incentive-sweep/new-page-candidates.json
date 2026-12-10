@@ -3854,5 +3854,69 @@
     "advertisedValue": 5037,
     "firstFlagged": "2026-12-09",
     "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "blackburn-homes",
+    "builder": "Blackburn Homes",
+    "community": "Holly - 141 Corral Cv, Kyle TX",
+    "advertisedValue": 20000,
+    "firstFlagged": "2026-12-10",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "blackburn-homes",
+    "builder": "Blackburn Homes",
+    "community": "Poppy - 5900 Whisper Crk Dr Unit 224, Georgetown TX",
+    "advertisedValue": 75000,
+    "firstFlagged": "2026-12-10",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "blackburn-homes",
+    "builder": "Blackburn Homes",
+    "community": "Iris - 364 Blue Oasis Ln, Leander TX",
+    "advertisedValue": 71545,
+    "firstFlagged": "2026-12-10",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "blackburn-homes",
+    "builder": "Blackburn Homes",
+    "community": "Jasmine - 328 Blue Oasis Ln, Leander TX",
+    "advertisedValue": 77732,
+    "firstFlagged": "2026-12-10",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "blackburn-homes",
+    "builder": "Blackburn Homes",
+    "community": "Poppy - 356 Blue Oasis Ln, Leander TX",
+    "advertisedValue": 71351,
+    "firstFlagged": "2026-12-10",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "blackburn-homes",
+    "builder": "Blackburn Homes",
+    "community": "Jasmine - 352 Blue Oasis Ln, Leander TX",
+    "advertisedValue": 77732,
+    "firstFlagged": "2026-12-10",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "stylecraft-homes",
+    "builder": "Stylecraft Homes",
+    "community": "Eastern Wells",
+    "advertisedValue": 25000,
+    "firstFlagged": "2026-12-10",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "tri-pointe-homes",
+    "builder": "Tri Pointe Homes",
+    "community": "Easton Park",
+    "advertisedValue": 40000,
+    "firstFlagged": "2026-12-10",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
   }
 ]
