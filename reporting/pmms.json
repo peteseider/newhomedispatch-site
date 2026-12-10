@@ -2,15 +2,15 @@
   "schema": "nhd-pmms-v1",
   "label": "30 yr fixed weekly national survey",
   "source": "Freddie Mac PMMS (via FRED)",
-  "rate": 7.21,
-  "asOf": "2026-12-03",
+  "rate": 7.23,
+  "asOf": "2026-12-10",
   "prior": {
     "rate": 7.21,
-    "date": "2026-11-25"
+    "date": "2026-12-03"
   },
   "yearAgo": {
-    "rate": 6.19,
-    "date": "2025-12-04"
+    "rate": 6.22,
+    "date": "2025-12-11"
   },
   "note": "Seeded 2026-07-23 from freddiemac.com/pmms (verified quote: 'averaged 6.58% as of July 23, 2026, up from last week when it averaged 6.55%... A year ago... 6.74%'). Maintained by sweep refreshPmms() via FRED MORTGAGE30US.",
   "history": [
@@ -97,6 +97,10 @@
     {
       "date": "2026-12-03",
       "rate": 7.21
+    },
+    {
+      "date": "2026-12-10",
+      "rate": 7.23
     }
   ]
 }
