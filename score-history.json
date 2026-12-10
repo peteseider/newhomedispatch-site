@@ -3727,13 +3727,13 @@
       }
     },
     {
-      "t": "2026-12-10T05:23:55-06:00",
+      "t": "2026-12-10T07:18:04-06:00",
       "label": "Dec 10",
       "slot": "AM",
-      "score": 68,
+      "score": 66,
       "band": "High",
       "components": {
-        "incentive": 80,
+        "incentive": 75,
         "competition": 100,
         "friction": 46,
         "stringFree": 22,
@@ -3741,6 +3741,6 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T05:23:55-06:00",
-  "lastUpdatedLabel": "Dec 10, 2026 · 05:23 AM CT"
+  "lastUpdated": "2026-12-10T07:18:04-06:00",
+  "lastUpdatedLabel": "Dec 10, 2026 · 07:18 AM CT"
 }
