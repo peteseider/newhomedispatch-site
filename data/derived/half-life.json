@@ -1,13 +1,13 @@
 {
   "schema": "nhd-incentive-half-life-v1",
   "metric": "Median days an advertised offer survives unchanged (offer persistence)",
-  "lastUpdated": "2026-12-10T11:24:14.796Z",
+  "lastUpdated": "2026-12-10T13:18:24.510Z",
   "runKey": "2026-12-10-AM",
   "mature": true,
   "maturityNote": null,
   "completedSpansMedianDays": null,
   "openSpansMedianDays": 136,
-  "completedSpans": 196,
+  "completedSpans": 205,
   "openSpans": 49,
   "byBuilder": {
     "brohn-homes": {
