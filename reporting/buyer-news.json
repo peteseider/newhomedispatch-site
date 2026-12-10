@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "sectionTitle": "What changed beyond the sales office",
  "primary": {
   "headline": "Travis County Approves $6.8 Million in Turner's Crossing PID Bonds, With Lower Assessments Expected for Future Homeowners",
@@ -27,11 +27,11 @@
   "localityScore": 28,
   "buyerImpactScore": 19,
   "newConstructionScore": 19,
-  "recencyScore": 8,
+  "recencyScore": 7,
   "sourceQualityScore": 7,
-  "totalScore": 81,
+  "totalScore": 80,
   "confidence": "High on the underlying story (My Neighborhood News, 2026-11-27). It reports a Travis County Development Authority vote on Nov. 17, 2026; bond closing is planned for Dec. 15, 2026. The article does not name the developer or state the per-lot total over the life of the bond.",
-  "reviewedAt": "2026-12-09",
+  "reviewedAt": "2026-12-10",
   "status": "approved"
  },
  "secondary": []
