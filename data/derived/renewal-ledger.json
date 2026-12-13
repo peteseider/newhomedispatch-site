@@ -1,9 +1,9 @@
 {
   "schema": "nhd-renewal-ledger-v1",
   "metric": "Deadline offers that renew, persist past expiry, or extend (observed behavior, not intent)",
-  "lastUpdated": "2026-12-13T14:02:36.279Z",
-  "runKey": "2026-12-13-AM",
-  "observationRuns": 298,
+  "lastUpdated": "2026-12-13T18:26:42.685Z",
+  "runKey": "2026-12-13-PM",
+  "observationRuns": 299,
   "currentlyExpiredButDisplayed": [
     {
       "id": "inc311",
@@ -124,7 +124,7 @@
     },
     "del-webb": {
       "deadlineExtensions": 0,
-      "expiredButDisplayedObservations": 279,
+      "expiredButDisplayedObservations": 280,
       "deadlinesSet": 0,
       "offersTracked": 7
     },
