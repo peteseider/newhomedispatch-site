@@ -1,14 +1,14 @@
 {
   "schema": "nhd-incentive-half-life-v1",
   "metric": "Median days an advertised offer survives unchanged (offer persistence)",
-  "lastUpdated": "2026-12-16T14:02:46.678Z",
+  "lastUpdated": "2026-12-16T16:49:45.077Z",
   "runKey": "2026-12-16-AM",
   "mature": true,
   "maturityNote": null,
   "completedSpansMedianDays": null,
-  "openSpansMedianDays": 142,
-  "completedSpans": 205,
-  "openSpans": 49,
+  "openSpansMedianDays": null,
+  "completedSpans": 232,
+  "openSpans": 50,
   "byBuilder": {
     "brohn-homes": {
       "completedMedian": null,
@@ -115,6 +115,10 @@
       "open": 1
     },
     "lennar": {
+      "completedMedian": null,
+      "open": 1
+    },
+    "pulte-homes": {
       "completedMedian": null,
       "open": 1
     },
