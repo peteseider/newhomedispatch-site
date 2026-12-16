@@ -1,7 +1,7 @@
 {
   "schema": "nhd-rate-spread-v1",
   "metric": "Advertised builder rates vs Freddie Mac PMMS 30-year average",
-  "lastUpdated": "2026-12-16T07:26:21.767Z",
+  "lastUpdated": "2026-12-16T08:58:24.510Z",
   "runKey": "2026-12-16-AM",
   "pmms": {
     "week": "12/10/2026",
