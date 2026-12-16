@@ -69,7 +69,7 @@ writeFileSync(p('data/derived/b2b/builder-benchmark.json'), JSON.stringify({
 const byComm = {};
 for (const r of records) {
   const c = (byComm[r.communitySlug] ||= { community: r.community, city: r.city, entries: [] });
-  for (const h of (r.history || [])) c.entries.push({ date: h.date, builder: r.builderSlug, advertisedValue: h.value, incentiveType: r.incentiveType, lenderTied: r.lenderTied });
+  for (const h of (r.history || [])) if (h.date || h.asOf) c.entries.push({ date: h.date || h.asOf, builder: r.builderSlug, advertisedValue: h.value, incentiveType: r.incentiveType, lenderTied: r.lenderTied });
 }
 for (const c of Object.values(byComm)) c.entries.sort((a, b) => a.date.localeCompare(b.date));
 ensure(p('data/derived/b2b/concession-timeline.json'));

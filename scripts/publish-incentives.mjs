@@ -85,7 +85,7 @@ for (const row of (feed.incentives || [])) {
   if (alreadyCurrent) continue;
   if (valueChanged) {
     rec.history = rec.history || [];
-    rec.history.push({ value: rec.advertisedValue, asOf: rec.lastObserved || null });
+    rec.history.push({ date: rec.lastObserved || null, value: rec.advertisedValue, asOf: rec.lastObserved || null });
     rec.prevValue = rec.advertisedValue;
     rec.delta = (row.advertisedValue ?? 0) - (rec.advertisedValue ?? 0);
   }

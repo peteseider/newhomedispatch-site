@@ -110,7 +110,8 @@ writeFileSync(p('data/derived/renewal-ledger.json'), JSON.stringify(renewal, nul
 // ---------- 4. Half-Life (censoring-aware) ----------
 const spans = [];
 for (const r of records) {
-  const h = r.history || [];
+  // history entries written by publish-incentives.mjs used `asOf`; older ones use `date`. Accept both, skip undated.
+  const h = (r.history || []).map(x => ({ ...x, date: x.date || x.asOf })).filter(x => x.date);
   for (let i = 1; i < h.length; i++) spans.push({ builder: r.builderSlug, days: Math.round((Date.parse(h[i].date) - Date.parse(h[i - 1].date)) / 864e5), censored: false });
   if (h.length) spans.push({ builder: r.builderSlug, days: Math.round((Date.parse(RUN.ymd) - Date.parse(h[h.length - 1].date)) / 864e5), censored: true });
 }
