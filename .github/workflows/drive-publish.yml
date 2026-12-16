@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # lets this job dispatch the social-card and metrics workflows
 
 concurrency:
   group: drive-publish
@@ -35,27 +36,13 @@ jobs:
         id: pull
         run: node scripts/drive-publish.mjs
 
-      - name: Commit feed, buyer news and Hot Sheet (email reads the Hot Sheet)
-        if: steps.pull.outputs.changed == 'true'
-        run: |
-          git config user.name "nhd-drive-publish-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add reporting/incentive-sweep/publishable-latest.json reporting/buyer-news.json team/hot-sheet-digest.html
-          git commit -m "Daily sweep ${{ steps.pull.outputs.date }}: feed, buyer news, Hot Sheet"
-          git push
-
-      - name: Merge feed into incentives.json (gated)
+      - name: Merge feed into incentives.json (gated, nothing committed yet)
         if: steps.pull.outputs.changed == 'true'
         run: |
           node scripts/publish-incentives.mjs
           node check_consistency.cjs
-          git add incentives.json reporting/incentive-sweep/new-page-candidates.json
-          if git diff --cached --quiet; then echo "No incentive changes."; else
-            git commit -m "Publish incentive sweep feed ${{ steps.pull.outputs.date }}"
-            git push
-          fi
 
-      - name: Refresh Concession Index (gated)
+      - name: Refresh Concession Index (gated, nothing committed yet)
         if: steps.pull.outputs.changed == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -63,8 +50,24 @@ jobs:
         run: |
           node scripts/sweep.mjs
           node check_consistency.cjs
-          git add concession-index.json score-history.json reporting/ incentives-data.js
-          if git diff --cached --quiet; then echo "No index changes."; else
-            git commit -m "Concession Index sweep ${{ steps.pull.outputs.date }}"
+
+      # ONE commit, ONE Netlify deploy per day (2026-12-16 efficiency change).
+      # Every production deploy costs Netlify credits, and the old chain made
+      # 3-4 deploys each morning. Nothing is committed unless every gate above
+      # passed, so a failed check can no longer leave a half-published day.
+      - name: Commit everything once
+        if: steps.pull.outputs.changed == 'true'
+        run: |
+          git config user.name "nhd-drive-publish-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add reporting/ team/hot-sheet-digest.html incentives.json incentives-data.js concession-index.json score-history.json
+          if git diff --cached --quiet; then echo "Nothing to commit."; else
+            git commit -m "Daily sweep ${{ steps.pull.outputs.date }}: feed, buyer news, Hot Sheet, index"
             git push
+            # workflow_dispatch is the one event GITHUB_TOKEN may start, so these
+            # run once per real publish, never on the no-op 10-minute polls.
+            gh workflow run derive-metrics.yml || true
+            gh workflow run social-render.yml || true
           fi
+        env:
+          GH_TOKEN: ${{ github.token }}

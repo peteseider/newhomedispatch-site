@@ -11,12 +11,11 @@ name: Concession Index sweep
 # is the same-day backstop for that, see NHD Automations.
 
 on:
-  schedule:
-    - cron: '30 11 * * *'   # ~6:30 AM CT (CDT) — morning anchor
-    - cron: '30 15 * * *'   # ~10:30 AM CT (CDT) — midday freshness
-    - cron: '30 19 * * *'   # ~2:30 PM CT (CDT) — afternoon freshness
-    - cron: '30 23 * * *'   # ~6:30 PM CT (CDT) — evening anchor
-  workflow_dispatch:         # lets you run it on demand from the Actions tab
+  # Manual only (changed 2026-12-16). The daily publish job already refreshes the
+  # index once per morning right after the verified sweep lands. The old four
+  # cron slots only re-stamped the timestamp with no new verification, which
+  # implied freshness the data did not have and cost four Netlify deploys a day.
+  workflow_dispatch:         # run on demand from the Actions tab
 
 permissions:
   contents: write            # allows the workflow to commit the updated JSON

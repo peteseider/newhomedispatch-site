@@ -1,8 +1,9 @@
 name: Social cards render
 
 # Renders the five branded social cards from the live data and commits them to
-# share/. Fires automatically after every Concession Index sweep (workflow_run),
-# plus its own twice-daily cron as a backstop, plus manual dispatch. Separate
+# share/. Dispatched by the daily publish job after it commits (and after a manual
+# Concession Index sweep), plus manual dispatch. The twice-daily backstop crons were removed 2026-12-16 (each extra
+# commit was another paid Netlify deploy). Separate
 # from incentive-sweep.yml on purpose, so it can never break the data/site
 # publish. Optionally uploads to Google Drive if GDRIVE_SA is set.
 
@@ -10,9 +11,6 @@ on:
   workflow_run:
     workflows: ["Concession Index sweep"]
     types: [completed]
-  schedule:
-    - cron: '45 11 * * *'   # ~6:45 AM CT (CDT) backstop
-    - cron: '45 23 * * *'   # ~6:45 PM CT (CDT) backstop
   workflow_dispatch:
 
 permissions:

@@ -7,9 +7,7 @@ name: Quant sensors
 
 on:
   schedule:
-    - cron: '45 11 * * *'    # ~6:45 AM CT
-    - cron: '45 23 * * *'    # ~6:45 PM CT
-    - cron: '0 10 * * 1'     # Monday ~5:00 AM CT (permits emphasis)
+    - cron: '45 11 * * *'    # ~6:45 AM CT, once daily (evening and Monday runs removed 2026-12-16)
   workflow_dispatch:
 
 permissions:
