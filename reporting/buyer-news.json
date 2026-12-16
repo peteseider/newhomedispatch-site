@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-10",
- "sectionTitle": "What changed beyond the sales office",
- "primary": {
-  "headline": "Travis County Approves $6.8 Million in Turner's Crossing PID Bonds, With Lower Assessments Expected for Future Homeowners",
-  "publisher": "My Neighborhood News",
-  "publishedAt": "2026-11-27",
-  "sourceUrl": "https://myneighborhoodnews.com/travis-county-approves-6-8-million-in-turner-s-crossing-pid-bonds-with-lower-assessments-expected-for-future-homeowners",
-  "geography": [
-   "Austin, TX",
-   "Travis County",
-   "Turner's Crossing (PID Improvement Area No. 4)"
-  ],
-  "topics": [
-   "PID bonds",
-   "assessment rate",
-   "infrastructure financing",
-   "buyer pocketbook",
-   "new-construction supply"
-  ],
-  "affectedAreas": [
-   "Turner's Crossing"
-  ],
-  "summary": "The Travis County Development Authority approved, at its November 17 meeting, the issuance and sale of approximately $6.8 million in contract assessment revenue bonds for Turner's Crossing Improvement Area No. 4 -- a roughly 49-acre, 199-planned-single-family-home section of the Turner's Crossing PID, which is also an active Tri Pointe Homes community currently advertising incentives in this sweep. Pricing carried a reported true interest cost of about 6.35%, with bond closing planned for December 15, 2026. The county says the pricing is expected to reduce annual per-lot assessments by roughly $235-$260 versus September's earlier financing-schedule estimates, putting the revised estimated annual assessment at about $2,674 for certain 45-foot lots and $2,988 for certain 50-foot lots.",
-  "buyerImplication": "This is a concrete, dollar-specific example of what a Public Improvement District (PID) assessment actually costs a homeowner annually, in an active new-construction community (Turner's Crossing) that this sweep already tracks for builder incentives. PID assessments are a separate, multi-year obligation layered on top of the home price and standard property taxes -- the article is explicit that the lower figures are not a rebate or credit, just a revised (still real) annual bill. Builder-advertised rate buydowns and closing-cost credits at Turner's Crossing do not offset this separate PID obligation.",
-  "buyerAction": "Before buying any PID- or MUD-financed new-construction home, ask the builder or sales office for the actual current assessment roll and the specific per-lot annual PID/MUD assessment for the lot you are considering -- not just the city/county property tax rate. Estimates can and do change between a bond's initial pricing and its final sale (as this story shows), so get the number that applies to your specific lot, in writing, before signing.",
-  "localityScore": 28,
-  "buyerImpactScore": 19,
-  "newConstructionScore": 19,
-  "recencyScore": 7,
-  "sourceQualityScore": 7,
-  "totalScore": 80,
-  "confidence": "High on the underlying story (My Neighborhood News, 2026-11-27). It reports a Travis County Development Authority vote on Nov. 17, 2026; bond closing is planned for Dec. 15, 2026. The article does not name the developer or state the per-lot total over the life of the bond.",
-  "reviewedAt": "2026-12-10",
-  "status": "approved"
- },
- "secondary": []
+  "updated": "2026-12-16",
+  "sectionTitle": "What changed beyond the sales office",
+  "primary": {
+    "headline": "Travis County Approves $6.8 Million in Turner's Crossing PID Bonds, With Lower Assessments Expected for Future Homeowners",
+    "publisher": "My Neighborhood News",
+    "publishedAt": "2026-11-27",
+    "sourceUrl": "https://myneighborhoodnews.com/travis-county-approves-6-8-million-in-turner-s-crossing-pid-bonds-with-lower-assessments-expected-for-future-homeowners",
+    "geography": [
+      "Austin, TX",
+      "Travis County",
+      "Turner's Crossing (PID Improvement Area No. 4)"
+    ],
+    "topics": [
+      "PID bonds",
+      "assessment rate",
+      "infrastructure financing",
+      "buyer pocketbook",
+      "new-construction supply"
+    ],
+    "affectedAreas": [
+      "Turner's Crossing"
+    ],
+    "summary": "The Travis County Development Authority approved, at its November 17 meeting, the issuance and sale of approximately $6.8 million in contract assessment revenue bonds for Turner's Crossing Improvement Area No. 4, a roughly 49-acre, 199-planned-single-family-home section of the Turner's Crossing PID, which is also an active Tri Pointe Homes community currently advertising incentives in this sweep. Pricing carried a reported true interest cost of about 6.35%, with bond closing planned for December 15, 2026. The county says the pricing is expected to reduce annual per-lot assessments by roughly $235-$260 versus September's earlier financing-schedule estimates, putting the revised estimated annual assessment at about $2,674 for certain 45-foot lots and $2,988 for certain 50-foot lots.",
+    "buyerImplication": "This is a concrete, dollar-specific example of what a Public Improvement District (PID) assessment actually costs a homeowner annually, in an active new-construction community (Turner's Crossing) that this sweep already tracks for builder incentives. PID assessments are a separate, multi-year obligation layered on top of the home price and standard property taxes, the article is explicit that the lower figures are not a rebate or credit, just a revised (still real) annual bill. Builder-advertised rate buydowns and closing-cost credits at Turner's Crossing do not offset this separate PID obligation.",
+    "buyerAction": "Before buying any PID- or MUD-financed new-construction home, ask the builder or sales office for the actual current assessment roll and the specific per-lot annual PID/MUD assessment for the lot you are considering, not just the city/county property tax rate. Estimates can and do change between a bond's initial pricing and its final sale (as this story shows), so get the number that applies to your specific lot, in writing, before signing.",
+    "localityScore": 28,
+    "buyerImpactScore": 19,
+    "newConstructionScore": 19,
+    "recencyScore": 4,
+    "sourceQualityScore": 7,
+    "totalScore": 77,
+    "confidence": "High on the underlying story (My Neighborhood News, 2026-11-27). It reports a Travis County Development Authority vote on Nov. 17, 2026; bond closing is planned for Dec. 15, 2026. The article does not name the developer or state the per-lot total over the life of the bond.",
+    "reviewedAt": "2026-12-15",
+    "status": "approved"
+  },
+  "secondary": []
 }
