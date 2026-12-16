@@ -3918,5 +3918,85 @@
     "advertisedValue": 40000,
     "firstFlagged": "2026-12-10",
     "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "del-webb",
+    "builder": "Del Webb",
+    "community": "Sun City Texas — Mystique (Distinctive)",
+    "advertisedValue": 99000,
+    "firstFlagged": "2026-12-16",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "del-webb",
+    "builder": "Del Webb",
+    "community": "Sun City Texas — Echelon",
+    "advertisedValue": 88999,
+    "firstFlagged": "2026-12-16",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "del-webb",
+    "builder": "Del Webb",
+    "community": "Sun City Texas — Mainstay (Distinctive)",
+    "advertisedValue": 79200,
+    "firstFlagged": "2026-12-16",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "del-webb",
+    "builder": "Del Webb",
+    "community": "Sun City Texas — Scenic Compass",
+    "advertisedValue": 67000,
+    "firstFlagged": "2026-12-16",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "del-webb",
+    "builder": "Del Webb",
+    "community": "Sun City Texas — Scenic Hallmark",
+    "advertisedValue": 60000,
+    "firstFlagged": "2026-12-16",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "richmond-american-homes",
+    "builder": "Richmond American Homes",
+    "community": "Foxfield",
+    "advertisedValue": 50009,
+    "firstFlagged": "2026-12-16",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "hakes-brothers",
+    "builder": "Hakes Brothers",
+    "community": "La Cima",
+    "advertisedValue": 48642,
+    "firstFlagged": "2026-12-16",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "del-webb",
+    "builder": "Del Webb",
+    "community": "Sun City Texas — Prestige (Distinctive)",
+    "advertisedValue": 35000,
+    "firstFlagged": "2026-12-16",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "tri-pointe-homes",
+    "builder": "Tri Pointe Homes",
+    "community": "Lariat (link slug reads \"capitol\")",
+    "advertisedValue": 35000,
+    "firstFlagged": "2026-12-16",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "keystone-homes",
+    "builder": "Keystone Homes",
+    "community": null,
+    "advertisedValue": 30000,
+    "firstFlagged": "2026-12-16",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
   }
 ]
