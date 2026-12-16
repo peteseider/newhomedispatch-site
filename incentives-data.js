@@ -44,9 +44,10 @@ window.NHD_INCENTIVES = {
     "2026-10-27",
     "2026-11-19",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
   ],
-  "updated": "2026-12-10",
+  "updated": "2026-12-16",
   "sample": false,
   "leverage": "High",
   "records": [
@@ -426,19 +427,19 @@ window.NHD_INCENTIVES = {
       "builder": "KB Home",
       "homeType": "Varies (confirm on site)",
       "incentiveType": "rate-special",
-      "advertisedValue": null,
+      "advertisedValue": 5000,
       "transferability": null,
       "buyerValueScore": null,
       "lenderTied": true,
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "",
-      "expires": "Purchase agreement signed by October 31, 2026, with rate lock within 30 days",
-      "source": "https://www.kbhome.com/special-low-rates",
+      "expires": "sign a purchase agreement by 12/31/2026",
+      "source": "https://www.kbhome.com/special-low-rate",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-11-19",
-      "prevValue": 5000,
-      "delta": -5000,
+      "lastObserved": "2026-12-16",
+      "prevValue": null,
+      "delta": 5000,
       "history": [
         {
           "date": "2026-07-27",
@@ -455,9 +456,13 @@ window.NHD_INCENTIVES = {
         {
           "value": 5000,
           "asOf": "2026-10-15"
+        },
+        {
+          "value": null,
+          "asOf": "2026-11-19"
         }
       ],
-      "note": "Source: https://www.kbhome.com/special-low-rates (builder-advertised) verified 2026-11-19.",
+      "note": "Source: https://www.kbhome.com/special-low-rate (builder-advertised) verified 2026-12-16.",
       "expired": false,
       "run": "AM"
     },
@@ -1051,20 +1056,20 @@ window.NHD_INCENTIVES = {
       "submarket": "",
       "builder": "Terrata Homes (by LGI)",
       "homeType": "Varies (confirm on site)",
-      "incentiveType": "credit-flex",
-      "advertisedValue": 25000,
+      "incentiveType": "price-cut",
+      "advertisedValue": 18600,
       "transferability": "Medium",
       "buyerValueScore": 20000,
-      "lenderTied": "unknown",
+      "lenderTied": false,
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "",
       "expires": "Sold and under contract by 12/31/2026",
       "source": "https://www.terratahomes.com/texas/austin",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-12-10",
-      "prevValue": null,
-      "delta": 25000,
+      "lastObserved": "2026-12-16",
+      "prevValue": 39670,
+      "delta": -21070,
       "history": [
         {
           "date": "2026-07-27",
@@ -1081,9 +1086,41 @@ window.NHD_INCENTIVES = {
         {
           "value": null,
           "asOf": "2026-11-19"
+        },
+        {
+          "value": 25000,
+          "asOf": "2026-12-10"
+        },
+        {
+          "value": 207972,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 130150,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 95000,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 93674,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 86300,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 60385,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 39670,
+          "asOf": "2026-12-16"
         }
       ],
-      "note": "Source: https://www.terratahomes.com/texas/austin (builder-advertised) verified 2026-12-10.",
+      "note": "Source: https://www.terratahomes.com/texas/austin (builder-advertised) verified 2026-12-16.",
       "expired": false,
       "run": "AM"
     },
@@ -1140,7 +1177,7 @@ window.NHD_INCENTIVES = {
       "expires": "No end date given; 'available for a limited number of new home starts'",
       "source": "https://www.ubh.com/2026-cash-back/",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-12-10",
+      "lastObserved": "2026-12-16",
       "prevValue": null,
       "delta": 10000,
       "history": [
@@ -1161,7 +1198,7 @@ window.NHD_INCENTIVES = {
           "asOf": "2026-11-19"
         }
       ],
-      "note": "Source: https://www.ubh.com/2026-cash-back/ (builder-advertised) verified 2026-12-10.",
+      "note": "Source: https://www.ubh.com/2026-cash-back/ (builder-advertised) verified 2026-12-16.",
       "expired": false,
       "run": "AM"
     },
@@ -1370,19 +1407,19 @@ window.NHD_INCENTIVES = {
       "builder": "Ashton Woods",
       "homeType": "Varies (confirm on site)",
       "incentiveType": "rate-special",
-      "advertisedValue": null,
+      "advertisedValue": 6500,
       "transferability": null,
       "buyerValueScore": null,
-      "lenderTied": "unknown",
+      "lenderTied": true,
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "",
-      "expires": "November 15, 2023 (per shared asterisk footnote: 'rate is only available until pool of funds is depleted or the rate expires on November 15, 2023'; contracts stated as due Oct 31–Nov 15, 2023, close by Dec 31, 2023)",
-      "source": "https://www.ashtonwoods.com/austin",
+      "expires": "Contracts written Dec 1, 2026 – Jan 3, 2027; home must close by Jan 31, 2027",
+      "source": "https://www.ashtonwoods.com/lp/aus-399-rate",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-11-19",
-      "prevValue": 70000,
-      "delta": -70000,
+      "lastObserved": "2026-12-16",
+      "prevValue": null,
+      "delta": 6500,
       "history": [
         {
           "value": null,
@@ -1395,9 +1432,13 @@ window.NHD_INCENTIVES = {
         {
           "value": 70000,
           "asOf": "2026-10-22"
+        },
+        {
+          "value": null,
+          "asOf": "2026-11-19"
         }
       ],
-      "note": "Source: https://www.ashtonwoods.com/austin (builder-advertised) verified 2026-11-19.",
+      "note": "Source: https://www.ashtonwoods.com/lp/aus-399-rate (builder-advertised) verified 2026-12-16.",
       "expired": false,
       "run": "AM"
     },
@@ -1676,20 +1717,20 @@ window.NHD_INCENTIVES = {
       "submarket": "",
       "builder": "Risewell Homes (formerly Landsea)",
       "homeType": "Varies (confirm on site)",
-      "incentiveType": "rate-special",
-      "advertisedValue": 10000,
+      "incentiveType": "credit-flex",
+      "advertisedValue": 25000,
       "transferability": null,
       "buyerValueScore": null,
-      "lenderTied": "unknown",
+      "lenderTied": true,
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "",
-      "expires": "limited-time (no specific date given)",
-      "source": "https://risewellhomes.com/promotions/region/austin",
+      "expires": "sold and under contract by 12/31/2026",
+      "source": "https://risewellhomes.com/texas/austin-new-homes",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-12-10",
-      "prevValue": null,
-      "delta": 10000,
+      "lastObserved": "2026-12-16",
+      "prevValue": 10000,
+      "delta": 15000,
       "history": [
         {
           "date": "2026-07-29",
@@ -1750,9 +1791,13 @@ window.NHD_INCENTIVES = {
         {
           "value": null,
           "asOf": "2026-11-19"
+        },
+        {
+          "value": 10000,
+          "asOf": "2026-12-10"
         }
       ],
-      "note": "Source: https://risewellhomes.com/promotions/region/austin (builder-advertised) verified 2026-12-10.",
+      "note": "Source: https://risewellhomes.com/texas/austin-new-homes (builder-advertised) verified 2026-12-16.",
       "expired": false,
       "run": "AM"
     },
@@ -2176,23 +2221,76 @@ window.NHD_INCENTIVES = {
       "submarket": "",
       "builder": "Pulte Homes",
       "homeType": "Varies (confirm on site)",
-      "incentiveType": "Flex cash",
-      "advertisedValue": null,
+      "incentiveType": "credit-flex",
+      "advertisedValue": 6000,
       "transferability": null,
       "buyerValueScore": null,
-      "lenderTied": "unknown",
+      "lenderTied": false,
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "",
-      "expires": "contract by July 31, 2025",
-      "source": "Builder-reported",
-      "confidence": "unverified",
-      "lastObserved": "2026-07-27",
-      "prevValue": null,
-      "delta": null,
-      "history": [],
-      "note": "EXPIRED (7/31/25) - stale prior-year disclaimer still displayed. Carried unchanged from PRIOR.",
-      "expired": true,
+      "expires": "2026-12-24",
+      "source": "https://www.pulte.com/homes/texas/austin",
+      "confidence": "builder-advertised",
+      "lastObserved": "2026-12-16",
+      "prevValue": 32035,
+      "delta": -26035,
+      "history": [
+        {
+          "value": null,
+          "asOf": "2026-07-27"
+        },
+        {
+          "value": 127628,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 121990,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 105940,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 105810,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 66590,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 56677,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 55800,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 51423,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 45680,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 35360,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 33600,
+          "asOf": "2026-12-16"
+        },
+        {
+          "value": 32035,
+          "asOf": "2026-12-16"
+        }
+      ],
+      "note": "Source: https://www.pulte.com/homes/texas/austin (builder-advertised) verified 2026-12-16.",
+      "expired": false,
       "run": "AM"
     },
     {
@@ -2654,18 +2752,18 @@ window.NHD_INCENTIVES = {
       "submarket": "",
       "builder": "MODUS / The George (condos)",
       "homeType": "Varies (confirm on site)",
-      "incentiveType": "temporary-buydown",
+      "incentiveType": "credit-flex",
       "advertisedValue": 40000,
       "transferability": "Unknown",
       "buyerValueScore": 20000,
-      "lenderTied": "unknown",
+      "lenderTied": true,
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "4.99% (structure not specified) -- alternative to the flex cash",
       "expires": "Listed under \"DECEMBER AT GEORGE\"; no explicit expiration date given",
-      "source": "https://www.liveatgeorgeatx.com/",
+      "source": "https://www.liveatgeorgeatx.com/buyers-choice/",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-12-10",
+      "lastObserved": "2026-12-16",
       "prevValue": 30000,
       "delta": 10000,
       "history": [
@@ -2694,7 +2792,7 @@ window.NHD_INCENTIVES = {
           "asOf": "2026-11-19"
         }
       ],
-      "note": "Source: https://www.liveatgeorgeatx.com/ (builder-advertised) verified 2026-12-10.",
+      "note": "Source: https://www.liveatgeorgeatx.com/buyers-choice/ (builder-advertised) verified 2026-12-16.",
       "expired": false,
       "run": "AM"
     },
@@ -2707,20 +2805,20 @@ window.NHD_INCENTIVES = {
       "submarket": "",
       "builder": "Megatel Homes",
       "homeType": "Varies (confirm on site)",
-      "incentiveType": "credit-flex",
-      "advertisedValue": 12000,
+      "incentiveType": "closing-costs",
+      "advertisedValue": 10000,
       "transferability": "Unknown",
       "buyerValueScore": 5000,
-      "lenderTied": "unknown",
+      "lenderTied": false,
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "2.99% FIXED (3.75% APR)",
       "expires": "For a Limited Time (no specific date)",
       "source": "https://www.megatelhomes.com/communities/austin-tx/austin",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-12-10",
-      "prevValue": 10000,
-      "delta": 2000,
+      "lastObserved": "2026-12-16",
+      "prevValue": 12000,
+      "delta": -2000,
       "history": [
         {
           "date": "2026-07-29",
@@ -2785,9 +2883,13 @@ window.NHD_INCENTIVES = {
         {
           "value": 10000,
           "asOf": "2026-12-10"
+        },
+        {
+          "value": 12000,
+          "asOf": "2026-12-10"
         }
       ],
-      "note": "Source: https://www.megatelhomes.com/communities/austin-tx/austin (builder-advertised) verified 2026-12-10.",
+      "note": "Source: https://www.megatelhomes.com/communities/austin-tx/austin (builder-advertised) verified 2026-12-16.",
       "expired": false,
       "run": "AM"
     },
@@ -2800,20 +2902,20 @@ window.NHD_INCENTIVES = {
       "submarket": "",
       "builder": "D.R. Horton",
       "homeType": "Varies (confirm on site)",
-      "incentiveType": "closing-costs",
-      "advertisedValue": 10000,
+      "incentiveType": "price-cut",
+      "advertisedValue": 12500,
       "transferability": "Unknown",
       "buyerValueScore": 25000,
-      "lenderTied": true,
+      "lenderTied": false,
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "",
       "expires": "Homes must go under contract 12/01/2026-12/31/2026 and close by 2/28/2027. Offer expires 12/31/2026.",
       "source": "https://www.drhorton.com/texas/austin/manor/palomino",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-12-10",
-      "prevValue": 5120,
-      "delta": 4880,
+      "lastObserved": "2026-12-16",
+      "prevValue": 25000,
+      "delta": -12500,
       "history": [
         {
           "date": "2026-07-29",
@@ -2862,9 +2964,17 @@ window.NHD_INCENTIVES = {
         {
           "value": 5120,
           "asOf": "2026-11-19"
+        },
+        {
+          "value": 10000,
+          "asOf": "2026-12-10"
+        },
+        {
+          "value": 25000,
+          "asOf": "2026-12-16"
         }
       ],
-      "note": "Source: https://www.drhorton.com/texas/austin/manor/palomino (builder-advertised) verified 2026-12-10.",
+      "note": "Source: https://www.drhorton.com/texas/austin/manor/palomino (builder-advertised) verified 2026-12-16.",
       "expired": false,
       "run": "AM"
     },
@@ -2881,14 +2991,14 @@ window.NHD_INCENTIVES = {
       "advertisedValue": 40000,
       "transferability": "Unknown",
       "buyerValueScore": null,
-      "lenderTied": "unknown",
+      "lenderTied": false,
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "",
       "expires": "limited time",
       "source": "https://giddenshomes.com/",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-12-10",
+      "lastObserved": "2026-12-16",
       "prevValue": null,
       "delta": 40000,
       "history": [
@@ -2917,7 +3027,7 @@ window.NHD_INCENTIVES = {
           "asOf": "2026-11-19"
         }
       ],
-      "note": "Source: https://giddenshomes.com/ (builder-advertised) verified 2026-12-10.",
+      "note": "Source: https://giddenshomes.com/ (builder-advertised) verified 2026-12-16.",
       "expired": false,
       "run": "AM"
     },
@@ -2964,19 +3074,19 @@ window.NHD_INCENTIVES = {
       "builder": "Flintrock Builders",
       "homeType": "Varies (confirm on site)",
       "incentiveType": "credit-flex",
-      "advertisedValue": 50000,
+      "advertisedValue": 40000,
       "transferability": "Unknown",
       "buyerValueScore": null,
-      "lenderTied": true,
+      "lenderTied": false,
       "taxRate": null,
       "taxNote": "",
       "ratePromo": "",
       "expires": "November 30, 2026",
-      "source": "https://flintrockbuilders.com/promotions/",
+      "source": "https://flintrockbuilders.com/",
       "confidence": "builder-advertised",
-      "lastObserved": "2026-12-09",
-      "prevValue": null,
-      "delta": 50000,
+      "lastObserved": "2026-12-16",
+      "prevValue": 50000,
+      "delta": -10000,
       "history": [
         {
           "date": "2026-07-29",
@@ -3013,73 +3123,32 @@ window.NHD_INCENTIVES = {
         {
           "value": null,
           "asOf": "2026-11-19"
+        },
+        {
+          "value": 50000,
+          "asOf": "2026-12-16"
         }
       ],
-      "note": "Source: https://flintrockbuilders.com/promotions/ (builder-advertised) verified 2026-12-09.",
+      "note": "Source: https://flintrockbuilders.com/ (builder-advertised) verified 2026-12-16.",
       "expired": false,
       "run": "AM"
     }
   ],
   "promos": [
     {
-      "id": "stylecraft-homes-permanent-5.25-fha",
       "builder": "Stylecraft Homes",
       "community": null,
-      "promo": "Season of Savings: promotional financing rate offer of 5.25% (6.017% APR), 30-year fixed FHA, paid for by Stylecraft via featured lender Kangaroo Home Lending; new contracts must close by December 28, 2026.",
-      "expires": "December 28, 2026 (close-by deadline)",
-      "lastObserved": "2026-12-10",
-      "firstObserved": "at least 2026-11-15 (flagged into promos[] starting 2026-11-16)",
-      "confidence": "unverified",
-      "source": "Builder-reported",
-      "note": "HELD as unverified pending direct confirmation with Stylecraft; 26th consecutive flagged run. Close-by deadline (Dec 28) is now 18 days away."
+      "confidence": "builder-advertised"
     },
     {
-      "id": "milestone-permanent-4.99-30yr",
       "builder": "MileStone Community Builders",
       "community": null,
-      "promo": "30-year fixed-rate offer: 4.99% (5.116% APR conventional / 5.845% APR FHA), same rate for life of loan, via preferred lender Mission Mortgage; eligible homes closing by December 31, 2026.",
-      "expires": "December 31, 2026 (close-by deadline)",
-      "lastObserved": "2026-12-10",
-      "firstObserved": "2026-12-01",
-      "confidence": "unverified",
-      "source": "Builder-reported",
-      "note": "HELD, 10th consecutive flagged run. Terms unchanged. Today's sweep also found MileStone's price-cut itemization expanded substantially (Buda, Manor, Kyle x2, Round Rock) vs yesterday's narrower Foxfield-only capture -- a capture-granularity improvement, not a new round of cuts."
+      "confidence": "builder-advertised"
     },
     {
-      "id": "chesmar-homes-permanent-fha-conv-va",
-      "builder": "Chesmar Homes",
-      "community": null,
-      "promo": "Imagine Happier Bonus: 30-year fixed-rate financing via HomeAmerican Mortgage Corp (Chesmar affiliate) -- FHA 4.999% (5.737% APR), Conventional 5.375% (5.508% APR), VA 4.999% (5.287% APR); purchase agreement signed 10/19/26-12/15/26, close by 12/31/26.",
-      "expires": "December 31, 2026 (close-by deadline); contract-signing window closes December 15, 2026",
-      "lastObserved": "2026-12-10",
-      "firstObserved": "2026-12-02",
-      "confidence": "unverified",
-      "source": "Builder-reported",
-      "note": "HELD, 9th consecutive flagged run. Contract-signing window closes in 5 days (Dec 15)."
-    },
-    {
-      "id": "david-weekley-homes-permanent-5.99-fixed",
-      "builder": "David Weekley Homes",
-      "community": null,
-      "promo": "Fixed-Rate Mortgage option: a fixed interest rate as low as 5.99% (6.296% APR), life of loan, via affiliate lender Priority Home Mortgage, L.P. (80% David Weekley-owned); purchase and close on a select Austin-area Quick Move-In Home between October 7 and December 15, 2026.",
-      "expires": "December 15, 2026 (purchase-and-close deadline)",
-      "lastObserved": "2026-12-10",
-      "firstObserved": "at least 2026-12-03",
-      "confidence": "unverified",
-      "source": "Builder-reported",
-      "note": "HELD, 7th consecutive run. Close-by deadline (Dec 15) is 5 days away -- expect it to roll off or renew soon."
-    },
-    {
-      "id": "starlight-homes-permanent-3.99-30yr",
       "builder": "Starlight Homes",
       "community": null,
-      "promo": "Lower your monthly payments by taking advantage of a 3.99% (4.22% APR) 30-year fixed interest rate on select inventory homes (FHA/VA, 3.5% down, min. 640 FICO, primary residence), via affiliated lenders Velocio Mortgage or Trailblazer Mortgage. Contracts executed Dec 1-31, 2026; close by Jan 31, 2027.",
-      "expires": "January 31, 2027 (closing deadline); program may end early if funds are depleted",
-      "lastObserved": "2026-12-10",
-      "firstObserved": "2026-12-08",
-      "confidence": "unverified",
-      "source": "Builder-reported",
-      "note": "HELD, 3rd consecutive run at same terms."
+      "confidence": "builder-advertised"
     }
   ]
 };
