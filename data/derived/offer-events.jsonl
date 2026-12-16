@@ -1027,3 +1027,13 @@
 {"t":"2026-12-15T08:47:55.803Z","runKey":"2026-12-15-AM","type":"expired_but_displayed","id":"inc311","builder":"del-webb","community":"","expires":"06/28/25-07/31/2025"}
 {"t":"2026-12-15T22:41:54.413Z","runKey":"2026-12-15-PM","type":"expired_but_displayed","id":"inc311","builder":"del-webb","community":"","expires":"06/28/25-07/31/2025"}
 {"t":"2026-12-16T07:26:21.767Z","runKey":"2026-12-16-AM","type":"expired_but_displayed","id":"inc311","builder":"del-webb","community":"","expires":"06/28/25-07/31/2025"}
+{"t":"2026-12-16T20:25:37.718Z","runKey":"2026-11-18-EARNINGS","key":"dr-horton|0000882184-26-000157","type":"earnings_filing","builder":"dr-horton","form":"10-K","filed":"2026-11-18"}
+{"t":"2026-12-16T20:25:38.809Z","runKey":"2026-10-02-EARNINGS","key":"lennar|0001628280-26-064557","type":"earnings_filing","builder":"lennar","form":"10-Q","filed":"2026-10-02"}
+{"t":"2026-12-16T20:25:39.851Z","runKey":"2026-10-22-EARNINGS","key":"pulte-homes|0000822416-26-000043","type":"earnings_filing","builder":"pulte-homes","form":"10-Q","filed":"2026-10-22"}
+{"t":"2026-12-16T20:25:41.172Z","runKey":"2026-10-08-EARNINGS","key":"kb-home|0000795266-26-000071","type":"earnings_filing","builder":"kb-home","form":"10-Q","filed":"2026-10-08"}
+{"t":"2026-12-16T20:25:45.920Z","runKey":"2026-10-29-EARNINGS","key":"century-communities|0001576940-26-000071","type":"earnings_filing","builder":"century-communities","form":"10-Q","filed":"2026-10-29"}
+{"t":"2026-12-16T20:25:47.573Z","runKey":"2026-11-03-EARNINGS","key":"lgi-homes|0001580670-26-000088","type":"earnings_filing","builder":"lgi-homes","form":"10-Q","filed":"2026-11-03"}
+{"t":"2026-12-16T20:25:47.573Z","runKey":"2026-08-04-EARNINGS","key":"lgi-homes|0001580670-26-000072","type":"earnings_filing","builder":"lgi-homes","form":"10-Q","filed":"2026-08-04"}
+{"t":"2026-12-16T20:25:48.663Z","runKey":"2026-10-23-EARNINGS","key":"mi-homes|0000799292-26-000033","type":"earnings_filing","builder":"mi-homes","form":"10-Q","filed":"2026-10-23"}
+{"t":"2026-12-16T20:25:49.974Z","runKey":"2026-11-05-EARNINGS","key":"tri-pointe|0001561680-26-000047","type":"earnings_filing","builder":"tri-pointe","form":"10-Q","filed":"2026-11-05"}
+{"t":"2026-12-16T20:25:49.974Z","runKey":"2026-08-13-EARNINGS","key":"tri-pointe|0001561680-26-000040","type":"earnings_filing","builder":"tri-pointe","form":"10-Q","filed":"2026-08-13"}

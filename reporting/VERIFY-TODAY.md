@@ -1,16 +1,23 @@
-# Verify Today (2026-08-03)
+# Verify Today (2026-12-16)
 Ranked worklist. Twenty minutes here grows the published tape fastest.
 
-1. [60] CHECK Del Webb (Sun City Texas) at : offer shows expired 06/28/25-07/31/2025. Renewed, extended, or gone? (Feeds the Renewal Ledger.)
-2. [50] VERIFY district rate for Caliterra (Dripping Springs): Caliterra (total tax). Source: county appraisal district. Unblocks a sellable tax card.
-3. [50] VERIFY district rate for Sweetwater (Bee Cave): Lazy Nine MUD #1B. Source: https://www.brb.texas.gov/. Unblocks a sellable tax card.
-4. [50] VERIFY district rate for Pioneer Crossing (Austin): Northtown MUD. Source: https://northtownmud.org/taxrate.html. Unblocks a sellable tax card.
-5. [50] VERIFY district rate for Paloma Lake (Round Rock): Paloma Lake MUD #1. Source: https://www.wilcotx.gov/760/Tax-Rates. Unblocks a sellable tax card.
-6. [50] VERIFY district rate for Siena (Hutto): Siena MUD #1. Source: https://www.wilcotx.gov/760/Tax-Rates. Unblocks a sellable tax card.
-7. [50] VERIFY district rate for Berry Creek Highlands (Georgetown): Berry Creek Highlands MUD. Source: https://www.wilcotx.gov/760/Tax-Rates. Unblocks a sellable tax card.
-8. [50] VERIFY district rate for Highlands at Mayfield Ranch (Round Rock): Highlands at Mayfield Ranch MUD. Source: https://www.wilcotx.gov/760/Tax-Rates. Unblocks a sellable tax card.
-9. [50] VERIFY district rate for Parkside on the River (Liberty Hill): Parkside on the River MUD #1. Source: https://www.wilcotx.gov/760/Tax-Rates. Unblocks a sellable tax card.
-10. [50] VERIFY district rate for Altessa (Bastrop): Altessa MUD. Source: https://bastropcad.org/. Unblocks a sellable tax card.
-11. [50] VERIFY district rate for Trinity Ranch (Elgin): Elgin MUD. Source: https://bastropcad.org/taxing-units/. Unblocks a sellable tax card.
-12. [50] VERIFY district rate for 6 Creeks (Kyle): 6 Creeks PID. Source: https://www.municipalbonds.com/. Unblocks a sellable tax card.
-13. [50] VERIFY district rate for Cimarron Hills (Georgetown): Cimarron Hills PID. Source: https://www.wilcotx.gov/756/Public-Improvement-Districts-PIDs. Unblocks a sellable tax card.
+1. [60] RECONFIRM Brohn Homes at : last observed 2026-11-19 (27d ago)
+2. [60] RECONFIRM Brohn Homes at : last observed 2026-07-29 (140d ago)
+3. [60] RECONFIRM Brookfield Residential at : last observed 2026-07-29 (140d ago)
+4. [60] RECONFIRM Brookfield Residential at : last observed 2026-07-29 (140d ago)
+5. [60] RECONFIRM Coventry Homes at : last observed 2026-07-29 (140d ago)
+6. [60] RECONFIRM David Weekley at : last observed 2026-08-03 (135d ago)
+7. [60] RECONFIRM David Weekley at : last observed 2026-07-27 (142d ago)
+8. [60] RECONFIRM D.R. Horton at : last observed 2026-07-27 (142d ago)
+9. [60] RECONFIRM D.R. Horton at : last observed 2026-07-27 (142d ago)
+10. [60] RECONFIRM DRB Homes at : last observed 2026-07-29 (140d ago)
+11. [60] RECONFIRM Pacesetter Homes at : last observed 2026-08-03 (135d ago)
+12. [60] RECONFIRM Perry Homes at : last observed 2026-08-18 (120d ago)
+13. [60] RECONFIRM Tri Pointe Homes at : last observed 2026-07-29 (140d ago)
+14. [60] RECONFIRM Tri Pointe Homes at : last observed 2026-07-29 (140d ago)
+15. [60] RECONFIRM Century Communities at : last observed 2026-11-19 (27d ago)
+16. [60] RECONFIRM Century Communities at : last observed 2026-07-27 (142d ago)
+17. [60] RECONFIRM Del Webb (Sun City Texas) at : last observed 2026-07-27 (142d ago)
+18. [60] RECONFIRM Del Webb (Sun City Texas) at : last observed 2026-07-29 (140d ago)
+19. [60] RECONFIRM Scott Felder Homes at : last observed 2026-07-27 (142d ago)
+20. [60] RECONFIRM Blackburn Homes at : last observed 2026-10-27 (50d ago)

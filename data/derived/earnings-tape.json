@@ -2,7 +2,7 @@
   "schema": "nhd-earnings-tape-v1",
   "metric": "Public builder quarterly revenue, gross profit, gross margin (consolidated national, SEC XBRL)",
   "source": "https://data.sec.gov (EDGAR XBRL)",
-  "lastUpdated": "2026-08-03T18:22:31.158Z",
+  "lastUpdated": "2026-12-16T20:25:36.491Z",
   "builders": {
     "dr-horton": {
       "cik": "0000882184",
@@ -80,14 +80,6 @@
       "cik": "0000920760",
       "quarters": [
         {
-          "end": "2024-02-29",
-          "fp": "Q1",
-          "fy": 2025,
-          "revenue": 7312930000,
-          "grossProfit": null,
-          "grossMarginPct": null
-        },
-        {
           "end": "2024-05-31",
           "fp": "Q2",
           "fy": 2025,
@@ -122,7 +114,7 @@
         {
           "end": "2025-08-31",
           "fp": "Q3",
-          "fy": 2025,
+          "fy": 2026,
           "revenue": 8810278000,
           "grossProfit": null,
           "grossMarginPct": null
@@ -140,6 +132,14 @@
           "fp": "Q2",
           "fy": 2026,
           "revenue": 7939872000,
+          "grossProfit": null,
+          "grossMarginPct": null
+        },
+        {
+          "end": "2026-08-31",
+          "fp": "Q3",
+          "fy": 2026,
+          "revenue": 8046119000,
           "grossProfit": null,
           "grossMarginPct": null
         }
@@ -382,14 +382,6 @@
       "cik": "0001576940",
       "quarters": [
         {
-          "end": "2024-03-31",
-          "fp": "Q1",
-          "fy": 2025,
-          "revenue": 948543000,
-          "grossProfit": null,
-          "grossMarginPct": null
-        },
-        {
           "end": "2024-06-30",
           "fp": "Q2",
           "fy": 2025,
@@ -424,7 +416,7 @@
         {
           "end": "2025-09-30",
           "fp": "Q3",
-          "fy": 2025,
+          "fy": 2026,
           "revenue": 980284000,
           "grossProfit": null,
           "grossMarginPct": null
@@ -444,6 +436,14 @@
           "revenue": 927227000,
           "grossProfit": null,
           "grossMarginPct": null
+        },
+        {
+          "end": "2026-09-30",
+          "fp": "Q3",
+          "fy": 2026,
+          "revenue": 864467000,
+          "grossProfit": null,
+          "grossMarginPct": null
         }
       ],
       "noData": false,
@@ -453,22 +453,6 @@
     "lgi-homes": {
       "cik": "0001580670",
       "quarters": [
-        {
-          "end": "2023-09-30",
-          "fp": "Q3",
-          "fy": 2024,
-          "revenue": 617539000,
-          "grossProfit": null,
-          "grossMarginPct": null
-        },
-        {
-          "end": "2024-03-31",
-          "fp": "Q1",
-          "fy": 2025,
-          "revenue": 390851000,
-          "grossProfit": null,
-          "grossMarginPct": null
-        },
         {
           "end": "2024-06-30",
           "fp": "Q2",
@@ -496,16 +480,16 @@
         {
           "end": "2025-06-30",
           "fp": "Q2",
-          "fy": 2025,
-          "revenue": 483485000,
+          "fy": 2026,
+          "revenue": 488242000,
           "grossProfit": null,
           "grossMarginPct": null
         },
         {
           "end": "2025-09-30",
           "fp": "Q3",
-          "fy": 2025,
-          "revenue": 396632000,
+          "fy": 2026,
+          "revenue": 403501000,
           "grossProfit": null,
           "grossMarginPct": null
         },
@@ -514,6 +498,22 @@
           "fp": "Q1",
           "fy": 2026,
           "revenue": 319736000,
+          "grossProfit": null,
+          "grossMarginPct": null
+        },
+        {
+          "end": "2026-06-30",
+          "fp": "Q2",
+          "fy": 2026,
+          "revenue": 516048000,
+          "grossProfit": null,
+          "grossMarginPct": null
+        },
+        {
+          "end": "2026-09-30",
+          "fp": "Q3",
+          "fy": 2026,
+          "revenue": 444464000,
           "grossProfit": null,
           "grossMarginPct": null
         }
@@ -525,14 +525,6 @@
     "mi-homes": {
       "cik": "0000799292",
       "quarters": [
-        {
-          "end": "2024-03-31",
-          "fp": "Q1",
-          "fy": 2025,
-          "revenue": 1046703000,
-          "grossProfit": null,
-          "grossMarginPct": null
-        },
         {
           "end": "2024-06-30",
           "fp": "Q2",
@@ -568,7 +560,7 @@
         {
           "end": "2025-09-30",
           "fp": "Q3",
-          "fy": 2025,
+          "fy": 2026,
           "revenue": 1131791000,
           "grossProfit": null,
           "grossMarginPct": null
@@ -586,6 +578,14 @@
           "fp": "Q2",
           "fy": 2026,
           "revenue": 1063258000,
+          "grossProfit": null,
+          "grossMarginPct": null
+        },
+        {
+          "end": "2026-09-30",
+          "fp": "Q3",
+          "fy": 2026,
+          "revenue": 1076069000,
           "grossProfit": null,
           "grossMarginPct": null
         }
