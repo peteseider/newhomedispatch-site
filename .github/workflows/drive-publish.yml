@@ -1,0 +1,70 @@
+name: Daily publish from Drive queue
+
+# No-Chrome daily publish bridge (added 2026-12-15). The daily sweep (a Claude
+# scheduled task) drops today's feed, buyer news and Hot Sheet into a public-
+# link Google Drive folder. This workflow picks them up, validates them, and
+# commits them so Netlify deploys before the 6:30 AM CT Hot Sheet email.
+# It replaces the Chrome-dependent "bridge" session. Idempotent: once the site
+# has today's date it does nothing. Times are UTC (12:30 UTC = 6:30 AM CST).
+# Commits made with GITHUB_TOKEN do not trigger other workflows, so this job
+# runs the incentive merge and the Concession Index refresh itself.
+
+on:
+  schedule:
+    - cron: '*/10 11-14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: drive-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Pull today's files from the Drive queue
+        id: pull
+        run: node scripts/drive-publish.mjs
+
+      - name: Commit feed, buyer news and Hot Sheet (email reads the Hot Sheet)
+        if: steps.pull.outputs.changed == 'true'
+        run: |
+          git config user.name "nhd-drive-publish-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add reporting/incentive-sweep/publishable-latest.json reporting/buyer-news.json team/hot-sheet-digest.html
+          git commit -m "Daily sweep ${{ steps.pull.outputs.date }}: feed, buyer news, Hot Sheet"
+          git push
+
+      - name: Merge feed into incentives.json (gated)
+        if: steps.pull.outputs.changed == 'true'
+        run: |
+          node scripts/publish-incentives.mjs
+          node check_consistency.cjs
+          git add incentives.json reporting/incentive-sweep/new-page-candidates.json
+          if git diff --cached --quiet; then echo "No incentive changes."; else
+            git commit -m "Publish incentive sweep feed ${{ steps.pull.outputs.date }}"
+            git push
+          fi
+
+      - name: Refresh Concession Index (gated)
+        if: steps.pull.outputs.changed == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SWEEP_MODEL: ${{ vars.SWEEP_MODEL }}
+        run: |
+          node scripts/sweep.mjs
+          node check_consistency.cjs
+          git add concession-index.json score-history.json reporting/ incentives-data.js
+          if git diff --cached --quiet; then echo "No index changes."; else
+            git commit -m "Concession Index sweep ${{ steps.pull.outputs.date }}"
+            git push
+          fi
