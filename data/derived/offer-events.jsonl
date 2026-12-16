@@ -1037,3 +1037,4 @@
 {"t":"2026-12-16T20:25:48.663Z","runKey":"2026-10-23-EARNINGS","key":"mi-homes|0000799292-26-000033","type":"earnings_filing","builder":"mi-homes","form":"10-Q","filed":"2026-10-23"}
 {"t":"2026-12-16T20:25:49.974Z","runKey":"2026-11-05-EARNINGS","key":"tri-pointe|0001561680-26-000047","type":"earnings_filing","builder":"tri-pointe","form":"10-Q","filed":"2026-11-05"}
 {"t":"2026-12-16T20:25:49.974Z","runKey":"2026-08-13-EARNINGS","key":"tri-pointe|0001561680-26-000040","type":"earnings_filing","builder":"tri-pointe","form":"10-Q","filed":"2026-08-13"}
+{"t":"2026-12-16T22:41:45.508Z","runKey":"2026-12-16-PM","type":"expired_but_displayed","id":"inc311","builder":"del-webb","community":"","expires":"06/28/25-07/31/2025"}

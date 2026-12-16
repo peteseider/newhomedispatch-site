@@ -1,17 +1,17 @@
 {
   "schema": "nhd-incentive-half-life-v1",
   "metric": "Median days an advertised offer survives unchanged (offer persistence)",
-  "lastUpdated": "2026-12-16T16:49:45.077Z",
-  "runKey": "2026-12-16-AM",
+  "lastUpdated": "2026-12-16T22:41:45.508Z",
+  "runKey": "2026-12-16-PM",
   "mature": true,
   "maturityNote": null,
-  "completedSpansMedianDays": null,
-  "openSpansMedianDays": null,
+  "completedSpansMedianDays": 0,
+  "openSpansMedianDays": 140,
   "completedSpans": 232,
   "openSpans": 50,
   "byBuilder": {
     "brohn-homes": {
-      "completedMedian": null,
+      "completedMedian": 41.5,
       "open": 2
     },
     "brookfield": {
@@ -27,7 +27,7 @@
       "open": 2
     },
     "dr-horton": {
-      "completedMedian": null,
+      "completedMedian": 3,
       "open": 4
     },
     "drb": {
@@ -35,7 +35,7 @@
       "open": 1
     },
     "kb-home": {
-      "completedMedian": null,
+      "completedMedian": 18.5,
       "open": 1
     },
     "pacesetter": {
@@ -43,7 +43,7 @@
       "open": 1
     },
     "perry": {
-      "completedMedian": null,
+      "completedMedian": 1,
       "open": 1
     },
     "tri-pointe": {
@@ -51,7 +51,7 @@
       "open": 2
     },
     "century-communities": {
-      "completedMedian": null,
+      "completedMedian": 57.5,
       "open": 2
     },
     "del-webb": {
@@ -59,11 +59,11 @@
       "open": 3
     },
     "empire-communities": {
-      "completedMedian": null,
+      "completedMedian": 0,
       "open": 1
     },
     "terrata-homes": {
-      "completedMedian": null,
+      "completedMedian": 0,
       "open": 1
     },
     "scott-felder-homes": {
@@ -71,11 +71,11 @@
       "open": 1
     },
     "united-built-homes": {
-      "completedMedian": null,
+      "completedMedian": 2,
       "open": 1
     },
     "blackburn-homes": {
-      "completedMedian": null,
+      "completedMedian": 0,
       "open": 2
     },
     "aha-dream-homes": {
@@ -83,7 +83,7 @@
       "open": 1
     },
     "ashton-woods": {
-      "completedMedian": null,
+      "completedMedian": 35.5,
       "open": 2
     },
     "meritage": {
@@ -91,11 +91,11 @@
       "open": 1
     },
     "starlight-homes": {
-      "completedMedian": null,
+      "completedMedian": 0,
       "open": 1
     },
     "risewell-homes": {
-      "completedMedian": null,
+      "completedMedian": 0,
       "open": 1
     },
     "chesmar-homes": {
@@ -103,7 +103,7 @@
       "open": 1
     },
     "wilshire-homes": {
-      "completedMedian": null,
+      "completedMedian": 84,
       "open": 1
     },
     "tilson-homes": {
@@ -111,7 +111,7 @@
       "open": 1
     },
     "stylecraft": {
-      "completedMedian": null,
+      "completedMedian": 0,
       "open": 1
     },
     "lennar": {
@@ -119,7 +119,7 @@
       "open": 1
     },
     "pulte-homes": {
-      "completedMedian": null,
+      "completedMedian": 0,
       "open": 1
     },
     "dream-finders-homes": {
@@ -127,11 +127,11 @@
       "open": 1
     },
     "milestone-community-builders": {
-      "completedMedian": null,
+      "completedMedian": 0,
       "open": 1
     },
     "sitterle-homes": {
-      "completedMedian": null,
+      "completedMedian": 0,
       "open": 1
     },
     "regency-toll-brothers": {
@@ -143,15 +143,15 @@
       "open": 1
     },
     "modus-the-george": {
-      "completedMedian": null,
+      "completedMedian": 0,
       "open": 1
     },
     "megatel-homes": {
-      "completedMedian": null,
+      "completedMedian": 1.5,
       "open": 1
     },
     "giddens-homes": {
-      "completedMedian": null,
+      "completedMedian": 22,
       "open": 1
     },
     "ash-creek-homes": {
@@ -159,7 +159,7 @@
       "open": 1
     },
     "flintrock-builders": {
-      "completedMedian": null,
+      "completedMedian": 0,
       "open": 1
     }
   }
