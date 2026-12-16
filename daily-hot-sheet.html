@@ -477,7 +477,7 @@ header:has(.site-nav){position:sticky;top:0;z-index:300}
 <button type="button" class="nm-sec-btn" aria-expanded="false"><svg class="nm-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>Recurring Publications<svg class="nm-chev" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
 <ul class="nm-sec-list">
 <li><a href="weekly-dispatch.html">Weekly Dispatch <span class="nm-badge" style="background:var(--blueprint);color:#fff;">FREE &middot; FRIDAY</span></a></li>
-<li><a href="incentive-tracker.html">Incentive Tracker <span class="nm-badge" style="background:var(--blueprint-light);color:#fff;">MONDAYS</span></a></li>
+<li><a href="incentive-tracker.html">Incentive Tracker <span class="nm-badge" style="background:var(--blueprint-light);color:#fff;">DAILY</span></a></li>
 <li><a href="daily-hot-sheet.html">Daily Hot Sheet <span class="nm-badge" style="background:var(--blueprint-navy);color:#fff;">EVERY MORNING</span></a></li>
 <li><a href="report-a-deal.html">Report a Deal <span class="nm-badge" style="background:#F7CE7C;color:#0F2942;">NEW</span></a></li>
 </ul>
@@ -1322,7 +1322,7 @@ header:has(.site-nav){position:sticky;top:0;z-index:300}
         var cur = vals[vals.length - 1], first = vals[0];
         html += row('Concession Index', 'median advertised incentive · our series', money(cur),
           chip('since Jul 20', +(cur - first), function (d) { return money(Math.abs(d)); }, false) +
-          '<span style="font-size:11px;color:#9a9a9a;">new series · history accrues with every sweep, four times daily</span>',
+          '<span style="font-size:11px;color:#9a9a9a;">new series · history accrues with every morning verification</span>',
           spark(vals, 110, 34));
       }
       if (mt.medianPrice && mt.medianPrice.series && mt.medianPrice.series.length) {

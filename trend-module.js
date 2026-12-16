@@ -51,7 +51,7 @@
         var cur = vals[vals.length - 1], first = vals[0];
         html += row('Concession Index', 'median advertised incentive · our series', money(cur),
           chip('since Jul 20', +(cur - first), function (d) { return money(Math.abs(d)); }, false) +
-          '<span style="font-size:11px;color:#9a9a9a;">new series · history accrues with every sweep, four times daily</span>',
+          '<span style="font-size:11px;color:#9a9a9a;">new series · history accrues with every morning verification</span>',
           spark(vals, 110, 34));
       }
       if (mt.medianPrice && mt.medianPrice.series && mt.medianPrice.series.length) {

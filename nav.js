@@ -77,12 +77,12 @@
 
 /* v118: single-source publication-schedule badges. Change the cadence HERE once
    and every page's nav badges update at load (static HTML remains the fallback).
-   Current model: Hot Sheet daily each morning; Incentive Tracker data once daily (every morning)
-   with a new issue every Monday; key moves roll into Friday's Weekly Dispatch. */
+   Current model (2026-12-16): Hot Sheet and Incentive Tracker data refresh once daily, every
+   morning. One email a day (Hot Sheet) plus the Friday Weekly Dispatch. No Monday issue. */
 (function () {
   var SCHEDULE = {
     'daily-hot-sheet': 'EVERY MORNING',
-    'incentive-tracker': 'MONDAYS',
+    'incentive-tracker': 'DAILY',
     'weekly-dispatch': 'FRIDAYS'
   };
   function apply() {

@@ -1,45 +1,44 @@
 # New Home Dispatch — Standing Operating Directives
 
-_Last updated: 2026-07-23 afternoon. This file lives in the repo root so every
+_Last updated: 2026-12-16. This file lives in the repo root so every
 chat, agent, and future session can find the current operating truth. Update it
 whenever cadence, architecture, or standing rules change._
 
-## Publication model (DECIDED 2026-07-23, do not relitigate)
-- **Daily Hot Sheet**: publishes every morning. The five-minute read.
-- **Incentive Tracker**: data updates twice daily automatically; a **new issue
-  publishes every Monday** (weekend is when builders move and buyers tour).
-  Between issues, the automatic **Movement Log** on the tracker page shows every
-  offer change from the sweep data.
-- **Weekly Dispatch**: Friday. Carries the week's key tracker moves + the weekend plan.
-- **One-Sheet**: the shareable weekly snapshot tied to Friday.
-- Weekly arc: Monday issue opens the week, daily Hot Sheets run through it,
-  Friday Dispatch + One-Sheet close it. Twice-daily data powers everything.
+## Publication model (CURRENT as of 2026-12-16; supersedes the 2026-07-23 model)
+- **Daily Hot Sheet**: one real verification every morning, one email every
+  morning (MailerLite group "Daily Hot Sheet"). The five-minute read.
+- **Incentive Tracker**: data refreshes once a day, from the same morning
+  verification. No separate Monday issue. The Movement Log shows every change.
+- **Weekly Dispatch**: Friday only. The only other email.
+- There is no Monday email and no Monday issue. Do not add one back.
+- Honesty rule: a page may say "verified" only for a date the sweep actually
+  checked builder sites. Re-stamping a timestamp without new verification is not
+  allowed, which is why the old four-times-a-day cron slots were removed.
 
 ## Single-source schedule (IMPORTANT for future edits)
 Cadence badges across ALL pages are injected at load by **nav.js** (bottom
 section, `SCHEDULE` constant). To change the publication schedule sitewide,
-**edit that one constant** — never hand-edit badges across pages again.
-Prose mentions of cadence live in: incentive-tracker.html (hero chip + lead),
-daily-hot-sheet.html (mast strip), free-tools.html (tracker blurb).
+**edit that one constant** and never hand-edit badges across pages again.
 
-## Automation architecture (all layers verified live 2026-07-23)
-1. `.github/workflows/incentive-sweep.yml` — cron ~6:30am/6:30pm CT: runs
-   scripts/sweep.mjs → recomputes Concession Index + Buyer Advantage Score,
-   stamps run time, commits → Netlify auto-deploys.
-2. Pages hydrate every number/stamp/deadline from the committed JSONs at load
-   (concession-index.json, score-history.json, incentives.json,
-   reporting/sweep-latest.json). No HTML edits needed for data changes.
-3. `.github/workflows/social-render.yml` — fires automatically after every sweep
-   (workflow_run) + cron backstop: renders the 5 share cards from live data,
-   commits to share/.
-4. Google Apps Script "NHD Automations" (newhomedispatch@gmail.com, TZ Chicago):
-   7am/7pm daily — saves the 5 cards to the Drive folder "Daily Hot Sheet —
-   Social Cards", AND a watchdog checks sweep freshness; if stale it restarts
-   both workflows via the GitHub API (Script Property GITHUB_TOKEN) and emails
-   pete.seider@gmail.com if it cannot.
-- The GitHub WEB flow (upload page / web editor) is the source of truth for
-  shipping changes. Pete's local Desktop clone is stale at v115 — do not push
-  from it (its push script is disabled).
+## Automation architecture (current, 2026-12-16)
+1. A Claude scheduled task runs the daily sweep (~6:00 AM CT) and uploads three
+   files (feed, buyer news, Hot Sheet) to the Drive folder "NHD Site Publish
+   Queue". No browser or computer needs to be on.
+2. `.github/workflows/drive-publish.yml` polls that folder every 10 minutes from
+   ~5:00 to ~8:00 AM CT, validates, runs the incentive merge and index refresh
+   behind `check_consistency.cjs`, and makes ONE commit. It then dispatches
+   `derive-metrics.yml` and `social-render.yml` once. Idempotent: a no-op once
+   the site has today's date.
+3. Netlify deploys main. Every production deploy costs Netlify credits (15 each
+   on the Pro plan, 3,000 credits a month), so the morning chain is designed to
+   produce one data deploy plus one social-card deploy. Use `[skip netlify]` in
+   the commit message for repo-only changes (workflows, scripts, docs).
+4. Netlify scheduled functions send the Hot Sheet (12:30 UTC, retry 13:30 UTC)
+   and the Friday Weekly Dispatch. Each skips unless the live Hot Sheet title
+   date equals today in Central time.
+5. `incentive-sweep.yml` is manual-only. `quant-sensors.yml` runs once daily.
+- The GitHub WEB flow (upload page / web editor) is the way to ship changes from
+  the authoring sandbox, which cannot push.
 
 ## Brand rules — NON-NEGOTIABLE
 - Logo is fixed. Never redesign the wordmark. assets/wordmark-light.png on dark,
@@ -58,9 +57,7 @@ daily-hot-sheet.html (mast strip), free-tools.html (tracker blurb).
 4. Builder claims are not facts. Verify on primary sources before publishing.
 
 ## Highest-value next work (in order)
-1. **Coverage expansion** — the tracked set (9 records + 22 promos) is the
-   thinnest part of the product. More tracked offers = better index, livelier
-   Movement Log, stronger Monday issues, better cards. This compounds everything.
-2. ANTHROPIC_API_KEY repo secret to enable the sweep's change-detection layer.
-3. First Monday issue (Jul 27): treat the tracker page as the issue; lead with
-   what changed over the weekend from the Movement Log.
+1. **Coverage expansion**: each daily feed flags unmatched builders and
+   communities in `reporting/incentive-sweep/new-page-candidates.json`. Build
+   profiles for those so tracked offers can join the index.
+2. Keep Netlify credit use under the monthly allowance (see item 3 above).
