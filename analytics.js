@@ -1,16 +1,16 @@
-/* New Home Dispatch — shared analytics event layer.
+/* New Home Dispatch, shared analytics event layer.
  *
  * No analytics provider is installed yet. This file defines the event names
  * and firing points the site needs (playbook_download, chapter_read, etc.)
  * so that wiring a real provider later (GA4, Plausible, Fathom) is a one-line
- * change in trackEvent() below — not a re-instrumentation of every page.
+ * change in trackEvent() below, not a re-instrumentation of every page.
  *
  * Until a provider exists, calls are safe no-ops. Add ?nhd_debug=1 to any URL
  * to see events logged to the console instead.
  */
 window.NHD = window.NHD || {};
 
-/* Google Analytics 4 — property "New Home Dispatch" · stream newhomedispatch.com
+/* Google Analytics 4, property "New Home Dispatch" · stream newhomedispatch.com
  * (Measurement ID G-120VH1FFY7, created 2026-07-23). Bootstrapped here so every
  * page that already loads analytics.js is instrumented from this one file, and
  * so trackEvent() below routes all custom events (terminal_view, watchlist_*,
@@ -43,7 +43,7 @@ NHD.trackEvent = function (name, params) {
       return;
     }
     if (window.location.search.indexOf('nhd_debug') !== -1) {
-      console.log('[NHD event \u2014 no provider installed]', name, params);
+      console.log('[NHD event, no provider installed]', name, params);
     }
   } catch (e) {
     /* Tracking must never break the page. */

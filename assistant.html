@@ -2028,7 +2028,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
 
 <section class="as-hero">
   <div class="wrap">
-    <div class="kicker">Free Tool · Dot &mdash; named for the period in &ldquo;Look Closer.&rdquo;</div>
+    <div class="kicker">Free Tool · Dot, named for the period in &ldquo;Look Closer.&rdquo;</div>
     <h1>Meet Dot. Ask the data, not a salesperson.</h1>
     <p>Dot is the Dispatch Assistant. She answers from New Home Dispatch&rsquo;s own datasets, tracked incentives, verified tax rates, the entry-level price floor, and every builder and community we cover. It doesn&rsquo;t guess, it doesn&rsquo;t sell, and when it doesn&rsquo;t know, it says so and points you to a human. Nothing you type leaves this page.</p>
   </div>
@@ -2340,17 +2340,17 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
   function entityFact(hit, kind){
     if(kind==='tax') return hit.taxRate!=null
       ? '<b>'+hit.name+'</b>: verified combined tax rate <b>'+hit.taxRate+'%</b>. <a href="'+hit.url+'">Full profile &rarr;</a>'
-      : '<b>'+hit.name+'</b>: tax rate not yet verified \u2014 we publish nothing until it comes off a rate sheet. <a href="'+hit.url+'">Profile &rarr;</a>';
+      : '<b>'+hit.name+'</b>: tax rate not yet verified, we publish nothing until it comes off a rate sheet. <a href="'+hit.url+'">Profile &rarr;</a>';
     const recs=(I.records||[]).filter(r=>r.communitySlug===hit.slug||r.builderSlug===hit.slug);
     return recs.length? '<b>'+hit.name+'</b> tracked offers: '+recs.map(r=>usd(r.advertisedValue)+' '+r.incentiveType.toLowerCase()).join('; ')+'. <a href="'+hit.url+'">Profile &rarr;</a>'+SAMPLE
-      : '<b>'+hit.name+'</b> has no tracked incentive history yet \u2014 tracking starts with the first verified observation. <a href="incentive-tracker.html">Tracker &rarr;</a>';
+      : '<b>'+hit.name+'</b> has no tracked incentive history yet, tracking starts with the first verified observation. <a href="incentive-tracker.html">Tracker &rarr;</a>';
   }
   function buildPlan(){
     const e=ctx.entity; let steps=[];
     steps.push('Nail the budget: <a href="reports/under-3000-payment.html">what your monthly actually buys</a>, then <a href="true-cost-calculator.html">run your own numbers</a>.');
     if(ctx.topics.indexOf('dpa')>-1||ctx.topics.indexOf('firsttime')>-1) steps.push('Down payment: the <a href="down-payment-assistance.html">DPA guide</a>, then a program-approved lender quote before touring.');
     if(e) steps.push('Shortlist: start with <a href="'+e.url+'"><b>'+e.name+'</b></a> and compare neighbors on the <a href="communities.html">Explorer map</a>.');
-    else steps.push('Shortlist on the <a href="communities.html">Explorer</a> \u2014 filter by verified price, tax, HOA.');
+    else steps.push('Shortlist on the <a href="communities.html">Explorer</a>, filter by verified price, tax, HOA.');
     steps.push('Visit with <a href="dare-to-compare.html">Dare to Compare</a> + the <a href="look-closer-checklist.html">25-point checklist</a>.');
     steps.push('Before signing: <a href="leverage-report.html">Leverage Report</a> on any offer.');
     return '<b>Your plan'+(e?' (built around '+e.name+')':'')+':</b><ul>'+steps.map((x,i)=>'<li>'+(i+1)+'. '+x+'</li>').join('')+'</ul>'+HUMAN_CTA;
@@ -2400,9 +2400,9 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
         if(rows.length) return {html:'<b>Price-cut watch (sub-$300K series, '+(P.updated||'')+'):</b><ul>'+rows.map(r=>'<li>'+r+'</li>').join('')+'</ul>Broad same-day cuts shift leverage to you, treat advertised incentives as opening positions. <a href="reports/entry-level-price-floor.html">Full report</a> · <a href="leverage-report.html">check a specific offer</a>.',f:'incentives'};
       }
     }
-    if(/down payment assist|\bdpa\b|assistance|tsahc|tdhca|help with down/.test(s)){ remember('dpa'); return {html:'<b>Texas runs real down-payment help:</b> TSAHC (Home Sweet Texas + Homes for Texas Heroes \u2014 grants or 3-year deferred-forgivable seconds, 620 minimum credit, first-time AND repeat buyers) and TDHCA\u2019s My First Texas Home. The new-construction catch: builder incentives usually require the builder\u2019s lender, while DPA requires an approved lender \u2014 you often must price the two paths against each other. <a href=\"down-payment-assistance.html\"><b>The full honest guide &rarr;</b></a><span class=\"src\">Program facts researched Jul 20, 2026 \u2014 amounts/limits change; confirm with the program</span>',f:'generic'}; }
-    if(/first.?time|never bought|new to buying|first home/.test(s)){ remember('firsttime'); return {html:'<b>Built exactly for you:</b> the <a href=\"first-time-buyers.html\">First-Time Buyer Path</a> \u2014 six steps in order: real budget math (<a href=\"reports/under-3000-payment.html\">what $3,000/mo buys</a>), <a href=\"down-payment-assistance.html\">down payment assistance</a>, your own numbers, the shortlist, the visits, the offer. All free, no email walls. '+HUMAN_CTA,f:'generic'}; }
-    if(/under .?3.?000|3000 a month|3k.{0,10}month|\$3,?000/.test(s)) return {html:'<b>Five verified communities compute under $3,000/mo all-in at their entry price</b> (20% down, 6.5% illustrative, verified tax + HOA + insurance est.): Easton Park ~$2,494 \u00b7 Whisper Valley ~$2,511 \u00b7 Sunfield ~$2,735 \u00b7 Santa Rita Ranch ~$2,763 \u00b7 Kissing Tree ~$2,844 (55+). The tax rate alone swings what $3,000 buys by ~$56,000 of price. <a href=\"reports/under-3000-payment.html\"><b>The full computed report &rarr;</b></a><span class=\"src\">Computed from verified rates \u2014 illustrative, not a quote</span>',f:'cheapest'};
+    if(/down payment assist|\bdpa\b|assistance|tsahc|tdhca|help with down/.test(s)){ remember('dpa'); return {html:'<b>Texas runs real down-payment help:</b> TSAHC (Home Sweet Texas + Homes for Texas Heroes, grants or 3-year deferred-forgivable seconds, 620 minimum credit, first-time AND repeat buyers) and TDHCA\u2019s My First Texas Home. The new-construction catch: builder incentives usually require the builder\u2019s lender, while DPA requires an approved lender, you often must price the two paths against each other. <a href=\"down-payment-assistance.html\"><b>The full honest guide &rarr;</b></a><span class=\"src\">Program facts researched Jul 20, 2026, amounts/limits change; confirm with the program</span>',f:'generic'}; }
+    if(/first.?time|never bought|new to buying|first home/.test(s)){ remember('firsttime'); return {html:'<b>Built exactly for you:</b> the <a href=\"first-time-buyers.html\">First-Time Buyer Path</a>, six steps in order: real budget math (<a href=\"reports/under-3000-payment.html\">what $3,000/mo buys</a>), <a href=\"down-payment-assistance.html\">down payment assistance</a>, your own numbers, the shortlist, the visits, the offer. All free, no email walls. '+HUMAN_CTA,f:'generic'}; }
+    if(/under .?3.?000|3000 a month|3k.{0,10}month|\$3,?000/.test(s)) return {html:'<b>Five verified communities compute under $3,000/mo all-in at their entry price</b> (20% down, 6.5% illustrative, verified tax + HOA + insurance est.): Easton Park ~$2,494 \u00b7 Whisper Valley ~$2,511 \u00b7 Sunfield ~$2,735 \u00b7 Santa Rita Ranch ~$2,763 \u00b7 Kissing Tree ~$2,844 (55+). The tax rate alone swings what $3,000 buys by ~$56,000 of price. <a href=\"reports/under-3000-payment.html\"><b>The full computed report &rarr;</b></a><span class=\"src\">Computed from verified rates, illustrative, not a quote</span>',f:'cheapest'};
     if(/expir|ending|end soon|deadline|last chance/.test(s)) return {html:iExpiring(),f:'incentives'};
     if(/55|active adult|retire|age.restrict/.test(s)) return {html:iActiveAdult(),f:'generic'};
     if(/what is a mud|what s a mud|\bmud\b|\bpid\b/.test(s)&&/what|mean|explain|is a/.test(s)) return {html:iMud(),f:'taxes'};
@@ -2474,7 +2474,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
   });
 
   function greet(){
-    render('bot','I&rsquo;m <b>Dot</b> \u2014 named for the blue period in &ldquo;Look Closer.&rdquo; I answer from this site&rsquo;s own tracked data, real incentives, verified tax rates, the entry-level price floor, and '+((E.communities||[]).length)+' communities and '+((E.builders||[]).length)+' builders we cover. Tap a question or type your own, try &ldquo;payment on $350K&rdquo; or &ldquo;compare Wolf Ranch and Sunfield.&rdquo; When I don&rsquo;t know, I&rsquo;ll say so.',false);
+    render('bot','I&rsquo;m <b>Dot</b>, named for the blue period in &ldquo;Look Closer.&rdquo; I answer from this site&rsquo;s own tracked data, real incentives, verified tax rates, the entry-level price floor, and '+((E.communities||[]).length)+' communities and '+((E.builders||[]).length)+' builders we cover. Tap a question or type your own, try &ldquo;payment on $350K&rdquo; or &ldquo;compare Wolf Ranch and Sunfield.&rdquo; When I don&rsquo;t know, I&rsquo;ll say so.',false);
   }
 
   // restore prior conversation or greet fresh

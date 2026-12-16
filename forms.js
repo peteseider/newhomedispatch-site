@@ -1,4 +1,4 @@
-/* New Home Dispatch — form submission enhancement (shared).
+/* New Home Dispatch, form submission enhancement (shared).
    Progressive enhancement over native Netlify Forms:
    - Submits via fetch (AJAX) so the buyer stays in flow; on success we route to the
      form's existing thank-you page (the action attribute).
@@ -78,7 +78,7 @@
   function showFallback(form) {
     if (form.querySelector('.form-fallback')) return;
     var email = form.getAttribute('data-fallback-email') || FALLBACK_EMAIL;
-    var subject = 'New Home Dispatch — ' + (form.getAttribute('name') || 'form');
+    var subject = 'New Home Dispatch, ' + (form.getAttribute('name') || 'form');
     var lines = [];
     try {
       new FormData(form).forEach(function (v, k) {
@@ -90,7 +90,7 @@
     box.className = 'form-fallback';
     box.setAttribute('role', 'alert');
     box.style.cssText = 'margin-top:14px; padding:12px 14px; border:1px solid #E0E0E0; border-left:3px solid #2B4FE0; background:#F4F4F4; border-radius:3px; font-size:0.9rem; line-height:1.45; color:#333;';
-    box.innerHTML = 'We couldn’t send that automatically right now. Please <a href="' + mailto + '" style="color:#2B4FE0; text-decoration:underline; font-weight:600;">send it by email instead</a> — it’s already filled in and takes one tap.';
+    box.innerHTML = 'We couldn’t send that automatically right now. Please <a href="' + mailto + '" style="color:#2B4FE0; text-decoration:underline; font-weight:600;">send it by email instead</a>, it’s already filled in and takes one tap.';
     form.appendChild(box);
   }
 })();

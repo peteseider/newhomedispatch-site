@@ -1,7 +1,7 @@
-/* New Home Dispatch — living-profile module (injected).
+/* New Home Dispatch, living-profile module (injected).
    On builder/community profile pages, renders a "Tracked incentives" section computed
    from the shared incentive dataset (window.NHD_INCENTIVES, loaded via incentives-data.js).
-   One dataset feeds the tracker, the Dispatch, and every profile — profiles update the
+   One dataset feeds the tracker, the Dispatch, and every profile, profiles update the
    moment the weekly data does, with zero per-page editing.
    - Skips pages marked <body data-no-entity-intel> (the tracked-entity stubs render
      their offers server-side).
@@ -60,7 +60,7 @@
           '<span style="font-family:\'IBM Plex Mono\',ui-monospace,monospace;font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;color:#666;">From the Incentive Tracker &middot; updated ' + fmtd(D.updated) + '</span>' +
         '</div>' +
         cards +
-        '<p style="font-size:.8rem;color:#666;line-height:1.6;margin:14px 0 0;">Field observations labeled by source — not builder-verified facts. Confirm terms in writing before acting.' + (D.sample ? ' Sample data until launch.' : '') + '</p>' +
+        '<p style="font-size:.8rem;color:#666;line-height:1.6;margin:14px 0 0;">Field observations labeled by source, not builder-verified facts. Confirm terms in writing before acting.' + (D.sample ? ' Sample data until launch.' : '') + '</p>' +
         '<div style="margin-top:16px;"><a href="../incentive-tracker.html" style="font-family:\'IBM Plex Mono\',ui-monospace,monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:#2B4FE0;text-decoration:underline;">Compare against every tracked offer &rarr;</a></div>' +
       '</div>';
     footer.parentNode.insertBefore(sec, footer);

@@ -639,7 +639,7 @@ function newHome(){ return { details:{}, price:{}, included:{}, incentive:{}, ta
 /* ---------- helpers ---------- */
 const $=(s,r=document)=>r.querySelector(s);
 const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e;};
-function esc(s){return (s==null?"":String(s)).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));}
+function esc(s){return (s==null?"":String(s)).replace(/[&>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));}
 function num(v){ if(v==null||v==="")return null; const n=parseFloat(String(v).replace(/[^0-9.\-]/g,"")); return isNaN(n)?null:n; }
 function money(n){ if(n==null)return ", "; return "$"+Math.round(n).toLocaleString(); }
 function homeName(h,i){ const d=h.details||{}; return d.plan||d.builder||d.community||("Home "+String.fromCharCode(65+i)); }

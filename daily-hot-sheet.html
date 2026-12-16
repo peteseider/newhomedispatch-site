@@ -654,7 +654,7 @@ header:has(.site-nav){position:sticky;top:0;z-index:300}
       <div id="fc-rows" style="border:1px solid var(--line);border-radius:6px;overflow:hidden;">
         <div style="padding:11px 14px;color:var(--muted);font-size:12px;">Loads from today's tracked offers&hellip;</div>
       </div>
-      <div style="font-size:10.5px;color:#9a9a9a;margin-top:5px;line-height:1.5;">These are <b>builder advertised promotional rates</b>, usually forward commitments through the builder's affiliated lender. They require using that lender, full qualification, and often specific inventory homes, and they can change or sell out without notice. We exclude known teaser structures (2-1, 1-0, temporary buydowns, first-year-only rates) from this list where the builder's own language flags them, but marketing wording varies and we can miss one &mdash; always confirm directly whether an advertised rate is fixed for the full loan term or steps up after an introductory period before treating it as a real monthly-payment comparison. Advertised, not a quote, and not our verification of any lender's terms. Model your own scenario in the <a href='/incentive-calculator'>Incentive Reality Calculator</a>.</div>
+      <div style="font-size:10.5px;color:#9a9a9a;margin-top:5px;line-height:1.5;">These are <b>builder advertised promotional rates</b>, usually forward commitments through the builder's affiliated lender. They require using that lender, full qualification, and often specific inventory homes, and they can change or sell out without notice. We exclude known teaser structures (2-1, 1-0, temporary buydowns, first-year-only rates) from this list where the builder's own language flags them, but marketing wording varies and we can miss one, always confirm directly whether an advertised rate is fixed for the full loan term or steps up after an introductory period before treating it as a real monthly-payment comparison. Advertised, not a quote, and not our verification of any lender's terms. Model your own scenario in the <a href='/incentive-calculator'>Incentive Reality Calculator</a>.</div>
     </div>
   </div>
 
@@ -699,7 +699,7 @@ header:has(.site-nav){position:sticky;top:0;z-index:300}
 <div id="pcwBody" style="border:1px solid var(--line);border-radius:6px;padding:14px 16px;font-size:13px;line-height:1.7;">
 <div style="color:var(--muted);font-size:12.5px;">Loading&hellip;</div>
 </div>
-<p style="font-size:11px;color:#9a9a9a;margin-top:8px;line-height:1.6;">Which builders are quietly marking down sub-$300K inventory, from the same entry-level series behind the price floor above. The Friday Scoreboard folded into this page &mdash; one surface, not two.</p>
+<p style="font-size:11px;color:#9a9a9a;margin-top:8px;line-height:1.6;">Which builders are quietly marking down sub-$300K inventory, from the same entry-level series behind the price floor above. The Friday Scoreboard folded into this page, one surface, not two.</p>
 </details>
     <details class="fold"><summary class="kick"><span class="tw">▸</span> The deadline clock, next 14 days</summary>
     <div class="rule"></div>
@@ -838,7 +838,7 @@ header:has(.site-nav){position:sticky;top:0;z-index:300}
     });
   });
   function save(){ try { localStorage.setItem(LS, JSON.stringify(watch)); } catch(e){} }
-  function escA(x){ return String(x==null?'':x).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function escA(x){ return String(x==null?'':x).replace(/[&>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
 
   el('rankList').innerHTML = builders.map(function(b,i){
     return '<div class="rank-row"><span class="n">'+(i+1)+'</span>'+
@@ -1287,7 +1287,7 @@ header:has(.site-nav){position:sticky;top:0;z-index:300}
         return '<svg width="' + w + '" height="' + hgt + '" style="display:block;" aria-hidden="true"><polyline points="' + pts + '" fill="none" stroke="#2B4FE0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="' + last[0].toFixed(1) + '" cy="' + last[1].toFixed(1) + '" r="3" fill="#2B4FE0"/></svg>';
       }
       function chip(label, delta, fmt, goodWhenDown) {
-        if (delta == null) return '<span style="display:inline-block;margin-right:10px;font-size:11px;color:#9a9a9a;">' + label + ' —</span>';
+        if (delta == null) return '<span style="display:inline-block;margin-right:10px;font-size:11px;color:#9a9a9a;">' + label + ', </span>';
         var up = delta > 0;
         var goodMove = goodWhenDown ? delta < 0 : delta > 0;
         var col = delta === 0 ? '#666666' : (goodMove ? '#1F7A43' : '#B3382C');

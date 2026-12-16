@@ -1,4 +1,4 @@
-/* New Home Dispatch — grouped nav enhancements (shared).
+/* New Home Dispatch, grouped nav enhancements (shared).
    The mobile drawer opens via an inline onclick that toggles body.nav-open, so it works
    even if this file fails to load. This script only ADDS niceties.
    v73: dropdowns now also open on click/tap (they were hover-only, which left
@@ -13,8 +13,7 @@
     function closeDrawer(refocus) {
       body.classList.remove('nav-open');
       if (toggle) toggle.setAttribute('aria-expanded', 'false');
-      // Undo the position:fixed scroll-lock (see the toggle's inline onclick —
-      // plain overflow:hidden on <body> does not stop background scroll on iOS
+      // Undo the position:fixed scroll-lock (see the toggle's inline onclick, // plain overflow:hidden on <body> does not stop background scroll on iOS
       // Safari, so opening the drawer pins the body in place and this restores
       // the exact scroll position on close).
       var y = parseInt(body.dataset.scrollY || '0', 10);
@@ -22,7 +21,7 @@
       body.style.top = '';
       body.style.width = '';
       body.style.overflow = '';
-      // behavior:'instant' — the site sets html{scroll-behavior:smooth} globally,
+      // behavior:'instant', the site sets html{scroll-behavior:smooth} globally,
       // which would otherwise turn this restore into a slow animated scroll and
       // leave it short if anything reads the position before it finishes.
       window.scrollTo({ top: y, left: 0, behavior: 'instant' });
@@ -56,7 +55,7 @@
       grp.addEventListener('keydown', function (e) { if (e.key === 'Escape') { set(false); btn.focus(); } });
 
       // Click/tap toggle. On touch, the tap sequence fires mouseenter (set true)
-      // BEFORE click — so we snapshot the state at pointerdown to know the user's
+      // BEFORE click, so we snapshot the state at pointerdown to know the user's
       // intent, instead of reading the already-mutated aria value.
       var wasOpen = false;
       btn.addEventListener('pointerdown', function () {

@@ -1984,7 +1984,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
   <section class="calc-hero wrap">
     <p class="eyebrow mono">Free Tools · Financing</p>
     <h1>The Incentive Reality Calculator</h1>
-    <p class="lead">Builders advertise incentives in big numbers — a rate buydown, a closing-cost credit, "free" upgrades. This shows what that package is actually worth on <em>your</em> home over the years you'll keep the loan, and whether taking the in-house-lender deal really beats simply shopping the loan yourself. Independent and educational — not a lending quote.</p>
+    <p class="lead">Builders advertise incentives in big numbers, a rate buydown, a closing-cost credit, "free" upgrades. This shows what that package is actually worth on <em>your</em> home over the years you'll keep the loan, and whether taking the in-house-lender deal really beats simply shopping the loan yourself. Independent and educational, not a lending quote.</p>
   </section>
 
   <div class="wrap calc-layout" id="irc-form">
@@ -2000,7 +2000,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
           <div class="field"><label for="p_term">Loan term</label><select id="p_term"><option value="30">30-year fixed</option><option value="20">20-year fixed</option><option value="15">15-year fixed</option></select></div>
         </div>
         <div class="row">
-          <div class="field"><label for="p_stay">Years you'll keep this loan</label><input id="p_stay" type="number" value="5" inputmode="numeric"><div class="hint">Most buyers move or refinance well before 30 years — this is where incentives really get judged.</div></div>
+          <div class="field"><label for="p_stay">Years you'll keep this loan</label><input id="p_stay" type="number" value="5" inputmode="numeric"><div class="hint">Most buyers move or refinance well before 30 years, this is where incentives really get judged.</div></div>
           <div class="field"><label for="p_closing">Est. closing costs</label><div class="input-affix pre-pad"><span class="pre">$</span><input id="p_closing" type="number" placeholder="auto · 3% of price" inputmode="numeric"></div><div class="hint">Auto-filled at 3% of price; override with your real estimate.</div></div>
         </div>
       </div>
@@ -2008,14 +2008,14 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
       <div class="two-opts">
         <div class="card opt opt-a">
           <span class="opt-tag">Option A · Builder deal</span>
-          <div class="field"><label for="a_rate">In-house lender rate</label><div class="input-affix post-pad"><input id="a_rate" type="number" step="0.01" value="5.5" inputmode="decimal"><span class="post">%</span></div><div class="hint">The rate the builder's lender offers — often the price of the incentive.</div></div>
+          <div class="field"><label for="a_rate">In-house lender rate</label><div class="input-affix post-pad"><input id="a_rate" type="number" step="0.01" value="5.5" inputmode="decimal"><span class="post">%</span></div><div class="hint">The rate the builder's lender offers, often the price of the incentive.</div></div>
           <div class="row">
             <div class="field"><label for="a_credit">Closing-cost credit</label><div class="input-affix pre-pad"><span class="pre">$</span><input id="a_credit" type="number" value="10000" inputmode="numeric"></div></div>
             <div class="field"><label for="a_cut">Price reduction</label><div class="input-affix pre-pad"><span class="pre">$</span><input id="a_cut" type="number" value="0" inputmode="numeric"></div></div>
           </div>
           <div class="field"><label for="a_upg">"Free" upgrades (value)</label><div class="input-affix pre-pad"><span class="pre">$</span><input id="a_upg" type="number" value="15000" inputmode="numeric"></div>
             <label class="toggle" style="margin-top:10px;"><input type="checkbox" id="a_upginc"><span class="track"></span> Count upgrade value as savings</label>
-            <div class="hint">Upgrades are real value, but they aren't cash — leave off for a money-only comparison.</div></div>
+            <div class="hint">Upgrades are real value, but they aren't cash, leave off for a money-only comparison.</div></div>
         </div>
         <div class="card opt opt-b">
           <span class="opt-tag">Option B · Outside loan</span>
@@ -2025,12 +2025,12 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
         </div>
       </div>
 
-      <div class="callout">Illustrative only — not a lending quote. Rate buydowns may be temporary (a 2‑1 buydown resets after two years); confirm whether the in‑house rate is permanent, and get every incentive in writing. Verify exact figures with a lender and your contract.</div>
+      <div class="callout">Illustrative only, not a lending quote. Rate buydowns may be temporary (a 2‑1 buydown resets after two years); confirm whether the in‑house rate is permanent, and get every incentive in writing. Verify exact figures with a lender and your contract.</div>
 
       <div class="buydown-toggle" style="margin-top:16px;padding-top:16px;border-top:1px solid #e4e4e7;">
         <label style="display:flex;align-items:center;gap:8px;font-size:14px;cursor:pointer;">
           <input type="checkbox" id="bd_enable">
-          <span>This in-house rate is a <strong>temporary buydown</strong> &mdash; show my rate and payment by year</span>
+          <span>This in-house rate is a <strong>temporary buydown</strong>, show my rate and payment by year</span>
         </label>
         <div id="bd_panel" style="display:none;margin-top:12px;">
           <div style="display:flex;gap:16px;flex-wrap:wrap;margin-bottom:10px;">
@@ -2052,21 +2052,21 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
     </div>
 
     <aside class="results calc-results">
-      <div class="res-winner"><span class="res-eyebrow">Over your hold period</span><div class="res-winner-t" id="r_winner">—</div></div>
-      <div class="res-verdict" id="r_verdict">—</div>
+      <div class="res-winner"><span class="res-eyebrow">Over your hold period</span><div class="res-winner-t" id="r_winner">n/a</div></div>
+      <div class="res-verdict" id="r_verdict">n/a</div>
       <table class="res-table">
         <thead><tr><th scope="col">Same home</th><th scope="col">A · Builder</th><th scope="col">B · Outside</th></tr></thead>
         <tbody>
-          <tr><td>Monthly P&amp;I</td><td id="r_a_month">—</td><td id="r_b_month">—</td></tr>
-          <tr><td>Upfront cash</td><td id="r_a_up">—</td><td id="r_b_up">—</td></tr>
-          <tr><td>Interest paid</td><td id="r_a_int">—</td><td id="r_b_int">—</td></tr>
-          <tr class="res-net"><td>Net cost (fees + interest)</td><td id="r_a_net">—</td><td id="r_b_net">—</td></tr>
+          <tr><td>Monthly P&amp;I</td><td id="r_a_month">n/a</td><td id="r_b_month">n/a</td></tr>
+          <tr><td>Upfront cash</td><td id="r_a_up">n/a</td><td id="r_b_up">n/a</td></tr>
+          <tr><td>Interest paid</td><td id="r_a_int">n/a</td><td id="r_b_int">n/a</td></tr>
+          <tr class="res-net"><td>Net cost (fees + interest)</td><td id="r_a_net">n/a</td><td id="r_b_net">n/a</td></tr>
         </tbody>
       </table>
       <div class="res-gap">
-        <div class="res-gap-row"><span>Advertised incentive</span><b id="r_stated">—</b></div>
-        <div class="res-gap-row"><span>Its real advantage here</span><b id="r_real">—</b></div>
-        <p id="r_gap" class="res-gap-note">—</p>
+        <div class="res-gap-row"><span>Advertised incentive</span><b id="r_stated">n/a</b></div>
+        <div class="res-gap-row"><span>Its real advantage here</span><b id="r_real">n/a</b></div>
+        <p id="r_gap" class="res-gap-note">n/a</p>
       </div>
       <div class="res-actions">
         <button type="button" class="ns-btn" data-action="print">Print / Save PDF</button>
@@ -2084,7 +2084,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
       <div>
         <img src="assets/wordmark-light.png" alt="New Home Dispatch" style="height:24px; width:auto; margin-bottom:12px;">
         <div class="footer-tagline">Look Closer<span class="footer-tagline-dot">.</span></div>
-        <div class="footer-tag">Free, plain-language intel for new-construction buyers. Independent education — not affiliated with any builder.</div>
+        <div class="footer-tag">Free, plain-language intel for new-construction buyers. Independent education, not affiliated with any builder.</div>
         <div class="footer-social">
           <span class="footer-social-label mono">Follow along</span>
           <div class="footer-social-icons">
@@ -2123,7 +2123,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; 2026 New Home Dispatch. All rights reserved. New Home Dispatch is an independent education and research platform — buyer representation is available through Pete and Eugenia Seider, licensed realtors at LPT Realty, for buyers who want hands-on help.</span>
+      <span>&copy; 2026 New Home Dispatch. All rights reserved. New Home Dispatch is an independent education and research platform, buyer representation is available through Pete and Eugenia Seider, licensed realtors at LPT Realty, for buyers who want hands-on help.</span>
       <a href="/#publisher-disclosure">Publisher disclosure</a> <span style="opacity:.5;">&middot;</span> <a href="mailto:hello@newhomedispatch.com?subject=Correction%20request">Report a correction</a> <span style="opacity:.5;">&middot;</span> <a href="corrections.html">Corrections log</a>
     </div>
   </div>
@@ -2131,9 +2131,9 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
 <script src="nav.js" defer></script>
 <script src="dispatch-cta.js" defer></script>
 <script id="irc-js">
-/* Incentive Reality Calculator — New Home Dispatch
+/* Incentive Reality Calculator, New Home Dispatch
    Neutral comparison of a builder incentive package (often tied to the in-house lender)
-   vs. an outside loan on the same home. All math is illustrative — not a lending quote. */
+   vs. an outside loan on the same home. All math is illustrative, not a lending quote. */
 (function(){
   var $ = function(id){ return document.getElementById(id); };
   var usd0 = new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});
@@ -2180,7 +2180,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
     var closing = $('p_closing').dataset.touched === '1' ? num($('p_closing').value) : Math.round(price*0.03);
     if($('p_closing').dataset.touched !== '1'){ $('p_closing').value = closing || ''; }
 
-    // Option A — builder deal
+    // Option A, builder deal
     var aRate = num($('a_rate').value);
     var aCredit = num($('a_credit').value);
     var aCut = num($('a_cut').value);
@@ -2188,7 +2188,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
     var aUpgInc = $('a_upginc').checked;
     var A = side(price - aCut, downPmt, aRate, term, stayM, closing, aCredit);
 
-    // Option B — outside deal
+    // Option B, outside deal
     var bRate = num($('b_rate').value);
     var bPrice = $('b_price').dataset.touched === '1' ? num($('b_price').value) : price;
     if($('b_price').dataset.touched !== '1'){ $('b_price').value = bPrice || ''; }
@@ -2217,10 +2217,10 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
       vEl.innerHTML = 'Over '+yrsTxt+', the two paths land within '+usd(Math.abs(diff))+' of each other. At that margin, weigh the non-price factors — timeline, service, and whether the incentive terms are guaranteed in writing.';
     } else if(diff > 0){
       winner.textContent = 'Builder deal costs less';
-      vEl.innerHTML = 'Over '+yrsTxt+', the builder package comes out about <b>'+usd(diff)+' cheaper</b> than the outside loan on this home — driven by the rate, credit, and any price cut'+(aUpgInc?' plus the upgrade value you chose to count':'')+'. Worth it <i>only if</i> those terms are guaranteed in writing and the rate isn’t a temporary buydown.';
+      vEl.innerHTML = 'Over '+yrsTxt+', the builder package comes out about <b>'+usd(diff)+' cheaper</b> than the outside loan on this home, driven by the rate, credit, and any price cut'+(aUpgInc?' plus the upgrade value you chose to count':'')+'. Worth it <i>only if</i> those terms are guaranteed in writing and the rate isn’t a temporary buydown.';
     } else {
       winner.textContent = 'Outside loan costs less';
-      vEl.innerHTML = 'Over '+yrsTxt+', the outside loan comes out about <b>'+usd(-diff)+' cheaper</b> — the builder’s incentive doesn’t offset its higher rate here. Shopping the loan can beat taking the in-house package.';
+      vEl.innerHTML = 'Over '+yrsTxt+', the outside loan comes out about <b>'+usd(-diff)+' cheaper</b>, the builder’s incentive doesn’t offset its higher rate here. Shopping the loan can beat taking the in-house package.';
     }
 
     // stated vs real
@@ -2230,7 +2230,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
     $('r_real').textContent = (real>=0?'':'−') + usd(Math.abs(real));
     var gap = $('r_gap');
     if(stated > 0){
-      gap.innerHTML = 'The builder advertises <b>'+usd(stated)+'</b> in incentives. Over your '+yrsTxt+' on this home, its <i>real</i> advantage vs. an outside loan works out to <b>'+(real>=0?'':'−')+usd(Math.abs(real))+'</b>. Stated value and real value are rarely the same number — upgrades aren’t cash, and a higher tied rate can quietly eat a credit.';
+      gap.innerHTML = 'The builder advertises <b>'+usd(stated)+'</b> in incentives. Over your '+yrsTxt+' on this home, its <i>real</i> advantage vs. an outside loan works out to <b>'+(real>=0?'':'−')+usd(Math.abs(real))+'</b>. Stated value and real value are rarely the same number, upgrades aren’t cash, and a higher tied rate can quietly eat a credit.';
     } else {
       gap.innerHTML = 'Enter the builder’s incentive amounts above to see how the advertised value compares with what it’s actually worth to you.';
     }

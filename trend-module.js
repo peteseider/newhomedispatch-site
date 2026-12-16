@@ -16,7 +16,7 @@
         return '<svg width="' + w + '" height="' + hgt + '" style="display:block;"><polyline points="' + pts + '" fill="none" stroke="#2B4FE0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="' + last[0].toFixed(1) + '" cy="' + last[1].toFixed(1) + '" r="3" fill="#2B4FE0"/></svg>';
       }
       function chip(label, delta, fmt, goodWhenDown) {
-        if (delta == null) return '<span style="display:inline-block;margin-right:10px;font-size:11px;color:#9a9a9a;">' + label + ' —</span>';
+        if (delta == null) return '<span style="display:inline-block;margin-right:10px;font-size:11px;color:#9a9a9a;">' + label + ', </span>';
         var up = delta > 0;
         var goodMove = goodWhenDown ? delta < 0 : delta > 0;
         var col = delta === 0 ? '#666666' : (goodMove ? '#1F7A43' : '#B3382C');

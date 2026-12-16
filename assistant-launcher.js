@@ -1,4 +1,4 @@
-/* Dispatch Assistant launcher — floating button on every page + one-time teaser.
+/* Dispatch Assistant launcher, floating button on every page + one-time teaser.
    Pure client-side; remembers teaser dismissal on this device. */
 (function(){
   function ready(f){document.readyState!=='loading'?f():document.addEventListener('DOMContentLoaded',f);}
@@ -32,7 +32,7 @@
 
     // Fade the launcher out a couple seconds after the page stops scrolling, so it
     // doesn't sit on top of content near the bottom of the screen (mostly a mobile
-    // issue — small viewport, fixed-position button). Reappears instantly on the
+    // issue, small viewport, fixed-position button). Reappears instantly on the
     // next scroll or tap. Never fades while the one-time teaser bubble is open, or
     // while the button itself has keyboard focus.
     var hideTimer=null, HIDE_DELAY=2000;

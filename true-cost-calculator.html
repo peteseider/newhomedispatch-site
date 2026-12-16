@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>True Cost of Homeownership Calculator — New Home Dispatch</title>
+<title>True Cost of Homeownership Calculator | New Home Dispatch</title>
 <link rel="canonical" href="https://newhomedispatch.com/true-cost-calculator.html">
 <meta name="description" content="The True Cost of Homeownership Calculator — see the real monthly cost of a new build beyond the mortgage: taxes, insurance, HOA/MUD, and upkeep.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1906,7 +1906,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
   <div class="hero-inner">
     <div class="mono kicker">Buyer Tools · New Home Dispatch</div>
     <h1>True Cost of Homeownership Calculator</h1>
-    <p>A builder's quoted payment rarely covers what a home actually costs to own. Enter a home's real numbers and get an estimated all-in monthly cost — required housing plus operating costs — measured against a comfort line you set yourself. Then compare two homes side by side. This is a planning tool, not a loan approval.</p>
+    <p>A builder's quoted payment rarely covers what a home actually costs to own. Enter a home's real numbers and get an estimated all-in monthly cost, required housing plus operating costs, measured against a comfort line you set yourself. Then compare two homes side by side. This is a planning tool, not a loan approval.</p>
   </div>
 </header>
 
@@ -1930,15 +1930,15 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
         <header><span class="num">1</span><h2>Your comfort line &amp; financing</h2><span class="sub">Used for every home</span></header>
         <div class="body">
           <div class="field">
-            <label for="s_comfort">Your comfort line — the most you want to spend all-in per month</label>
+            <label for="s_comfort">Your comfort line, the most you want to spend all-in per month</label>
             <div class="input-affix pre-pad"><span class="pre">$</span><input type="number" id="s_comfort" inputmode="decimal" value="4600" min="0" step="50"></div>
-            <div class="hint">Your own number for total monthly housing — mortgage plus everything else. We measure against this. It is not a lender approval or a limit on what you qualify for.</div>
+            <div class="hint">Your own number for total monthly housing, mortgage plus everything else. We measure against this. It is not a lender approval or a limit on what you qualify for.</div>
           </div>
           <div class="row">
             <div class="field">
               <label for="s_rate">Interest rate</label>
               <div class="input-affix post-pad"><input type="number" id="s_rate" inputmode="decimal" value="6.75" min="0" step="0.05"><span class="post">%</span></div>
-              <div class="hint">The 6.75% shown is a placeholder — use your real rate once you have a quote. <span class="src">Source: your lender's Loan Estimate.</span></div>
+              <div class="hint">The 6.75% shown is a placeholder, use your real rate once you have a quote. <span class="src">Source: your lender's Loan Estimate.</span></div>
             </div>
             <div class="field">
               <label for="s_term">Loan term</label>
@@ -1973,13 +1973,13 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
               </div>
               <div class="field">
                 <label class="toggle"><input type="checkbox" id="s_financeUpfront" checked><span class="track"></span>Finance the upfront fee into the loan</label>
-                <div class="hint">On by default — most buyers roll this fee into the loan rather than pay cash, which slightly raises principal &amp; interest.</div>
+                <div class="hint">On by default, most buyers roll this fee into the loan rather than pay cash, which slightly raises principal &amp; interest.</div>
               </div>
               <div class="field">
                 <label class="toggle"><input type="checkbox" id="s_useIncome"><span class="track"></span>Also show cost as a share of my income</label>
                 <div class="field" id="incomeField" style="display:none; margin-top:12px;">
                   <div class="input-affix pre-pad"><span class="pre">$</span><input type="number" id="s_income" inputmode="decimal" value="10000" min="0" step="100" aria-label="Gross monthly household income"></div>
-                  <div class="hint">Gross monthly household income, before taxes. Shown for context only — lenders often look at ~28–36%, but this is not an affordability approval.</div>
+                  <div class="hint">Gross monthly household income, before taxes. Shown for context only, lenders often look at ~28 to 36%, but this is not an affordability approval.</div>
                 </div>
               </div>
             </div>
@@ -2010,12 +2010,12 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
               <div class="cell"><div class="k">Est. operating</div><div class="v" id="opMo">$0</div></div>
             </div>
             <div class="meter"><div class="fill" id="meterFill"></div></div>
-            <div class="status" id="statusLine">—<div class="sub" id="statusSub"></div></div>
+            <div class="status" id="statusLine">n/a<div class="sub" id="statusSub"></div></div>
           </div>
 
-          <div class="grp-label"><span class="t">Required housing cost <small>Contractual — must be paid to own &amp; keep the home</small></span><span class="v" id="reqMo2">$0</span></div>
+          <div class="grp-label"><span class="t">Required housing cost <small>Contractual, must be paid to own &amp; keep the home</small></span><span class="v" id="reqMo2">$0</span></div>
           <div class="breakdown" id="reqBreakdown"></div>
-          <div class="grp-label" style="padding-top:16px;"><span class="t">Estimated operating cost <small>Variable — you control much of this</small></span><span class="v" id="opMo2">$0</span></div>
+          <div class="grp-label" style="padding-top:16px;"><span class="t">Estimated operating cost <small>Variable, you control much of this</small></span><span class="v" id="opMo2">$0</span></div>
           <div class="breakdown" id="opBreakdown"></div>
           <div class="breakdown"><div class="brow total"><span class="lbl">Estimated all-in / month</span><span class="val" id="totalRow">$0</span></div></div>
 
@@ -2045,11 +2045,11 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
                 How to verify these numbers
               </button>
             </div>
-            <div class="copied" id="copied">Link copied — bookmark or share it to return to these exact numbers.</div>
+            <div class="copied" id="copied">Link copied, bookmark or share it to return to these exact numbers.</div>
             <p class="help-line">These are estimates. Before you commit, a buyer's agent can pull the actual appraised value, MUD/PID status, HOA rules, and builder documents to confirm each figure against official records. Independent buyer representation is available through Pete and Eugenia Seider, licensed realtors at LPT Realty.</p>
           </div>
         </div>
-        <p class="disclaimer">Estimates only — a planning tool, not tax, legal, lending, or financial advice, and not an affordability approval. Property tax depends on the appraised value of the completed home and each taxing entity's adopted rate. Verify combined rates, MUD/PID status, exemptions, insurance, and financing with the official sources and your lender before relying on any number.</p>
+        <p class="disclaimer">Estimates only, a planning tool, not tax, legal, lending, or financial advice, and not an affordability approval. Property tax depends on the appraised value of the completed home and each taxing entity's adopted rate. Verify combined rates, MUD/PID status, exemptions, insurance, and financing with the official sources and your lender before relying on any number.</p>
       </div>
 
       <!-- COMPARE -->
@@ -2082,10 +2082,10 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
               How to verify these numbers
             </button>
           </div>
-          <div class="copied" id="copied2">Link copied — bookmark or share it to return to this comparison.</div>
-          <p class="help-line">A lower monthly cost is not automatically the better home — location, build quality, and resale matter too. A buyer's agent can verify each community's taxes, MUD/PID, and documents so you compare real numbers, not marketing. Independent buyer representation is available through Pete and Eugenia Seider, licensed realtors at LPT Realty.</p>
+          <div class="copied" id="copied2">Link copied, bookmark or share it to return to this comparison.</div>
+          <p class="help-line">A lower monthly cost is not automatically the better home, location, build quality, and resale matter too. A buyer's agent can verify each community's taxes, MUD/PID, and documents so you compare real numbers, not marketing. Independent buyer representation is available through Pete and Eugenia Seider, licensed realtors at LPT Realty.</p>
         </div>
-        <p class="disclaimer">Estimates only — a planning tool, not tax, legal, lending, or financial advice. Differences between homes are only as accurate as the numbers you enter. Verify tax rates, MUD/PID status, exemptions, insurance, HOA, and financing with official sources before relying on any comparison.</p>
+        <p class="disclaimer">Estimates only, a planning tool, not tax, legal, lending, or financial advice. Differences between homes are only as accurate as the numbers you enter. Verify tax rates, MUD/PID status, exemptions, insurance, HOA, and financing with official sources before relying on any comparison.</p>
       </div>
 
     </div>
@@ -2095,15 +2095,15 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
   <section class="verify" id="verifySection">
     <header>
       <svg viewBox="0 0 24 24" fill="none" stroke="var(--blueprint)" stroke-width="1.8" width="22" height="22"><path d="M9 12l2 2 4-4M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/></svg>
-      <h2>Where each number comes from — and how to verify it</h2>
+      <h2>Where each number comes from, and how to verify it</h2>
     </header>
     <div class="body">
-      <div class="vitem"><span class="n">1</span><div><b>Appraised value &amp; combined tax rate</b> — the county appraisal district (CAD) records the appraised value and each taxing entity's adopted rate. Your tax is appraised value × combined rate, not the sticker price. New homes are often re-appraised higher once complete.</div></div>
-      <div class="vitem"><span class="n">2</span><div><b>MUD</b> — a Municipal Utility District rate is part of your combined rate. Confirm whether one applies to the specific lot through TCEQ and official district records, not builder marketing.</div></div>
-      <div class="vitem"><span class="n">3</span><div><b>PID</b> — a Public Improvement District is a separate annual assessment, not part of the tax rate. Get the balance, annual installment, and remaining term from the PID service &amp; assessment plan and your title documents.</div></div>
-      <div class="vitem"><span class="n">4</span><div><b>Homestead exemption</b> — applies mostly to the school-district portion of your rate, only if the home is your primary residence, and only after you file with the CAD. Confirm current amounts and eligibility before counting on the savings.</div></div>
-      <div class="vitem"><span class="n">5</span><div><b>Insurance</b> — get a real quote for the specific address; Texas premiums (wind/hail) run high and vary by location and roof age.</div></div>
-      <div class="vitem"><span class="n">6</span><div><b>HOA &amp; financing</b> — confirm HOA dues and any special assessments in the community documents, and confirm your rate, term, loan type, and mortgage-insurance cost on your lender's Loan Estimate.</div></div>
+      <div class="vitem"><span class="n">1</span><div><b>Appraised value &amp; combined tax rate</b>, the county appraisal district (CAD) records the appraised value and each taxing entity's adopted rate. Your tax is appraised value × combined rate, not the sticker price. New homes are often re-appraised higher once complete.</div></div>
+      <div class="vitem"><span class="n">2</span><div><b>MUD</b>, a Municipal Utility District rate is part of your combined rate. Confirm whether one applies to the specific lot through TCEQ and official district records, not builder marketing.</div></div>
+      <div class="vitem"><span class="n">3</span><div><b>PID</b>, a Public Improvement District is a separate annual assessment, not part of the tax rate. Get the balance, annual installment, and remaining term from the PID service &amp; assessment plan and your title documents.</div></div>
+      <div class="vitem"><span class="n">4</span><div><b>Homestead exemption</b>, applies mostly to the school-district portion of your rate, only if the home is your primary residence, and only after you file with the CAD. Confirm current amounts and eligibility before counting on the savings.</div></div>
+      <div class="vitem"><span class="n">5</span><div><b>Insurance</b>, get a real quote for the specific address; Texas premiums (wind/hail) run high and vary by location and roof age.</div></div>
+      <div class="vitem"><span class="n">6</span><div><b>HOA &amp; financing</b>, confirm HOA dues and any special assessments in the community documents, and confirm your rate, term, loan type, and mortgage-insurance cost on your lender's Loan Estimate.</div></div>
     </div>
   </section>
 
@@ -2115,7 +2115,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
 <!-- mobile sticky -->
 <div class="mobilebar" id="mobilebar">
   <div><span class="mono" id="mLabel">Estimated monthly cost</span><div class="m-big" id="mTotal">$0</div></div>
-  <div class="m-status" id="mStatus">—</div>
+  <div class="m-status" id="mStatus">n/a</div>
 </div>
 
 <footer>
@@ -2124,7 +2124,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
       <div>
         <img src="assets/wordmark-light.png" alt="New Home Dispatch" style="height:24px; width:auto; margin-bottom:12px;">
         <div class="footer-tagline">Look Closer<span class="footer-tagline-dot">.</span></div>
-        <div class="footer-tag">Free, plain-language intel for new-construction buyers. Independent education — not affiliated with any builder.</div>
+        <div class="footer-tag">Free, plain-language intel for new-construction buyers. Independent education, not affiliated with any builder.</div>
         <div class="footer-social">
           <span class="footer-social-label mono">Follow along</span>
           <div class="footer-social-icons">
@@ -2163,7 +2163,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; 2026 New Home Dispatch. All rights reserved. New Home Dispatch is an independent education and research platform — buyer representation is available through Pete and Eugenia Seider, licensed realtors at LPT Realty, for buyers who want hands-on help.</span>
+      <span>&copy; 2026 New Home Dispatch. All rights reserved. New Home Dispatch is an independent education and research platform, buyer representation is available through Pete and Eugenia Seider, licensed realtors at LPT Realty, for buyers who want hands-on help.</span>
       <a href="/#publisher-disclosure">Publisher disclosure</a> <span style="opacity:.5;">&middot;</span> <a href="mailto:hello@newhomedispatch.com?subject=Correction%20request">Report a correction</a> <span style="opacity:.5;">&middot;</span> <a href="corrections.html">Corrections log</a>
     </div>
   </div>
@@ -2191,14 +2191,14 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
   // Loan-type presets (typical values; all editable). Rates are %/yr of loan.
   var LOAN = {
     conv: { mi:0.60, upfront:0,    financedDefault:false, down:20, minDown:3,
-      note:"<b>Conventional — the most common loan.</b> Not sure which to pick? Start here. Private mortgage insurance (PMI) applies only when your down payment is under 20%, and typically drops off once you reach 20% equity. No upfront government fee.",
-      miLabel:"PMI rate", miHint:"Typical conventional PMI is ~0.3–1.5%/yr of the loan, based on credit and down payment. Applies only under 20% down. Confirm with your lender.", upfrontHint:"Conventional loans have no upfront government fee." },
+      note:"<b>Conventional, the most common loan.</b> Not sure which to pick? Start here. Private mortgage insurance (PMI) applies only when your down payment is under 20%, and typically drops off once you reach 20% equity. No upfront government fee.",
+      miLabel:"PMI rate", miHint:"Typical conventional PMI is ~0.3 to 1.5%/yr of the loan, based on credit and down payment. Applies only under 20% down. Confirm with your lender.", upfrontHint:"Conventional loans have no upfront government fee." },
     fha:  { mi:0.55, upfront:1.75, financedDefault:true, down:3.5, minDown:3.5,
       note:"<b>FHA.</b> Charges an annual mortgage insurance premium (MIP) regardless of down payment, plus a one-time upfront premium usually financed into the loan. With less than 10% down, MIP generally lasts the life of the loan. Verify with your lender.",
-      miLabel:"FHA annual MIP", miHint:"Typical FHA annual MIP is ~0.15–0.75%/yr; ~0.55% is common on 30-year loans. Confirm your exact figure with your lender.", upfrontHint:"FHA upfront MIP is 1.75% of the base loan, normally financed in." },
+      miLabel:"FHA annual MIP", miHint:"Typical FHA annual MIP is ~0.15 to 0.75%/yr; ~0.55% is common on 30-year loans. Confirm your exact figure with your lender.", upfrontHint:"FHA upfront MIP is 1.75% of the base loan, normally financed in." },
     va:   { mi:0,    upfront:2.15, financedDefault:true, down:0, minDown:0,
       note:"<b>VA.</b> No monthly mortgage insurance. Most borrowers pay a one-time funding fee (waived for many with a service-connected disability), usually financed into the loan. Verify your fee and exemption status.",
-      miLabel:"Monthly mortgage insurance", miHint:"VA loans have no monthly mortgage insurance — this stays at 0.", upfrontHint:"VA funding fee varies (~1.25–3.3%). First-use with <5% down is ~2.15%. Set to 0 if you are exempt." },
+      miLabel:"Monthly mortgage insurance", miHint:"VA loans have no monthly mortgage insurance, this stays at 0.", upfrontHint:"VA funding fee varies (~1.25 to 3.3%). First-use with <5% down is ~2.15%. Set to 0 if you are exempt." },
     usda: { mi:0.35, upfront:1.00, financedDefault:true, down:0, minDown:0,
       note:"<b>USDA.</b> For eligible rural areas. Charges a small annual guarantee fee plus a one-time upfront guarantee fee usually financed into the loan. Verify eligibility and current fees.",
       miLabel:"USDA annual fee", miHint:"USDA annual guarantee fee is ~0.35%/yr of the loan balance. Confirm the current rate.", upfrontHint:"USDA upfront guarantee fee is ~1.0% of the loan, normally financed in." }
@@ -2273,7 +2273,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
         '</div>'+
         '<div class="field"><label for="'+p+'_transport">Transportation / commute</label>'+
           '<div class="input-affix pre-pad post-pad"><span class="pre">$</span><input type="number" id="'+p+'_transport" inputmode="decimal" value="'+d.transport+'" min="0" step="10"><span class="post">/mo</span></div>'+
-          '<div class="hint">Monthly driving cost from this location. New builds are often farther out — what you save on the home you can spend commuting.</div>'+
+          '<div class="hint">Monthly driving cost from this location. New builds are often farther out, what you save on the home you can spend commuting.</div>'+
           '<details class="adv" style="margin-top:10px;"><summary>Estimate it from your commute <span class="tag">optional</span></summary><div class="adv-body">'+
             '<div class="row-3">'+
               '<div class="field"><label for="'+p+'_cmiles">Round-trip mi/day</label><div class="input-affix"><input type="number" id="'+p+'_cmiles" inputmode="decimal" value="'+d.cmiles+'" min="0" step="1"></div></div>'+
@@ -2295,11 +2295,11 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
                 '<div class="field"><label for="'+p+'_homestead">Exemption amount</label><div class="input-affix pre-pad"><span class="pre">$</span><input type="number" id="'+p+'_homestead" inputmode="decimal" value="'+d.homestead+'" min="0" step="5000"></div></div>'+
                 '<div class="field"><label for="'+p+'_schoolRate">School-district portion of rate</label><div class="input-affix post-pad"><input type="number" id="'+p+'_schoolRate" inputmode="decimal" value="'+d.schoolRate+'" min="0" step="0.01"><span class="post">%</span></div></div>'+
               '</div>'+
-              '<div class="hint">The exemption applies mainly to the <b>school-district</b> part of your rate — not the whole combined rate — so we reduce only that portion and never overstate the savings. The Texas school-district homestead exemption is $140,000 (2025). Verify the current amount and file with the county appraisal district.</div>'+
+              '<div class="hint">The exemption applies mainly to the <b>school-district</b> part of your rate, not the whole combined rate, so we reduce only that portion and never overstate the savings. The Texas school-district homestead exemption is $140,000 (2025). Verify the current amount and file with the county appraisal district.</div>'+
             '</div></div>'+
           '<div class="field"><label for="'+p+'_pid">PID annual assessment</label>'+
             '<div class="input-affix pre-pad post-pad"><span class="pre">$</span><input type="number" id="'+p+'_pid" inputmode="decimal" value="'+d.pid+'" min="0" step="50"><span class="post">/yr</span></div>'+
-            '<div class="hint">If the lot is in a <b>PID</b>, enter the yearly installment — separate from the tax rate. <span class="src">Source: PID assessment plan / title documents.</span></div></div>'+
+            '<div class="hint">If the lot is in a <b>PID</b>, enter the yearly installment, separate from the tax rate. <span class="src">Source: PID assessment plan / title documents.</span></div></div>'+
           '<div class="field"><label for="'+p+'_lifestyle">Other recurring costs</label>'+
             '<div class="input-affix pre-pad post-pad"><span class="pre">$</span><input type="number" id="'+p+'_lifestyle" inputmode="decimal" value="'+d.lifestyle+'" min="0" step="25"><span class="post">/mo</span></div>'+
             '<div class="hint">Pool or lawn service, extra insurance riders, anything specific to this home.</div></div>'+
@@ -2418,7 +2418,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
     $("opBreakdown").innerHTML=rowsHTML(OP,d);
 
     var beyondPI=d.total-d.parts.pi;
-    $("insight").innerHTML='The mortgage principal &amp; interest is about <b>'+fmt0(d.parts.pi)+'/mo</b>. Everything else it takes to own and run this home adds roughly <b>'+fmt0(beyondPI)+'/mo</b> — about <b>'+fmt0(beyondPI*12)+' a year</b> in taxes, insurance, dues, utilities, upkeep, and getting to work.';
+    $("insight").innerHTML='The mortgage principal &amp; interest is about <b>'+fmt0(d.parts.pi)+'/mo</b>. Everything else it takes to own and run this home adds roughly <b>'+fmt0(beyondPI)+'/mo</b>, about <b>'+fmt0(beyondPI*12)+' a year</b> in taxes, insurance, dues, utilities, upkeep, and getting to work.';
 
     // commute estimate labels
     ["a","b"].forEach(function(p){ var el=$(p+"_commuteEst"); if(el) el.textContent=fmt0(commuteEstimate(p)); });
@@ -2457,7 +2457,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
     $("cmpHead").textContent=head; $("cmpSub").textContent=sub;
 
     var sa=statusOf(da.total,s.comfort), sb=statusOf(db.total,s.comfort);
-    function pill(st){ if(!st.key) return "—"; var m={below:"pill-below",near:"pill-near",above:"pill-above"}; var t={below:"Below line",near:"Near line",above:"Above line"}; return '<span class="pillbtn '+m[st.key]+'">'+t[st.key]+'</span>'; }
+    function pill(st){ if(!st.key) return "n/a"; var m={below:"pill-below",near:"pill-near",above:"pill-above"}; var t={below:"Below line",near:"Near line",above:"Above line"}; return '<span class="pillbtn '+m[st.key]+'">'+t[st.key]+'</span>'; }
     function hilo(a,b,invert){ // mark higher cost as hi (worse), lower as lo
       var ca = a>b+0.5?'hi':(a<b-0.5?'lo':''); var cb = b>a+0.5?'hi':(b<a-0.5?'lo':'');
       return [ca,cb];
@@ -2495,7 +2495,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
     updateDownHints();
   }
 
-  function esc(t){ return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  function esc(t){ return String(t).replace(/[&>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
 
   function updateDownHints(){
     ["a","b"].forEach(function(p){
@@ -2612,7 +2612,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
   // ---- print summary ----
   function buildPrintSummary(){
     var s=sharedInputs();
-    var out='<div class="ps-h">True Cost of Homeownership — Summary</div>';
+    var out='<div class="ps-h">True Cost of Homeownership, Summary</div>';
     out+='<div class="ps-meta">New Home Dispatch buyer tool · '+ (s.type==="conv"?"Conventional":s.type.toUpperCase())+' · '+s.rate+'% · '+s.term+"-yr · estimate, not a loan approval</div>";
     function homeTable(d){
       var st=statusOf(d.total,s.comfort);
@@ -2630,7 +2630,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
       var da=computeHome("a",s), db=computeHome("b",s), diff=db.total-da.total;
       out+='<div class="ps-meta"><b>Difference:</b> '+ (Math.abs(diff)<1?"about the same":( (diff>0?da.label:db.label)+" costs "+fmt0(Math.abs(diff))+"/mo less ("+fmt0(Math.abs(diff)*12)+"/yr)")) +'</div>';
     }
-    out+='<p class="ps-note">Estimates only — a planning tool, not tax, legal, lending, or financial advice, and not an affordability approval. Verify appraised value, combined tax rate, MUD/PID status, exemptions, insurance, HOA, and financing with the county appraisal district, TCEQ/PID records, your insurer, and your lender before relying on any figure. © 2026 New Home Dispatch.</p>';
+    out+='<p class="ps-note">Estimates only, a planning tool, not tax, legal, lending, or financial advice, and not an affordability approval. Verify appraised value, combined tax rate, MUD/PID status, exemptions, insurance, HOA, and financing with the county appraisal district, TCEQ/PID records, your insurer, and your lender before relying on any figure. © 2026 New Home Dispatch.</p>';
     $("printSummary").innerHTML=out;
   }
 
@@ -2682,7 +2682,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
     // homes -> back to single with fresh A
     if(hasB) removeHomeB();
     $("homes").innerHTML=""; downMode={a:"pct",b:"pct"};
-    $("homes").insertAdjacentHTML("beforeend", homeCardHTML("a","e.g., Lennar – Cypress Bend"));
+    $("homes").insertAdjacentHTML("beforeend", homeCardHTML("a","e.g., Lennar: Cypress Bend"));
     syncDownAffix("a"); syncHomestead("a");
     mode="single"; setModeUI();
     history.replaceState(null,"",location.pathname);
@@ -2690,7 +2690,7 @@ if(rb&&rb.rate)t('tick-rate','30 yr '+rb.rate.toFixed(2)+'% Freddie Mac');
   }
 
   // ---- init ----
-  $("homes").insertAdjacentHTML("beforeend", homeCardHTML("a","e.g., Lennar – Cypress Bend"));
+  $("homes").insertAdjacentHTML("beforeend", homeCardHTML("a","e.g., Lennar: Cypress Bend"));
   applyLoanType(false);
   var restored=restore();
   if(!restored){ syncDownAffix("a"); syncHomestead("a"); }
