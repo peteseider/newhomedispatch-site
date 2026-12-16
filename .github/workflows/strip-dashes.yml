@@ -1,0 +1,31 @@
+name: Strip dashes (manual)
+
+# One-shot maintenance job (2026-12-16). Applies scripts/strip-dashes.py to the
+# public pages and commits once, so there is exactly one Netlify deploy.
+# Safe to re-run: it changes nothing when no dashes remain.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  strip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Strip em and en dashes from public pages and scripts
+        run: python3 scripts/strip-dashes.py .
+      - name: Consistency gate
+        run: node check_consistency.cjs
+      - name: Commit once
+        run: |
+          git config user.name "nhd-maintenance-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A -- '*.html' builders communities reports '*.js'
+          if git diff --cached --quiet; then echo "No dashes to remove."; else
+            git diff --cached --stat | tail -3
+            git commit -m "Remove em and en dashes from public pages and scripts"
+            git push
+          fi
