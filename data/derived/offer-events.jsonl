@@ -1058,3 +1058,6 @@
 {"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"lender_tie_changed","id":"inc245","builder":"megatel-homes","community":"","to":"unknown"}
 {"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"lender_tie_changed","id":"inc247","builder":"giddens-homes","community":"","to":"unknown"}
 {"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"lender_tie_changed","id":"inc249","builder":"flintrock-builders","community":"","to":true}
+{"t":"2026-12-17T18:26:50.527Z","runKey":"2026-12-17-PM","type":"expired_but_displayed","id":"inc222","builder":"united-built-homes","community":"","expires":"\"available for a limited number of new home starts\" (no date given)"}
+{"t":"2026-12-17T18:26:50.527Z","runKey":"2026-12-17-PM","type":"expired_but_displayed","id":"inc307","builder":"pulte-homes","community":"","expires":"12/24/2026"}
+{"t":"2026-12-17T18:26:50.527Z","runKey":"2026-12-17-PM","type":"expired_but_displayed","id":"inc311","builder":"del-webb","community":"","expires":"06/28/25-07/31/2025"}
