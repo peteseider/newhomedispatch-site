@@ -1038,3 +1038,23 @@
 {"t":"2026-12-16T20:25:49.974Z","runKey":"2026-11-05-EARNINGS","key":"tri-pointe|0001561680-26-000047","type":"earnings_filing","builder":"tri-pointe","form":"10-Q","filed":"2026-11-05"}
 {"t":"2026-12-16T20:25:49.974Z","runKey":"2026-08-13-EARNINGS","key":"tri-pointe|0001561680-26-000040","type":"earnings_filing","builder":"tri-pointe","form":"10-Q","filed":"2026-08-13"}
 {"t":"2026-12-16T22:41:45.508Z","runKey":"2026-12-16-PM","type":"expired_but_displayed","id":"inc311","builder":"del-webb","community":"","expires":"06/28/25-07/31/2025"}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"deadline_extended","id":"inc210","builder":"kb-home","community":"","from":"sign a purchase agreement by 12/31/2026","to":"sign purchase agreement by 12/31/2026"}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"value_changed","id":"inc220","builder":"terrata-homes","community":"","from":18600,"to":25000}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"deadline_extended","id":"inc220","builder":"terrata-homes","community":"","from":"Sold and under contract by 12/31/2026","to":"Through the end of the year (exact date not stated)"}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"lender_tie_changed","id":"inc220","builder":"terrata-homes","community":"","to":"unknown"}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"expired_but_displayed","id":"inc222","builder":"united-built-homes","community":"","expires":"\"available for a limited number of new home starts\" (no date given)"}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"value_changed","id":"inc223","builder":"blackburn-homes","community":"","from":20000,"to":77732}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"value_changed","id":"inc226","builder":"ashton-woods","community":"","from":6500,"to":26690}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"deadline_extended","id":"inc226","builder":"ashton-woods","community":"","from":"Contracts written Dec 1, 2026 – Jan 3, 2027; home must close by Jan 31, 2027","to":"Contracts written between December 1, 2026 and January 3, 2027; homes must close on or before January 31, 2027. Rate expires Jan 3, 2027 or when funds are exhausted, whichever is first."}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"lender_tie_changed","id":"inc226","builder":"ashton-woods","community":"","to":"unknown"}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"value_changed","id":"inc236","builder":"risewell-homes","community":"","from":25000,"to":207972}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"lender_tie_changed","id":"inc236","builder":"risewell-homes","community":"","to":"unknown"}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"value_changed","id":"inc307","builder":"pulte-homes","community":"","from":6000,"to":2000}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"expired_but_displayed","id":"inc307","builder":"pulte-homes","community":"","expires":"12/24/2026"}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"lender_tie_changed","id":"inc307","builder":"pulte-homes","community":"","to":"unknown"}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"expired_but_displayed","id":"inc311","builder":"del-webb","community":"","expires":"06/28/25-07/31/2025"}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"value_changed","id":"inc314","builder":"milestone-community-builders","community":"","from":29712,"to":50009}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"value_changed","id":"inc245","builder":"megatel-homes","community":"","from":10000,"to":12000}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"lender_tie_changed","id":"inc245","builder":"megatel-homes","community":"","to":"unknown"}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"lender_tie_changed","id":"inc247","builder":"giddens-homes","community":"","to":"unknown"}
+{"t":"2026-12-17T12:59:04.400Z","runKey":"2026-12-17-AM","type":"lender_tie_changed","id":"inc249","builder":"flintrock-builders","community":"","to":true}

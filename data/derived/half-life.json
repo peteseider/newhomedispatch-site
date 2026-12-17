@@ -1,13 +1,13 @@
 {
   "schema": "nhd-incentive-half-life-v1",
   "metric": "Median days an advertised offer survives unchanged (offer persistence)",
-  "lastUpdated": "2026-12-16T22:41:45.508Z",
-  "runKey": "2026-12-16-PM",
+  "lastUpdated": "2026-12-17T12:59:04.400Z",
+  "runKey": "2026-12-17-AM",
   "mature": true,
   "maturityNote": null,
   "completedSpansMedianDays": 0,
-  "openSpansMedianDays": 140,
-  "completedSpans": 232,
+  "openSpansMedianDays": 141,
+  "completedSpans": 318,
   "openSpans": 50,
   "byBuilder": {
     "brohn-homes": {
@@ -83,7 +83,7 @@
       "open": 1
     },
     "ashton-woods": {
-      "completedMedian": 35.5,
+      "completedMedian": 0,
       "open": 2
     },
     "meritage": {
@@ -147,7 +147,7 @@
       "open": 1
     },
     "megatel-homes": {
-      "completedMedian": 1.5,
+      "completedMedian": 2,
       "open": 1
     },
     "giddens-homes": {

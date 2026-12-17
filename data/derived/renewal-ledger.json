@@ -1,10 +1,24 @@
 {
   "schema": "nhd-renewal-ledger-v1",
   "metric": "Deadline offers that renew, persist past expiry, or extend (observed behavior, not intent)",
-  "lastUpdated": "2026-12-16T22:41:45.508Z",
-  "runKey": "2026-12-16-PM",
-  "observationRuns": 315,
+  "lastUpdated": "2026-12-17T12:59:04.400Z",
+  "runKey": "2026-12-17-AM",
+  "observationRuns": 316,
   "currentlyExpiredButDisplayed": [
+    {
+      "id": "inc222",
+      "builder": "united-built-homes",
+      "community": "",
+      "expires": "\"available for a limited number of new home starts\" (no date given)",
+      "daysPast": null
+    },
+    {
+      "id": "inc307",
+      "builder": "pulte-homes",
+      "community": "",
+      "expires": "12/24/2026",
+      "daysPast": -7
+    },
     {
       "id": "inc311",
       "builder": "del-webb",
@@ -28,12 +42,12 @@
     },
     "pulte-homes": {
       "deadlineExtensions": 0,
-      "expiredButDisplayedObservations": 2,
+      "expiredButDisplayedObservations": 3,
       "deadlinesSet": 0,
       "offersTracked": 3
     },
     "kb-home": {
-      "deadlineExtensions": 7,
+      "deadlineExtensions": 8,
       "expiredButDisplayedObservations": 0,
       "deadlinesSet": 0,
       "offersTracked": 4
@@ -69,7 +83,7 @@
       "offersTracked": 7
     },
     "ashton-woods": {
-      "deadlineExtensions": 3,
+      "deadlineExtensions": 4,
       "expiredButDisplayedObservations": 0,
       "deadlinesSet": 1,
       "offersTracked": 7
@@ -124,7 +138,7 @@
     },
     "del-webb": {
       "deadlineExtensions": 0,
-      "expiredButDisplayedObservations": 286,
+      "expiredButDisplayedObservations": 287,
       "deadlinesSet": 0,
       "offersTracked": 7
     },
@@ -141,7 +155,7 @@
       "offersTracked": 4
     },
     "terrata-homes": {
-      "deadlineExtensions": 1,
+      "deadlineExtensions": 2,
       "expiredButDisplayedObservations": 176,
       "deadlinesSet": 0,
       "offersTracked": 3
@@ -184,7 +198,7 @@
     },
     "united-built-homes": {
       "deadlineExtensions": 4,
-      "expiredButDisplayedObservations": 5,
+      "expiredButDisplayedObservations": 6,
       "deadlinesSet": 0,
       "offersTracked": 3
     },
