@@ -1,288 +1,294 @@
 {
-  "generated": "2026-12-16T20:25:50.190Z",
-  "count": 68,
+  "generated": "2026-12-17T17:20:37.224Z",
+  "count": 69,
   "items": [
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc200",
-      "action": "RECONFIRM Brohn Homes at : last observed 2026-11-19 (27d ago)"
+      "action": "RECONFIRM Brohn Homes at : last observed 2026-11-19 (28d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc201",
-      "action": "RECONFIRM Brohn Homes at : last observed 2026-07-29 (140d ago)"
+      "action": "RECONFIRM Brohn Homes at : last observed 2026-07-29 (141d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc202",
-      "action": "RECONFIRM Brookfield Residential at : last observed 2026-07-29 (140d ago)"
+      "action": "RECONFIRM Brookfield Residential at : last observed 2026-07-29 (141d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc203",
-      "action": "RECONFIRM Brookfield Residential at : last observed 2026-07-29 (140d ago)"
+      "action": "RECONFIRM Brookfield Residential at : last observed 2026-07-29 (141d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc204",
-      "action": "RECONFIRM Coventry Homes at : last observed 2026-07-29 (140d ago)"
+      "action": "RECONFIRM Coventry Homes at : last observed 2026-07-29 (141d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc205",
-      "action": "RECONFIRM David Weekley at : last observed 2026-08-03 (135d ago)"
+      "action": "RECONFIRM David Weekley at : last observed 2026-08-03 (136d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc206",
-      "action": "RECONFIRM David Weekley at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM David Weekley at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc207",
-      "action": "RECONFIRM D.R. Horton at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM D.R. Horton at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc208",
-      "action": "RECONFIRM D.R. Horton at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM D.R. Horton at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc209",
-      "action": "RECONFIRM DRB Homes at : last observed 2026-07-29 (140d ago)"
+      "action": "RECONFIRM DRB Homes at : last observed 2026-07-29 (141d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc211",
-      "action": "RECONFIRM Pacesetter Homes at : last observed 2026-08-03 (135d ago)"
+      "action": "RECONFIRM Pacesetter Homes at : last observed 2026-08-03 (136d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc212",
-      "action": "RECONFIRM Perry Homes at : last observed 2026-08-18 (120d ago)"
+      "action": "RECONFIRM Perry Homes at : last observed 2026-08-18 (121d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc213",
-      "action": "RECONFIRM Tri Pointe Homes at : last observed 2026-07-29 (140d ago)"
+      "action": "RECONFIRM Tri Pointe Homes at : last observed 2026-07-29 (141d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc214",
-      "action": "RECONFIRM Tri Pointe Homes at : last observed 2026-07-29 (140d ago)"
+      "action": "RECONFIRM Tri Pointe Homes at : last observed 2026-07-29 (141d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc215",
-      "action": "RECONFIRM Century Communities at : last observed 2026-11-19 (27d ago)"
+      "action": "RECONFIRM Century Communities at : last observed 2026-11-19 (28d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc216",
-      "action": "RECONFIRM Century Communities at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Century Communities at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc217",
-      "action": "RECONFIRM Del Webb (Sun City Texas) at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Del Webb (Sun City Texas) at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc218",
-      "action": "RECONFIRM Del Webb (Sun City Texas) at : last observed 2026-07-29 (140d ago)"
+      "action": "RECONFIRM Del Webb (Sun City Texas) at : last observed 2026-07-29 (141d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc221",
-      "action": "RECONFIRM Scott Felder Homes at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Scott Felder Homes at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
-      "kind": "stale_record",
-      "ref": "inc223",
-      "action": "RECONFIRM Blackburn Homes at : last observed 2026-10-27 (50d ago)"
+      "kind": "expired_displayed",
+      "ref": "inc222",
+      "action": "CHECK United Built Homes at : offer shows expired \"available for a limited number of new home starts\" (no date given). Renewed, extended, or gone? (Feeds the Renewal Ledger.)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc224",
-      "action": "RECONFIRM Blackburn Homes at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Blackburn Homes at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc225",
-      "action": "RECONFIRM AHA Dream Homes at : last observed 2026-07-29 (140d ago)"
+      "action": "RECONFIRM AHA Dream Homes at : last observed 2026-07-29 (141d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc227",
-      "action": "RECONFIRM Brohn Homes at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Brohn Homes at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc228",
-      "action": "RECONFIRM Brookfield Residential at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Brookfield Residential at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc229",
-      "action": "RECONFIRM Coventry Homes at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Coventry Homes at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc230",
-      "action": "RECONFIRM Coventry Homes at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Coventry Homes at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc231",
-      "action": "RECONFIRM Coventry Homes at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Coventry Homes at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc232",
-      "action": "RECONFIRM David Weekley at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM David Weekley at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc233",
-      "action": "RECONFIRM Meritage Homes at : last observed 2026-07-29 (140d ago)"
+      "action": "RECONFIRM Meritage Homes at : last observed 2026-07-29 (141d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc234",
-      "action": "RECONFIRM M/I Homes at : last observed 2026-11-19 (27d ago)"
+      "action": "RECONFIRM M/I Homes at : last observed 2026-11-19 (28d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc235",
-      "action": "RECONFIRM Starlight Homes at : last observed 2026-10-13 (64d ago)"
+      "action": "RECONFIRM Starlight Homes at : last observed 2026-10-13 (65d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc237",
-      "action": "RECONFIRM Chesmar Homes at : last observed 2026-11-19 (27d ago)"
+      "action": "RECONFIRM Chesmar Homes at : last observed 2026-11-19 (28d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc238",
-      "action": "RECONFIRM Scott Felder Homes at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Scott Felder Homes at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc239",
-      "action": "RECONFIRM GFO Home at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM GFO Home at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc240",
-      "action": "RECONFIRM Wilshire Homes at : last observed 2026-11-19 (27d ago)"
+      "action": "RECONFIRM Wilshire Homes at : last observed 2026-11-19 (28d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc241",
-      "action": "RECONFIRM Tilson Homes at : last observed 2026-11-19 (27d ago)"
+      "action": "RECONFIRM Tilson Homes at : last observed 2026-11-19 (28d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc242",
-      "action": "RECONFIRM Stylecraft Homes at : last observed 2026-08-18 (120d ago)"
+      "action": "RECONFIRM Stylecraft Homes at : last observed 2026-08-18 (121d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc300",
-      "action": "RECONFIRM Ashton Woods at : last observed 2026-07-29 (140d ago)"
+      "action": "RECONFIRM Ashton Woods at : last observed 2026-07-29 (141d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc301",
-      "action": "RECONFIRM Brookfield Residential at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Brookfield Residential at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc302",
-      "action": "RECONFIRM Centex at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Centex at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc303",
-      "action": "RECONFIRM David Weekley at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM David Weekley at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc304",
-      "action": "RECONFIRM D.R. Horton at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM D.R. Horton at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc305",
-      "action": "RECONFIRM D.R. Horton at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM D.R. Horton at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc306",
-      "action": "RECONFIRM Lennar at : last observed 2026-10-13 (64d ago)"
+      "action": "RECONFIRM Lennar at : last observed 2026-10-13 (65d ago)"
+    },
+    {
+      "score": 60,
+      "kind": "expired_displayed",
+      "ref": "inc307",
+      "action": "CHECK Pulte Homes at : offer shows expired 12/24/2026. Renewed, extended, or gone? (Feeds the Renewal Ledger.)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc308",
-      "action": "RECONFIRM Toll Brothers at : last observed 2026-11-19 (27d ago)"
+      "action": "RECONFIRM Toll Brothers at : last observed 2026-11-19 (28d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc309",
-      "action": "RECONFIRM M/I Homes at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM M/I Homes at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc310",
-      "action": "RECONFIRM Trophy Signature Homes at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Trophy Signature Homes at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
@@ -294,49 +300,43 @@
       "score": 60,
       "kind": "stale_record",
       "ref": "inc311",
-      "action": "RECONFIRM Del Webb (Sun City Texas) at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Del Webb (Sun City Texas) at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc312",
-      "action": "RECONFIRM Dream Finders Homes (Coventry, Austin) at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Dream Finders Homes (Coventry, Austin) at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc313",
-      "action": "RECONFIRM Newmark Homes at : last observed 2026-07-27 (142d ago)"
-    },
-    {
-      "score": 60,
-      "kind": "stale_record",
-      "ref": "inc315",
-      "action": "RECONFIRM Sitterle Homes at : last observed 2026-11-19 (27d ago)"
+      "action": "RECONFIRM Newmark Homes at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc316",
-      "action": "RECONFIRM Regency by Toll Brothers at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Regency by Toll Brothers at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc317",
-      "action": "RECONFIRM Regency by Toll Brothers at : last observed 2026-07-27 (142d ago)"
+      "action": "RECONFIRM Regency by Toll Brothers at : last observed 2026-07-27 (143d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc243",
-      "action": "RECONFIRM Trophy Signature Homes at select homes: last observed 2026-07-29 (140d ago)"
+      "action": "RECONFIRM Trophy Signature Homes at select homes: last observed 2026-07-29 (141d ago)"
     },
     {
       "score": 60,
       "kind": "stale_record",
       "ref": "inc248",
-      "action": "RECONFIRM Ash Creek Homes at Drew Lane: last observed 2026-07-29 (140d ago)"
+      "action": "RECONFIRM Ash Creek Homes at Drew Lane: last observed 2026-07-29 (141d ago)"
     },
     {
       "score": 50,
@@ -409,6 +409,12 @@
       "kind": "tax_verify",
       "ref": "Cimarron Hills",
       "action": "VERIFY district rate for Cimarron Hills (Georgetown): Cimarron Hills PID. Source: https://www.wilcotx.gov/756/Public-Improvement-Districts-PIDs. Unblocks a sellable tax card."
+    },
+    {
+      "score": 42,
+      "kind": "stale_record",
+      "ref": "inc219",
+      "action": "RECONFIRM Empire Communities at : last observed 2026-12-09 (8d ago)"
     }
   ]
 }

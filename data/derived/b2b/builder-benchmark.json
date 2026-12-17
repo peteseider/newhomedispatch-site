@@ -2,13 +2,28 @@
   "schema": "nhd-builder-benchmark-v1",
   "product": "NHD Builder Benchmark (B2B product 1)",
   "disclosure": "Independent analytics derived from publicly advertised offers. Benchmark subscribers have no influence on New Home Dispatch editorial coverage. Sample sizes are labeled; verify all figures with the builder before acting.",
-  "generated": "2026-12-16T20:25:50.060Z",
+  "generated": "2026-12-17T17:20:37.057Z",
   "sample": {
     "verifiedOffers": 68,
     "builders": 43,
     "label": "production"
   },
   "benchmark": [
+    {
+      "builder": "risewell-homes",
+      "offers": 1,
+      "communities": 1,
+      "maxAdvertisedValue": 207972,
+      "bestAdvertisedRate": null,
+      "lenderTiedShare": 1,
+      "deadlineExtensions": 2,
+      "expiredButDisplayed": 0,
+      "percentiles": {
+        "incentiveDepth": 100,
+        "rateAggressiveness": null
+      },
+      "deadlineHonesty": "extensions or post-deadline display observed"
+    },
     {
       "builder": "sitterle-homes",
       "offers": 1,
@@ -19,7 +34,7 @@
       "deadlineExtensions": 0,
       "expiredButDisplayed": 2,
       "percentiles": {
-        "incentiveDepth": 100,
+        "incentiveDepth": 98,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "extensions or post-deadline display observed"
@@ -34,7 +49,7 @@
       "deadlineExtensions": 0,
       "expiredButDisplayed": 0,
       "percentiles": {
-        "incentiveDepth": 98,
+        "incentiveDepth": 95,
         "rateAggressiveness": 37
       },
       "deadlineHonesty": "clean so far"
@@ -49,7 +64,7 @@
       "deadlineExtensions": 0,
       "expiredButDisplayed": 0,
       "percentiles": {
-        "incentiveDepth": 95,
+        "incentiveDepth": 93,
         "rateAggressiveness": 0
       },
       "deadlineHonesty": "clean so far"
@@ -64,7 +79,7 @@
       "deadlineExtensions": 0,
       "expiredButDisplayed": 0,
       "percentiles": {
-        "incentiveDepth": 93,
+        "incentiveDepth": 90,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "clean so far"
@@ -79,7 +94,7 @@
       "deadlineExtensions": 0,
       "expiredButDisplayed": 0,
       "percentiles": {
-        "incentiveDepth": 90,
+        "incentiveDepth": 88,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "clean so far"
@@ -94,7 +109,7 @@
       "deadlineExtensions": 0,
       "expiredButDisplayed": 4,
       "percentiles": {
-        "incentiveDepth": 88,
+        "incentiveDepth": 86,
         "rateAggressiveness": 75
       },
       "deadlineHonesty": "extensions or post-deadline display observed"
@@ -109,7 +124,7 @@
       "deadlineExtensions": 6,
       "expiredButDisplayed": 36,
       "percentiles": {
-        "incentiveDepth": 86,
+        "incentiveDepth": 83,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "extensions or post-deadline display observed"
@@ -122,12 +137,27 @@
       "bestAdvertisedRate": null,
       "lenderTiedShare": 0.33,
       "deadlineExtensions": 0,
-      "expiredButDisplayed": 285,
+      "expiredButDisplayed": 287,
       "percentiles": {
-        "incentiveDepth": 83,
+        "incentiveDepth": 81,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "extensions or post-deadline display observed"
+    },
+    {
+      "builder": "milestone-community-builders",
+      "offers": 1,
+      "communities": 1,
+      "maxAdvertisedValue": 50009,
+      "bestAdvertisedRate": null,
+      "lenderTiedShare": 0,
+      "deadlineExtensions": 0,
+      "expiredButDisplayed": 0,
+      "percentiles": {
+        "incentiveDepth": 79,
+        "rateAggressiveness": null
+      },
+      "deadlineHonesty": "clean so far"
     },
     {
       "builder": "drb",
@@ -139,7 +169,7 @@
       "deadlineExtensions": 0,
       "expiredButDisplayed": 0,
       "percentiles": {
-        "incentiveDepth": 79,
+        "incentiveDepth": 74,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "clean so far"
@@ -154,7 +184,7 @@
       "deadlineExtensions": 0,
       "expiredButDisplayed": 0,
       "percentiles": {
-        "incentiveDepth": 79,
+        "incentiveDepth": 74,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "clean so far"
@@ -169,7 +199,7 @@
       "deadlineExtensions": 7,
       "expiredButDisplayed": 6,
       "percentiles": {
-        "incentiveDepth": 71,
+        "incentiveDepth": 67,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "extensions or post-deadline display observed"
@@ -180,11 +210,11 @@
       "communities": 1,
       "maxAdvertisedValue": 40000,
       "bestAdvertisedRate": null,
-      "lenderTiedShare": 0,
+      "lenderTiedShare": 1,
       "deadlineExtensions": 8,
       "expiredButDisplayed": 77,
       "percentiles": {
-        "incentiveDepth": 71,
+        "incentiveDepth": 67,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "extensions or post-deadline display observed"
@@ -195,11 +225,11 @@
       "communities": 1,
       "maxAdvertisedValue": 40000,
       "bestAdvertisedRate": null,
-      "lenderTiedShare": 0,
+      "lenderTiedShare": 1,
       "deadlineExtensions": 0,
       "expiredButDisplayed": 0,
       "percentiles": {
-        "incentiveDepth": 71,
+        "incentiveDepth": 67,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "clean so far"
@@ -214,25 +244,25 @@
       "deadlineExtensions": 7,
       "expiredButDisplayed": 29,
       "percentiles": {
-        "incentiveDepth": 69,
+        "incentiveDepth": 64,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "extensions or post-deadline display observed"
     },
     {
-      "builder": "milestone-community-builders",
-      "offers": 1,
+      "builder": "ashton-woods",
+      "offers": 2,
       "communities": 1,
-      "maxAdvertisedValue": 29712,
-      "bestAdvertisedRate": null,
-      "lenderTiedShare": 0,
-      "deadlineExtensions": 0,
+      "maxAdvertisedValue": 26690,
+      "bestAdvertisedRate": 3.99,
+      "lenderTiedShare": 1,
+      "deadlineExtensions": 4,
       "expiredButDisplayed": 0,
       "percentiles": {
-        "incentiveDepth": 67,
-        "rateAggressiveness": null
+        "incentiveDepth": 62,
+        "rateAggressiveness": 50
       },
-      "deadlineHonesty": "clean so far"
+      "deadlineHonesty": "extensions or post-deadline display observed"
     },
     {
       "builder": "tri-pointe",
@@ -244,22 +274,22 @@
       "deadlineExtensions": 0,
       "expiredButDisplayed": 0,
       "percentiles": {
-        "incentiveDepth": 62,
+        "incentiveDepth": 57,
         "rateAggressiveness": 37
       },
       "deadlineHonesty": "clean so far"
     },
     {
-      "builder": "risewell-homes",
+      "builder": "terrata-homes",
       "offers": 1,
       "communities": 1,
       "maxAdvertisedValue": 25000,
       "bestAdvertisedRate": null,
       "lenderTiedShare": 1,
       "deadlineExtensions": 2,
-      "expiredButDisplayed": 0,
+      "expiredButDisplayed": 176,
       "percentiles": {
-        "incentiveDepth": 62,
+        "incentiveDepth": 57,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "extensions or post-deadline display observed"
@@ -274,7 +304,7 @@
       "deadlineExtensions": 0,
       "expiredButDisplayed": 0,
       "percentiles": {
-        "incentiveDepth": 52,
+        "incentiveDepth": 48,
         "rateAggressiveness": 37
       },
       "deadlineHonesty": "clean so far"
@@ -289,7 +319,7 @@
       "deadlineExtensions": 0,
       "expiredButDisplayed": 0,
       "percentiles": {
-        "incentiveDepth": 52,
+        "incentiveDepth": 48,
         "rateAggressiveness": 62
       },
       "deadlineHonesty": "clean so far"
@@ -304,7 +334,7 @@
       "deadlineExtensions": 0,
       "expiredButDisplayed": 0,
       "percentiles": {
-        "incentiveDepth": 52,
+        "incentiveDepth": 48,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "clean so far"
@@ -319,22 +349,22 @@
       "deadlineExtensions": 1,
       "expiredButDisplayed": 2,
       "percentiles": {
-        "incentiveDepth": 52,
+        "incentiveDepth": 48,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "extensions or post-deadline display observed"
     },
     {
-      "builder": "terrata-homes",
+      "builder": "megatel-homes",
       "offers": 1,
       "communities": 1,
-      "maxAdvertisedValue": 18600,
+      "maxAdvertisedValue": 12000,
       "bestAdvertisedRate": null,
-      "lenderTiedShare": 0,
-      "deadlineExtensions": 1,
-      "expiredButDisplayed": 176,
+      "lenderTiedShare": 1,
+      "deadlineExtensions": 8,
+      "expiredButDisplayed": 5,
       "percentiles": {
-        "incentiveDepth": 50,
+        "incentiveDepth": 45,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "extensions or post-deadline display observed"
@@ -392,54 +422,9 @@
       "bestAdvertisedRate": null,
       "lenderTiedShare": 1,
       "deadlineExtensions": 4,
-      "expiredButDisplayed": 5,
+      "expiredButDisplayed": 6,
       "percentiles": {
         "incentiveDepth": 36,
-        "rateAggressiveness": null
-      },
-      "deadlineHonesty": "extensions or post-deadline display observed"
-    },
-    {
-      "builder": "ashton-woods",
-      "offers": 2,
-      "communities": 1,
-      "maxAdvertisedValue": 10000,
-      "bestAdvertisedRate": 3.99,
-      "lenderTiedShare": 1,
-      "deadlineExtensions": 3,
-      "expiredButDisplayed": 0,
-      "percentiles": {
-        "incentiveDepth": 36,
-        "rateAggressiveness": 50
-      },
-      "deadlineHonesty": "extensions or post-deadline display observed"
-    },
-    {
-      "builder": "megatel-homes",
-      "offers": 1,
-      "communities": 1,
-      "maxAdvertisedValue": 10000,
-      "bestAdvertisedRate": null,
-      "lenderTiedShare": 0,
-      "deadlineExtensions": 8,
-      "expiredButDisplayed": 5,
-      "percentiles": {
-        "incentiveDepth": 36,
-        "rateAggressiveness": null
-      },
-      "deadlineHonesty": "extensions or post-deadline display observed"
-    },
-    {
-      "builder": "pulte-homes",
-      "offers": 1,
-      "communities": 1,
-      "maxAdvertisedValue": 6000,
-      "bestAdvertisedRate": null,
-      "lenderTiedShare": 0,
-      "deadlineExtensions": 0,
-      "expiredButDisplayed": 2,
-      "percentiles": {
-        "incentiveDepth": 33,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "extensions or post-deadline display observed"
@@ -451,10 +436,10 @@
       "maxAdvertisedValue": 5000,
       "bestAdvertisedRate": null,
       "lenderTiedShare": 1,
-      "deadlineExtensions": 7,
+      "deadlineExtensions": 8,
       "expiredButDisplayed": 0,
       "percentiles": {
-        "incentiveDepth": 31,
+        "incentiveDepth": 33,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "extensions or post-deadline display observed"
@@ -469,10 +454,25 @@
       "deadlineExtensions": 0,
       "expiredButDisplayed": 0,
       "percentiles": {
-        "incentiveDepth": 29,
+        "incentiveDepth": 31,
         "rateAggressiveness": null
       },
       "deadlineHonesty": "clean so far"
+    },
+    {
+      "builder": "pulte-homes",
+      "offers": 1,
+      "communities": 1,
+      "maxAdvertisedValue": 2000,
+      "bestAdvertisedRate": null,
+      "lenderTiedShare": 1,
+      "deadlineExtensions": 0,
+      "expiredButDisplayed": 3,
+      "percentiles": {
+        "incentiveDepth": 29,
+        "rateAggressiveness": null
+      },
+      "deadlineHonesty": "extensions or post-deadline display observed"
     },
     {
       "builder": "meritage",
@@ -657,15 +657,6 @@
   ],
   "weeklyMoves": [
     {
-      "t": "2026-12-10T08:29:45.694Z",
-      "runKey": "2026-12-10-AM",
-      "type": "expired_but_displayed",
-      "id": "inc311",
-      "builder": "del-webb",
-      "community": "",
-      "expires": "06/28/25-07/31/2025"
-    },
-    {
       "t": "2026-12-10T18:26:56.331Z",
       "runKey": "2026-12-10-PM",
       "type": "expired_but_displayed",
@@ -772,6 +763,142 @@
       "builder": "del-webb",
       "community": "",
       "expires": "06/28/25-07/31/2025"
+    },
+    {
+      "t": "2026-12-16T22:41:45.508Z",
+      "runKey": "2026-12-16-PM",
+      "type": "expired_but_displayed",
+      "id": "inc311",
+      "builder": "del-webb",
+      "community": "",
+      "expires": "06/28/25-07/31/2025"
+    },
+    {
+      "t": "2026-12-17T12:59:04.400Z",
+      "runKey": "2026-12-17-AM",
+      "type": "deadline_extended",
+      "id": "inc210",
+      "builder": "kb-home",
+      "community": "",
+      "from": "sign a purchase agreement by 12/31/2026",
+      "to": "sign purchase agreement by 12/31/2026"
+    },
+    {
+      "t": "2026-12-17T12:59:04.400Z",
+      "runKey": "2026-12-17-AM",
+      "type": "value_changed",
+      "id": "inc220",
+      "builder": "terrata-homes",
+      "community": "",
+      "from": 18600,
+      "to": 25000
+    },
+    {
+      "t": "2026-12-17T12:59:04.400Z",
+      "runKey": "2026-12-17-AM",
+      "type": "deadline_extended",
+      "id": "inc220",
+      "builder": "terrata-homes",
+      "community": "",
+      "from": "Sold and under contract by 12/31/2026",
+      "to": "Through the end of the year (exact date not stated)"
+    },
+    {
+      "t": "2026-12-17T12:59:04.400Z",
+      "runKey": "2026-12-17-AM",
+      "type": "expired_but_displayed",
+      "id": "inc222",
+      "builder": "united-built-homes",
+      "community": "",
+      "expires": "\"available for a limited number of new home starts\" (no date given)"
+    },
+    {
+      "t": "2026-12-17T12:59:04.400Z",
+      "runKey": "2026-12-17-AM",
+      "type": "value_changed",
+      "id": "inc223",
+      "builder": "blackburn-homes",
+      "community": "",
+      "from": 20000,
+      "to": 77732
+    },
+    {
+      "t": "2026-12-17T12:59:04.400Z",
+      "runKey": "2026-12-17-AM",
+      "type": "value_changed",
+      "id": "inc226",
+      "builder": "ashton-woods",
+      "community": "",
+      "from": 6500,
+      "to": 26690
+    },
+    {
+      "t": "2026-12-17T12:59:04.400Z",
+      "runKey": "2026-12-17-AM",
+      "type": "deadline_extended",
+      "id": "inc226",
+      "builder": "ashton-woods",
+      "community": "",
+      "from": "Contracts written Dec 1, 2026 – Jan 3, 2027; home must close by Jan 31, 2027",
+      "to": "Contracts written between December 1, 2026 and January 3, 2027; homes must close on or before January 31, 2027. Rate expires Jan 3, 2027 or when funds are exhausted, whichever is first."
+    },
+    {
+      "t": "2026-12-17T12:59:04.400Z",
+      "runKey": "2026-12-17-AM",
+      "type": "value_changed",
+      "id": "inc236",
+      "builder": "risewell-homes",
+      "community": "",
+      "from": 25000,
+      "to": 207972
+    },
+    {
+      "t": "2026-12-17T12:59:04.400Z",
+      "runKey": "2026-12-17-AM",
+      "type": "value_changed",
+      "id": "inc307",
+      "builder": "pulte-homes",
+      "community": "",
+      "from": 6000,
+      "to": 2000
+    },
+    {
+      "t": "2026-12-17T12:59:04.400Z",
+      "runKey": "2026-12-17-AM",
+      "type": "expired_but_displayed",
+      "id": "inc307",
+      "builder": "pulte-homes",
+      "community": "",
+      "expires": "12/24/2026"
+    },
+    {
+      "t": "2026-12-17T12:59:04.400Z",
+      "runKey": "2026-12-17-AM",
+      "type": "expired_but_displayed",
+      "id": "inc311",
+      "builder": "del-webb",
+      "community": "",
+      "expires": "06/28/25-07/31/2025"
+    },
+    {
+      "t": "2026-12-17T12:59:04.400Z",
+      "runKey": "2026-12-17-AM",
+      "type": "value_changed",
+      "id": "inc314",
+      "builder": "milestone-community-builders",
+      "community": "",
+      "from": 29712,
+      "to": 50009
+    },
+    {
+      "t": "2026-12-17T12:59:04.400Z",
+      "runKey": "2026-12-17-AM",
+      "type": "value_changed",
+      "id": "inc245",
+      "builder": "megatel-homes",
+      "community": "",
+      "from": 10000,
+      "to": 12000
     }
   ]
 }
