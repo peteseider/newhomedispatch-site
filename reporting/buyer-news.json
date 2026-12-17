@@ -1,37 +1,36 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "sectionTitle": "What changed beyond the sales office",
   "primary": {
-    "headline": "Travis County Approves $6.8 Million in Turner's Crossing PID Bonds, With Lower Assessments Expected for Future Homeowners",
-    "publisher": "My Neighborhood News",
-    "publishedAt": "2026-11-27",
-    "sourceUrl": "https://myneighborhoodnews.com/travis-county-approves-6-8-million-in-turner-s-crossing-pid-bonds-with-lower-assessments-expected-for-future-homeowners",
+    "headline": "School, Apartments: Check Out 5 Major Austin-Area Permits Filed This Week",
+    "publisher": "Community Impact Newspaper (Leander - Liberty Hill)",
+    "publishedAt": "2026-12-08",
+    "sourceUrl": "https://communityimpact.com/leander-liberty-hill/development/school-apartments-check-out-5-major-austin-area-permits-filed-this-week/",
     "geography": [
       "Austin, TX",
-      "Travis County",
-      "Turner's Crossing (PID Improvement Area No. 4)"
+      "Georgetown, TX",
+      "Williamson County"
     ],
     "topics": [
-      "PID bonds",
-      "assessment rate",
-      "infrastructure financing",
-      "buyer pocketbook",
+      "subdivision permit",
+      "TDLR filing",
+      "construction pipeline",
       "new-construction supply"
     ],
     "affectedAreas": [
-      "Turner's Crossing"
+      "Riverstone (Georgetown)"
     ],
-    "summary": "The Travis County Development Authority approved, at its November 17 meeting, the issuance and sale of approximately $6.8 million in contract assessment revenue bonds for Turner's Crossing Improvement Area No. 4, a roughly 49-acre, 199-planned-single-family-home section of the Turner's Crossing PID, which is also an active Tri Pointe Homes community currently advertising incentives in this sweep. Pricing carried a reported true interest cost of about 6.35%, with bond closing planned for December 15, 2026. The county says the pricing is expected to reduce annual per-lot assessments by roughly $235-$260 versus September's earlier financing-schedule estimates, putting the revised estimated annual assessment at about $2,674 for certain 45-foot lots and $2,988 for certain 50-foot lots.",
-    "buyerImplication": "This is a concrete, dollar-specific example of what a Public Improvement District (PID) assessment actually costs a homeowner annually, in an active new-construction community (Turner's Crossing) that this sweep already tracks for builder incentives. PID assessments are a separate, multi-year obligation layered on top of the home price and standard property taxes, the article is explicit that the lower figures are not a rebate or credit, just a revised (still real) annual bill. Builder-advertised rate buydowns and closing-cost credits at Turner's Crossing do not offset this separate PID obligation.",
-    "buyerAction": "Before buying any PID- or MUD-financed new-construction home, ask the builder or sales office for the actual current assessment roll and the specific per-lot annual PID/MUD assessment for the lot you are considering, not just the city/county property tax rate. Estimates can and do change between a bond's initial pricing and its final sale (as this story shows), so get the number that applies to your specific lot, in writing, before signing.",
-    "localityScore": 28,
-    "buyerImpactScore": 19,
-    "newConstructionScore": 19,
-    "recencyScore": 4,
-    "sourceQualityScore": 7,
-    "totalScore": 77,
-    "confidence": "High on the underlying story (My Neighborhood News, 2026-11-27). It reports a Travis County Development Authority vote on Nov. 17, 2026; bond closing is planned for Dec. 15, 2026. The article does not name the developer or state the per-lot total over the life of the bond.",
-    "reviewedAt": "2026-12-15",
+    "summary": "Community Impact's weekly Austin-area permit roundup (filed with TDLR, published Dec 8, 2026) lists five permits; only one concerns new-construction housing. Riverstone Phase C (TABS2027007263) is a 46-lot subdivision totaling 1,693,612 sq ft (approximately 38.9 acres, independently converted) at Riverstone Drive and Breezy Leaf Way in Georgetown. Construction window Jan 4, 2027 - Sept 1, 2027, estimated cost $4 million. No developer or builder is named on the permit, and no lot pricing or builder affiliation is given. The other four permits -- a Harmony Science Academy campus in Leander ($32M), a 178-unit apartment complex at Morgan Pearson Ranch in Austin ($25.6M), a Target remodel on Research Blvd ($4.5M), and Cameron Road pedestrian-safety infrastructure work ($3.6M) -- are a school, multifamily rental, retail, and infrastructure project respectively, not single-family for-sale construction.",
+    "buyerImplication": "A 46-lot subdivision permit at this stage (construction not slated to begin until January 2027) is an early signal, not a buying opportunity: there is no builder of record yet, no lot pricing, and no indication which homebuilder(s) will develop the section. For buyers tracking Georgetown-area supply, this flags a specific location (Riverstone Drive/Breezy Leaf Way) worth revisiting once a builder is announced and quick-move-in or presale listings appear.",
+    "buyerAction": "Builders and prices are not yet attached to this permit. Buyers interested in Georgetown new construction should treat this as a location to watch, not act on; if a builder begins marketing Riverstone Phase C, confirm lot pricing and HOA/MUD or PID assessments directly on that builder's own site before relying on third-party listings.",
+    "localityScore": 24,
+    "buyerImpactScore": 10,
+    "newConstructionScore": 16,
+    "recencyScore": 11,
+    "sourceQualityScore": 8,
+    "totalScore": 69,
+    "confidence": "medium",
+    "reviewedAt": "2026-12-17",
     "status": "approved"
   },
   "secondary": []

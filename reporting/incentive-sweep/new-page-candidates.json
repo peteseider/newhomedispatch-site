@@ -3998,5 +3998,45 @@
     "advertisedValue": 30000,
     "firstFlagged": "2026-12-16",
     "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "dr-horton",
+    "builder": "D.R. Horton",
+    "community": "Carillon",
+    "advertisedValue": 10000,
+    "firstFlagged": "2026-12-17",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "perry-homes",
+    "builder": "Perry Homes",
+    "community": "Austin/San Antonio inventory homes (metro-wide)",
+    "advertisedValue": 50000,
+    "firstFlagged": "2026-12-17",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "stylecraft-homes",
+    "builder": "Stylecraft Homes",
+    "community": "Arrowhead Farms (Caldwell) and Eastern Wells (Jarrell)",
+    "advertisedValue": 25000,
+    "firstFlagged": "2026-12-17",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "taylor-morrison",
+    "builder": "Taylor Morrison",
+    "community": "Parkside on the River 50's",
+    "advertisedValue": 64000,
+    "firstFlagged": "2026-12-17",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
+  },
+  {
+    "builderSlug": "taylor-morrison",
+    "builder": "Taylor Morrison",
+    "community": "Turners Crossing 45's",
+    "advertisedValue": 40148,
+    "firstFlagged": "2026-12-17",
+    "note": "No matching record in incentives.json -- needs a profile page or a manual match before it can publish."
   }
 ]
