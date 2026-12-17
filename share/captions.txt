@@ -11,7 +11,7 @@ Every number verified on the builder’s own site, four times a day. Full breakd
 #austinrealestate #newconstruction #centraltexas #homebuying #austintx
 
 === FACEBOOK ===
-Movement this sweep: 1 new offer (Chesmar Homes), 11 improved, 2 reduced. Market-wide score up 2 (within model noise).
+Movement this sweep: 1 new offer (Chesmar Homes), 11 improved, 2 reduced. Market-wide score unchanged.
 
 Nearest advertised deadline: Pulte Homes (2026-12-24). If that builder is on your list, get the current terms in writing today.
 
@@ -21,4 +21,4 @@ The full picture, re-verified four times a day: newhomedispatch.com/daily-hot-sh
 14 incentive changes in Austin new construction since the last sweep (Chesmar Homes). Rate 7.25%, median credit $22,500. Verified on builder sites, four times daily. newhomedispatch.com/daily-hot-sheet
 
 === PUBLISH RECOMMENDATION ===
-publish-broadly · sweep 2026-12-17T06:58:44-06:00-AM
+publish-watchlists · sweep 2026-12-17T12:26:32-06:00-PM
