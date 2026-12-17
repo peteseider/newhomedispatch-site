@@ -3276,6 +3276,7 @@ function renderPins(){
 <style>.nav-grp{position:relative}.nav-grp::after{content:"";position:absolute;left:0;right:0;top:100%;height:10px}.site-header,.nav-wrap{overflow:visible !important}.site-header{position:sticky;top:0;z-index:300}body>header:not(.hero){position:sticky;top:0;z-index:300}header:has(.site-nav){position:sticky;top:0;z-index:300}.nav-grp .nav-drop{z-index:400}</style>
 
 
+<style>.nhd-basemap{filter:grayscale(.9) contrast(.92) brightness(1.06)}</style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.js"></script>
 <script>
@@ -3290,9 +3291,9 @@ function renderPins(){
     window.NHD_GEO = NHD_GEO;
     var map = L.map('nhd-leaflet-map', {scrollWheelZoom:false}).setView([30.35,-97.72], 9);
     window.NHD_MAP = map;
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-      attribution: '\u00a9 <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors \u00a9 <a href="https://carto.com/attributions">CARTO</a>',
-      subdomains: 'abcd', maxZoom: 19
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '\u00a9 <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+      maxZoom: 19, className: 'nhd-basemap'
     }).addTo(map);
     var cluster = L.markerClusterGroup({maxClusterRadius:60, spiderfyOnMaxZoom:true, showCoverageOnHover:false});
     Object.keys(NHD_GEO).forEach(function(id){
