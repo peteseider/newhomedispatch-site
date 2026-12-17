@@ -1,7 +1,7 @@
 {
   "schema": "nhd-content-packet-v1",
-  "sweepId": "2026-12-17T12:26:32-06:00-PM",
-  "generatedAt": "2026-12-17T12:26:32-06:00",
+  "sweepId": "2026-12-17T16:41:33-06:00-PM",
+  "generatedAt": "2026-12-17T16:41:33-06:00",
   "facts": {
     "score": 70,
     "band": "High",
@@ -10,7 +10,7 @@
     "offersLive": 59,
     "buildersLive": 36,
     "expired": 13,
-    "rateDaily": 7.25,
+    "rateDaily": 7.33,
     "ratePmmsWeekly": 7.15
   },
   "changes": {
