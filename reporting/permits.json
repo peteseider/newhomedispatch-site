@@ -720,14 +720,14 @@
     },
     {
       "date": "2026-12-17",
-      "count30d": 288,
+      "count30d": 298,
       "priorYear30d": 210
     }
   ],
   "current": {
     "from": "2026-11-17",
     "to": "2026-12-17",
-    "count": 288
+    "count": 298
   },
   "priorYear": {
     "from": "2025-11-17",
