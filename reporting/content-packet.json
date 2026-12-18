@@ -1,7 +1,7 @@
 {
   "schema": "nhd-content-packet-v1",
-  "sweepId": "2026-12-17T16:41:33-06:00-PM",
-  "generatedAt": "2026-12-17T16:41:33-06:00",
+  "sweepId": "2026-12-18T08:02:28-06:00-AM",
+  "generatedAt": "2026-12-18T08:02:28-06:00",
   "facts": {
     "score": 70,
     "band": "High",
@@ -14,27 +14,10 @@
     "ratePmmsWeekly": 7.15
   },
   "changes": {
-    "count": 14,
-    "newOffers": [
-      "Chesmar Homes"
-    ],
-    "improved": [
-      "KB Home",
-      "Terrata Homes (by LGI)",
-      "United Built Homes",
-      "Blackburn Homes",
-      "Ashton Woods",
-      "Risewell Homes (formerly Landsea)",
-      "MileStone Community Builders",
-      "MODUS / The George (condos)",
-      "Megatel Homes",
-      "Giddens Homes",
-      "Flintrock Builders"
-    ],
-    "reduced": [
-      "Pulte Homes",
-      "Sitterle Homes"
-    ],
+    "count": 0,
+    "newOffers": [],
+    "improved": [],
+    "reduced": [],
     "deadlinesNext7d": [
       {
         "builder": "Pulte Homes",
@@ -43,7 +26,7 @@
       }
     ]
   },
-  "interpretation": "Movement this sweep: 1 new offer (Chesmar Homes), 11 improved, 2 reduced. Market-wide score unchanged.",
+  "interpretation": "No material change since the prior sweep. Builders are holding their advertised positions; stability is information, not a gap.",
   "buyerAction": "Nearest advertised deadline: Pulte Homes (2026-12-24). If that builder is on your list, get the current terms in writing today.",
   "affectedSegments": [
     "buyers considering: Pulte Homes",
@@ -57,5 +40,5 @@
     "reporting/rate-benchmark.json",
     "reporting/pmms.json"
   ],
-  "publishRecommendation": "publish-watchlists"
+  "publishRecommendation": "record-internal"
 }
