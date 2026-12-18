@@ -1,9 +1,9 @@
 {
   "schema": "nhd-renewal-ledger-v1",
   "metric": "Deadline offers that renew, persist past expiry, or extend (observed behavior, not intent)",
-  "lastUpdated": "2026-12-17T22:42:16.468Z",
-  "runKey": "2026-12-17-PM",
-  "observationRuns": 317,
+  "lastUpdated": "2026-12-18T14:03:02.424Z",
+  "runKey": "2026-12-18-AM",
+  "observationRuns": 318,
   "currentlyExpiredButDisplayed": [
     {
       "id": "inc222",
@@ -17,7 +17,7 @@
       "builder": "pulte-homes",
       "community": "",
       "expires": "12/24/2026",
-      "daysPast": -7
+      "daysPast": -6
     },
     {
       "id": "inc311",
@@ -42,7 +42,7 @@
     },
     "pulte-homes": {
       "deadlineExtensions": 0,
-      "expiredButDisplayedObservations": 4,
+      "expiredButDisplayedObservations": 5,
       "deadlinesSet": 0,
       "offersTracked": 3
     },
@@ -138,7 +138,7 @@
     },
     "del-webb": {
       "deadlineExtensions": 0,
-      "expiredButDisplayedObservations": 288,
+      "expiredButDisplayedObservations": 289,
       "deadlinesSet": 0,
       "offersTracked": 7
     },
@@ -198,7 +198,7 @@
     },
     "united-built-homes": {
       "deadlineExtensions": 4,
-      "expiredButDisplayedObservations": 7,
+      "expiredButDisplayedObservations": 8,
       "deadlinesSet": 0,
       "offersTracked": 3
     },
