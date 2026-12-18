@@ -1,7 +1,7 @@
 {
   "schema": "nhd-renewal-ledger-v1",
   "metric": "Deadline offers that renew, persist past expiry, or extend (observed behavior, not intent)",
-  "lastUpdated": "2026-12-18T14:03:02.424Z",
+  "lastUpdated": "2026-12-18T16:37:08.734Z",
   "runKey": "2026-12-18-AM",
   "observationRuns": 318,
   "currentlyExpiredButDisplayed": [
@@ -13,11 +13,11 @@
       "daysPast": null
     },
     {
-      "id": "inc307",
-      "builder": "pulte-homes",
+      "id": "inc236",
+      "builder": "risewell-homes",
       "community": "",
-      "expires": "12/24/2026",
-      "daysPast": -6
+      "expires": "12/31/2026",
+      "daysPast": -13
     },
     {
       "id": "inc311",
