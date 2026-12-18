@@ -2,7 +2,7 @@
   "schema": "nhd-concession-timeline-v1",
   "product": "NHD Concession History Lookup (B2B product 2, appraiser seed)",
   "disclosure": "Independent analytics derived from publicly advertised offers. Benchmark subscribers have no influence on New Home Dispatch editorial coverage. Sample sizes are labeled; verify all figures with the builder before acting. Advertised concessions are builder claims on the stated dates, captured by the sweep; they are not closed-transaction terms.",
-  "generated": "2026-12-17T17:20:37.066Z",
+  "generated": "2026-12-18T16:56:30.210Z",
   "note": "Grows from the append-only raw archive; each sweep adds dated observations. The history is unreconstructable by anyone starting later.",
   "communities": {
     "": {
@@ -105,7 +105,7 @@
           "builder": "kb-home",
           "advertisedValue": 5000,
           "incentiveType": "closing-costs",
-          "lenderTied": true
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-07-27",
@@ -181,7 +181,7 @@
           "date": "2026-07-27",
           "builder": "terrata-homes",
           "advertisedValue": 25000,
-          "incentiveType": "credit-flex",
+          "incentiveType": "price-cut",
           "lenderTied": "unknown"
         },
         {
@@ -230,8 +230,8 @@
           "date": "2026-07-27",
           "builder": "ashton-woods",
           "advertisedValue": null,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-07-27",
@@ -265,8 +265,8 @@
           "date": "2026-07-27",
           "builder": "pulte-homes",
           "advertisedValue": null,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-07-27",
@@ -343,14 +343,14 @@
           "builder": "kb-home",
           "advertisedValue": null,
           "incentiveType": "closing-costs",
-          "lenderTied": true
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-07-29",
           "builder": "kb-home",
           "advertisedValue": null,
           "incentiveType": "closing-costs",
-          "lenderTied": true
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-07-29",
@@ -398,7 +398,7 @@
           "date": "2026-07-29",
           "builder": "terrata-homes",
           "advertisedValue": 25000,
-          "incentiveType": "credit-flex",
+          "incentiveType": "price-cut",
           "lenderTied": "unknown"
         },
         {
@@ -440,14 +440,14 @@
           "date": "2026-07-29",
           "builder": "risewell-homes",
           "advertisedValue": null,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-07-29",
           "builder": "risewell-homes",
           "advertisedValue": null,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
@@ -539,6 +539,13 @@
           "builder": "dr-horton",
           "advertisedValue": 25000,
           "incentiveType": "price-cut",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-07-29",
+          "builder": "giddens-homes",
+          "advertisedValue": null,
+          "incentiveType": "upgrades",
           "lenderTied": false
         },
         {
@@ -546,14 +553,7 @@
           "builder": "giddens-homes",
           "advertisedValue": null,
           "incentiveType": "upgrades",
-          "lenderTied": "unknown"
-        },
-        {
-          "date": "2026-07-29",
-          "builder": "giddens-homes",
-          "advertisedValue": null,
-          "incentiveType": "upgrades",
-          "lenderTied": "unknown"
+          "lenderTied": false
         },
         {
           "date": "2026-07-29",
@@ -581,14 +581,14 @@
           "builder": "dr-horton",
           "advertisedValue": 25000,
           "incentiveType": "price-cut",
-          "lenderTied": false
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-08-03",
           "builder": "dr-horton",
           "advertisedValue": 6518,
           "incentiveType": "price-cut",
-          "lenderTied": false
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-08-18",
@@ -853,8 +853,8 @@
           "date": "2026-09-09",
           "builder": "ashton-woods",
           "advertisedValue": 5000,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-09-10",
@@ -959,14 +959,14 @@
           "builder": "dr-horton",
           "advertisedValue": 6497,
           "incentiveType": "price-cut",
-          "lenderTied": false
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-09-18",
           "builder": "giddens-homes",
           "advertisedValue": 40000,
           "incentiveType": "upgrades",
-          "lenderTied": "unknown"
+          "lenderTied": false
         },
         {
           "date": "2026-10-10",
@@ -980,7 +980,7 @@
           "builder": "giddens-homes",
           "advertisedValue": 100000,
           "incentiveType": "upgrades",
-          "lenderTied": "unknown"
+          "lenderTied": false
         },
         {
           "date": "2026-10-11",
@@ -1064,7 +1064,7 @@
           "builder": "kb-home",
           "advertisedValue": 5000,
           "incentiveType": "closing-costs",
-          "lenderTied": true
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-10-15",
@@ -1091,7 +1091,7 @@
           "date": "2026-10-15",
           "builder": "risewell-homes",
           "advertisedValue": 10000,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
@@ -1133,14 +1133,14 @@
           "date": "2026-10-16",
           "builder": "risewell-homes",
           "advertisedValue": 41700,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-10-16",
           "builder": "risewell-homes",
           "advertisedValue": 10000,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
@@ -1168,49 +1168,49 @@
           "date": "2026-10-19",
           "builder": "risewell-homes",
           "advertisedValue": 32900,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-10-19",
           "builder": "risewell-homes",
           "advertisedValue": 30020,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-10-19",
           "builder": "risewell-homes",
           "advertisedValue": 12100,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-10-19",
           "builder": "risewell-homes",
           "advertisedValue": 23600,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-10-19",
           "builder": "risewell-homes",
           "advertisedValue": 41700,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-10-19",
           "builder": "risewell-homes",
           "advertisedValue": 25000,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-10-19",
           "builder": "risewell-homes",
           "advertisedValue": 10000,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
@@ -1301,14 +1301,14 @@
           "date": "2026-10-22",
           "builder": "ashton-woods",
           "advertisedValue": 70000,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-10-23",
           "builder": "risewell-homes",
           "advertisedValue": 41700,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
@@ -1351,7 +1351,7 @@
           "builder": "dr-horton",
           "advertisedValue": 25000,
           "incentiveType": "price-cut",
-          "lenderTied": false
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-10-26",
@@ -1414,14 +1414,14 @@
           "builder": "dr-horton",
           "advertisedValue": 12500,
           "incentiveType": "price-cut",
-          "lenderTied": false
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-10-26",
           "builder": "dr-horton",
           "advertisedValue": 25000,
           "incentiveType": "price-cut",
-          "lenderTied": false
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-10-27",
@@ -1505,21 +1505,21 @@
           "builder": "dr-horton",
           "advertisedValue": 12500,
           "incentiveType": "price-cut",
-          "lenderTied": false
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-10-27",
           "builder": "dr-horton",
           "advertisedValue": 25000,
           "incentiveType": "price-cut",
-          "lenderTied": false
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-11-19",
           "builder": "kb-home",
           "advertisedValue": null,
           "incentiveType": "closing-costs",
-          "lenderTied": true
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-11-19",
@@ -1539,14 +1539,14 @@
           "date": "2026-11-19",
           "builder": "terrata-homes",
           "advertisedValue": 25000,
-          "incentiveType": "credit-flex",
+          "incentiveType": "price-cut",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-11-19",
           "builder": "terrata-homes",
           "advertisedValue": null,
-          "incentiveType": "credit-flex",
+          "incentiveType": "price-cut",
           "lenderTied": "unknown"
         },
         {
@@ -1567,21 +1567,21 @@
           "date": "2026-11-19",
           "builder": "ashton-woods",
           "advertisedValue": null,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-11-19",
           "builder": "risewell-homes",
           "advertisedValue": 60000,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-11-19",
           "builder": "risewell-homes",
           "advertisedValue": null,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
@@ -1666,35 +1666,35 @@
           "builder": "dr-horton",
           "advertisedValue": null,
           "incentiveType": "price-cut",
-          "lenderTied": false
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-11-19",
           "builder": "dr-horton",
           "advertisedValue": 10000,
           "incentiveType": "price-cut",
-          "lenderTied": false
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-11-19",
           "builder": "dr-horton",
           "advertisedValue": 5120,
           "incentiveType": "price-cut",
-          "lenderTied": false
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-11-19",
           "builder": "giddens-homes",
           "advertisedValue": 40000,
           "incentiveType": "upgrades",
-          "lenderTied": "unknown"
+          "lenderTied": false
         },
         {
           "date": "2026-11-19",
           "builder": "giddens-homes",
           "advertisedValue": null,
           "incentiveType": "upgrades",
-          "lenderTied": "unknown"
+          "lenderTied": false
         },
         {
           "date": "2026-11-19",
@@ -1784,14 +1784,14 @@
           "date": "2026-12-10",
           "builder": "terrata-homes",
           "advertisedValue": 25000,
-          "incentiveType": "credit-flex",
+          "incentiveType": "price-cut",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-12-10",
           "builder": "risewell-homes",
           "advertisedValue": 10000,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
@@ -1855,161 +1855,161 @@
           "builder": "dr-horton",
           "advertisedValue": 10000,
           "incentiveType": "price-cut",
-          "lenderTied": false
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-12-16",
           "builder": "terrata-homes",
           "advertisedValue": 207972,
-          "incentiveType": "credit-flex",
+          "incentiveType": "price-cut",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-12-16",
           "builder": "terrata-homes",
           "advertisedValue": 130150,
-          "incentiveType": "credit-flex",
+          "incentiveType": "price-cut",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-12-16",
           "builder": "terrata-homes",
           "advertisedValue": 95000,
-          "incentiveType": "credit-flex",
+          "incentiveType": "price-cut",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-12-16",
           "builder": "terrata-homes",
           "advertisedValue": 93674,
-          "incentiveType": "credit-flex",
+          "incentiveType": "price-cut",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-12-16",
           "builder": "terrata-homes",
           "advertisedValue": 86300,
-          "incentiveType": "credit-flex",
+          "incentiveType": "price-cut",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-12-16",
           "builder": "terrata-homes",
           "advertisedValue": 60385,
-          "incentiveType": "credit-flex",
+          "incentiveType": "price-cut",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-12-16",
           "builder": "terrata-homes",
           "advertisedValue": 39670,
-          "incentiveType": "credit-flex",
+          "incentiveType": "price-cut",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-12-16",
           "builder": "terrata-homes",
           "advertisedValue": 18600,
-          "incentiveType": "credit-flex",
+          "incentiveType": "price-cut",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-12-16",
           "builder": "risewell-homes",
           "advertisedValue": 25000,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-12-16",
           "builder": "pulte-homes",
           "advertisedValue": 127628,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-16",
           "builder": "pulte-homes",
           "advertisedValue": 121990,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-16",
           "builder": "pulte-homes",
           "advertisedValue": 105940,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-16",
           "builder": "pulte-homes",
           "advertisedValue": 105810,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-16",
           "builder": "pulte-homes",
           "advertisedValue": 66590,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-16",
           "builder": "pulte-homes",
           "advertisedValue": 56677,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-16",
           "builder": "pulte-homes",
           "advertisedValue": 55800,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-16",
           "builder": "pulte-homes",
           "advertisedValue": 51423,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-16",
           "builder": "pulte-homes",
           "advertisedValue": 45680,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-16",
           "builder": "pulte-homes",
           "advertisedValue": 35360,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-16",
           "builder": "pulte-homes",
           "advertisedValue": 33600,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-16",
           "builder": "pulte-homes",
           "advertisedValue": 32035,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-16",
           "builder": "dr-horton",
           "advertisedValue": 25000,
           "incentiveType": "price-cut",
-          "lenderTied": false
+          "lenderTied": "unknown"
         },
         {
           "date": "2026-12-16",
@@ -2064,351 +2064,365 @@
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 6500,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 48807,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 73003,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 23559,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 54721,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 3486,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 6984,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 7670,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 26130,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 20460,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 29040,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 55523,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 59140,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 8235,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 31310,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 35000,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 47560,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 50410,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 62604,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 21000,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 18670,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 59380,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 11990,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 27985,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 20380,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 4000,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 56001,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 69530,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 58080,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 19420,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 25000,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "ashton-woods",
           "advertisedValue": 20500,
-          "incentiveType": "price-cut",
-          "lenderTied": "unknown"
+          "incentiveType": "rate-special",
+          "lenderTied": true
+        },
+        {
+          "date": "2026-12-17",
+          "builder": "ashton-woods",
+          "advertisedValue": 26690,
+          "incentiveType": "rate-special",
+          "lenderTied": true
         },
         {
           "date": "2026-12-17",
           "builder": "risewell-homes",
           "advertisedValue": 65000,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-12-17",
           "builder": "risewell-homes",
           "advertisedValue": 1500,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-12-17",
           "builder": "risewell-homes",
           "advertisedValue": 2500,
-          "incentiveType": "price-cut",
+          "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
         {
           "date": "2026-12-17",
           "builder": "pulte-homes",
           "advertisedValue": 6000,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-17",
           "builder": "pulte-homes",
           "advertisedValue": 33600,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-17",
           "builder": "pulte-homes",
           "advertisedValue": 35360,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-17",
           "builder": "pulte-homes",
           "advertisedValue": 55800,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-17",
           "builder": "pulte-homes",
           "advertisedValue": 51423,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-17",
           "builder": "pulte-homes",
           "advertisedValue": 66590,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-17",
           "builder": "pulte-homes",
           "advertisedValue": 32035,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-17",
           "builder": "pulte-homes",
           "advertisedValue": 39195,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-17",
           "builder": "pulte-homes",
           "advertisedValue": 27915,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-17",
           "builder": "pulte-homes",
           "advertisedValue": 121990,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-17",
           "builder": "pulte-homes",
           "advertisedValue": 45680,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-17",
           "builder": "pulte-homes",
           "advertisedValue": 105810,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-17",
           "builder": "pulte-homes",
           "advertisedValue": 56677,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-17",
           "builder": "pulte-homes",
           "advertisedValue": 127628,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-17",
           "builder": "pulte-homes",
           "advertisedValue": 105940,
-          "incentiveType": "credit-flex",
-          "lenderTied": "unknown"
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-17",
+          "builder": "pulte-homes",
+          "advertisedValue": 2000,
+          "incentiveType": "price-cut",
+          "lenderTied": false
         },
         {
           "date": "2026-12-17",
@@ -2496,6 +2510,13 @@
         },
         {
           "date": "2026-12-17",
+          "builder": "milestone-community-builders",
+          "advertisedValue": 50009,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-17",
           "builder": "sitterle-homes",
           "advertisedValue": 20000,
           "incentiveType": "price-cut",
@@ -2526,6 +2547,13 @@
           "date": "2026-12-17",
           "builder": "megatel-homes",
           "advertisedValue": 10000,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-17",
+          "builder": "megatel-homes",
+          "advertisedValue": 12000,
           "incentiveType": "credit-flex",
           "lenderTied": "unknown"
         },
@@ -2580,6 +2608,384 @@
         },
         {
           "date": "2026-12-17",
+          "builder": "flintrock-builders",
+          "advertisedValue": 35000,
+          "incentiveType": "credit-flex",
+          "lenderTied": true
+        },
+        {
+          "date": "2026-12-17",
+          "builder": "flintrock-builders",
+          "advertisedValue": 40000,
+          "incentiveType": "credit-flex",
+          "lenderTied": true
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "terrata-homes",
+          "advertisedValue": 25000,
+          "incentiveType": "price-cut",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 207972,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 60385,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 57090,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 39670,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 61742,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 86300,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 47430,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 18600,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 177446,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 93674,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 165944,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 95000,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 94286,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 72848,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 230522,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 77815,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 141792,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 96524,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 99450,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 77770,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 41800,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 130150,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 1500,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "risewell-homes",
+          "advertisedValue": 65000,
+          "incentiveType": "credit-flex",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "pulte-homes",
+          "advertisedValue": 6000,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "pulte-homes",
+          "advertisedValue": 33600,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "pulte-homes",
+          "advertisedValue": 35360,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "pulte-homes",
+          "advertisedValue": 55800,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "pulte-homes",
+          "advertisedValue": 51423,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "pulte-homes",
+          "advertisedValue": 66590,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "pulte-homes",
+          "advertisedValue": 32035,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "pulte-homes",
+          "advertisedValue": 39195,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "pulte-homes",
+          "advertisedValue": 27915,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "pulte-homes",
+          "advertisedValue": 2000,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "pulte-homes",
+          "advertisedValue": 121990,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "pulte-homes",
+          "advertisedValue": 45680,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "pulte-homes",
+          "advertisedValue": 105810,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "pulte-homes",
+          "advertisedValue": 56677,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "pulte-homes",
+          "advertisedValue": 127628,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "milestone-community-builders",
+          "advertisedValue": 54418,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "milestone-community-builders",
+          "advertisedValue": 15000,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "milestone-community-builders",
+          "advertisedValue": 50009,
+          "incentiveType": "price-cut",
+          "lenderTied": false
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "dr-horton",
+          "advertisedValue": 12500,
+          "incentiveType": "price-cut",
+          "lenderTied": "unknown"
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "flintrock-builders",
+          "advertisedValue": 50000,
+          "incentiveType": "credit-flex",
+          "lenderTied": true
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "flintrock-builders",
+          "advertisedValue": 45000,
+          "incentiveType": "credit-flex",
+          "lenderTied": true
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "flintrock-builders",
+          "advertisedValue": 40000,
+          "incentiveType": "credit-flex",
+          "lenderTied": true
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "flintrock-builders",
+          "advertisedValue": 30000,
+          "incentiveType": "credit-flex",
+          "lenderTied": true
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "flintrock-builders",
+          "advertisedValue": 45000,
+          "incentiveType": "credit-flex",
+          "lenderTied": true
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "flintrock-builders",
+          "advertisedValue": 50000,
+          "incentiveType": "credit-flex",
+          "lenderTied": true
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "flintrock-builders",
+          "advertisedValue": 45000,
+          "incentiveType": "credit-flex",
+          "lenderTied": true
+        },
+        {
+          "date": "2026-12-18",
+          "builder": "flintrock-builders",
+          "advertisedValue": 50000,
+          "incentiveType": "credit-flex",
+          "lenderTied": true
+        },
+        {
+          "date": "2026-12-18",
           "builder": "flintrock-builders",
           "advertisedValue": 35000,
           "incentiveType": "credit-flex",
