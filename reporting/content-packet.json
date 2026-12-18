@@ -1,16 +1,16 @@
 {
   "schema": "nhd-content-packet-v1",
-  "sweepId": "2026-12-18T10:36:48-06:00-AM",
-  "generatedAt": "2026-12-18T10:36:48-06:00",
+  "sweepId": "2026-12-18T16:41:30-06:00-PM",
+  "generatedAt": "2026-12-18T16:41:30-06:00",
   "facts": {
     "score": 72,
     "band": "High",
-    "scoreDelta": 2,
+    "scoreDelta": 0,
     "concessionIndex": 23500,
     "offersLive": 56,
     "buildersLive": 35,
     "expired": 17,
-    "rateDaily": 7.33,
+    "rateDaily": 7.37,
     "ratePmmsWeekly": 7.15
   },
   "changes": {
@@ -36,7 +36,7 @@
     ],
     "deadlinesNext7d": []
   },
-  "interpretation": "Movement this sweep: 1 new offer (Stylecraft Homes), 9 improved, 3 reduced. Market-wide score up 2 (within model noise).",
+  "interpretation": "Movement this sweep: 1 new offer (Stylecraft Homes), 9 improved, 3 reduced. Market-wide score unchanged.",
   "buyerAction": "No hard deadline inside seven days. Use the window to compare delivered prices, not headline credits.",
   "affectedSegments": [
     "no segment needs to act on today’s sweep"
@@ -49,5 +49,5 @@
     "reporting/rate-benchmark.json",
     "reporting/pmms.json"
   ],
-  "publishRecommendation": "publish-broadly"
+  "publishRecommendation": "publish-watchlists"
 }
