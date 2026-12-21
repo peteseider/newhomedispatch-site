@@ -1,8 +1,8 @@
 {
   "schema": "nhd-sweep-latest-v1",
-  "ranAt": "2026-12-21T09:24:37-06:00",
-  "ranAtLabel": "Dec 21, 2026 · 09:24 AM CT",
-  "slot": "AM",
+  "ranAt": "2026-12-21T16:41:32-06:00",
+  "ranAtLabel": "Dec 21, 2026 · 04:41 PM CT",
+  "slot": "PM",
   "index": 23500,
   "offers": 68,
   "builders": 43,
