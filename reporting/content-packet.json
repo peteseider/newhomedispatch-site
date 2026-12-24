@@ -1,7 +1,7 @@
 {
   "schema": "nhd-content-packet-v1",
-  "sweepId": "2026-12-23T16:41:32-06:00-PM",
-  "generatedAt": "2026-12-23T16:41:32-06:00",
+  "sweepId": "2026-12-24T08:02:26-06:00-AM",
+  "generatedAt": "2026-12-24T08:02:26-06:00",
   "facts": {
     "score": 72,
     "band": "High",
@@ -18,12 +18,29 @@
     "newOffers": [],
     "improved": [],
     "reduced": [],
-    "deadlinesNext7d": []
+    "deadlinesNext7d": [
+      {
+        "builder": "KB Home",
+        "deadline": "2026-12-31",
+        "offer": "closing-costs $5000"
+      },
+      {
+        "builder": "Risewell Homes (formerly Landsea)",
+        "deadline": "2026-12-31",
+        "offer": "credit-flex $2500"
+      },
+      {
+        "builder": "MileStone Community Builders",
+        "deadline": "2026-12-31",
+        "offer": "price-cut $55000"
+      }
+    ]
   },
   "interpretation": "No material change since the prior sweep. Builders are holding their advertised positions; stability is information, not a gap.",
-  "buyerAction": "No hard deadline inside seven days. Use the window to compare delivered prices, not headline credits.",
+  "buyerAction": "Nearest advertised deadline: KB Home (2026-12-31). If that builder is on your list, get the current terms in writing today.",
   "affectedSegments": [
-    "no segment needs to act on today’s sweep"
+    "buyers considering: KB Home, Risewell Homes (formerly Landsea), MileStone Community Builders",
+    "buyers purchasing within 30 days"
   ],
   "confidence": "All figures builder-advertised and re-verified on builder sites this sweep; nothing field-verified is claimed.",
   "sources": [
