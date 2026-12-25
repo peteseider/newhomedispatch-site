@@ -2,7 +2,7 @@
   "schema": "nhd-earnings-tape-v1",
   "metric": "Public builder quarterly revenue, gross profit, gross margin (consolidated national, SEC XBRL)",
   "source": "https://data.sec.gov (EDGAR XBRL)",
-  "lastUpdated": "2026-12-24T17:56:07.040Z",
+  "lastUpdated": "2026-12-25T17:56:32.585Z",
   "builders": {
     "dr-horton": {
       "cik": "0000882184",
