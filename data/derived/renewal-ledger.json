@@ -1,9 +1,9 @@
 {
   "schema": "nhd-renewal-ledger-v1",
   "metric": "Deadline offers that renew, persist past expiry, or extend (observed behavior, not intent)",
-  "lastUpdated": "2026-12-26T22:41:55.177Z",
-  "runKey": "2026-12-26-PM",
-  "observationRuns": 335,
+  "lastUpdated": "2026-12-27T14:02:50.213Z",
+  "runKey": "2026-12-27-AM",
+  "observationRuns": 336,
   "currentlyExpiredButDisplayed": [
     {
       "id": "inc222",
@@ -17,7 +17,7 @@
       "builder": "risewell-homes",
       "community": "",
       "expires": "12/31/2026",
-      "daysPast": -5
+      "daysPast": -4
     },
     {
       "id": "inc311",
@@ -138,7 +138,7 @@
     },
     "del-webb": {
       "deadlineExtensions": 0,
-      "expiredButDisplayedObservations": 306,
+      "expiredButDisplayedObservations": 307,
       "deadlinesSet": 0,
       "offersTracked": 7
     },
@@ -198,7 +198,7 @@
     },
     "united-built-homes": {
       "deadlineExtensions": 4,
-      "expiredButDisplayedObservations": 25,
+      "expiredButDisplayedObservations": 26,
       "deadlinesSet": 0,
       "offersTracked": 3
     },
@@ -300,7 +300,7 @@
     },
     "risewell-homes": {
       "deadlineExtensions": 2,
-      "expiredButDisplayedObservations": 17,
+      "expiredButDisplayedObservations": 18,
       "deadlinesSet": 1,
       "offersTracked": 1
     },
