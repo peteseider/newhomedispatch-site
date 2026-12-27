@@ -1,7 +1,7 @@
 {
   "schema": "nhd-builder-pressure-index-v0.1",
   "metric": "Builder Pressure Index: observed motivation signals per builder (0-100)",
-  "lastUpdated": "2026-12-26T16:58:44.683Z",
+  "lastUpdated": "2026-12-27T17:30:28.205Z",
   "mature": true,
   "maturityNote": "Publish externally only when mature=true (28+ days of twice-daily event log). Until then this is an internal read.",
   "weights": "v0.1 equal-weights across live components; components with no data are excluded, never imputed.",
@@ -37,17 +37,17 @@
     },
     {
       "builder": "dr-horton",
-      "score": 93,
+      "score": 94,
       "components": {
         "depth": 100,
         "urgency": 100,
         "churn": 94,
-        "fiscal": 93,
+        "fiscal": 96,
         "strings": 80
       },
       "liveComponents": 5,
       "offersTracked": 5,
-      "daysToFiscalQuarterEnd": 3
+      "daysToFiscalQuarterEnd": 2
     },
     {
       "builder": "united-built-homes",
@@ -148,6 +148,20 @@
       "daysToFiscalQuarterEnd": null
     },
     {
+      "builder": "mi-homes",
+      "score": 71,
+      "components": {
+        "depth": null,
+        "urgency": 20,
+        "churn": null,
+        "fiscal": 93,
+        "strings": 100
+      },
+      "liveComponents": 3,
+      "offersTracked": 2,
+      "daysToFiscalQuarterEnd": 3
+    },
+    {
       "builder": "del-webb",
       "score": 70,
       "components": {
@@ -160,20 +174,6 @@
       "liveComponents": 4,
       "offersTracked": 3,
       "daysToFiscalQuarterEnd": null
-    },
-    {
-      "builder": "mi-homes",
-      "score": 70,
-      "components": {
-        "depth": null,
-        "urgency": 20,
-        "churn": null,
-        "fiscal": 91,
-        "strings": 100
-      },
-      "liveComponents": 3,
-      "offersTracked": 2,
-      "daysToFiscalQuarterEnd": 4
     },
     {
       "builder": "flintrock-builders",
@@ -190,6 +190,20 @@
       "daysToFiscalQuarterEnd": null
     },
     {
+      "builder": "tri-pointe",
+      "score": 68,
+      "components": {
+        "depth": 100,
+        "urgency": 0,
+        "churn": 96,
+        "fiscal": 93,
+        "strings": 50
+      },
+      "liveComponents": 5,
+      "offersTracked": 2,
+      "daysToFiscalQuarterEnd": 3
+    },
+    {
       "builder": "brookfield",
       "score": 67,
       "components": {
@@ -204,32 +218,18 @@
       "daysToFiscalQuarterEnd": null
     },
     {
-      "builder": "tri-pointe",
-      "score": 67,
-      "components": {
-        "depth": 100,
-        "urgency": 0,
-        "churn": 96,
-        "fiscal": 91,
-        "strings": 50
-      },
-      "liveComponents": 5,
-      "offersTracked": 2,
-      "daysToFiscalQuarterEnd": 4
-    },
-    {
       "builder": "pulte-homes",
       "score": 65,
       "components": {
         "depth": 83,
         "urgency": 50,
         "churn": 100,
-        "fiscal": 91,
+        "fiscal": 93,
         "strings": 0
       },
       "liveComponents": 5,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 4
+      "daysToFiscalQuarterEnd": 3
     },
     {
       "builder": "meritage",
@@ -238,12 +238,12 @@
         "depth": null,
         "urgency": 0,
         "churn": null,
-        "fiscal": 91,
+        "fiscal": 93,
         "strings": 100
       },
       "liveComponents": 3,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 4
+      "daysToFiscalQuarterEnd": 3
     },
     {
       "builder": "centex",
@@ -252,12 +252,12 @@
         "depth": null,
         "urgency": 0,
         "churn": null,
-        "fiscal": 91,
+        "fiscal": 93,
         "strings": 100
       },
       "liveComponents": 3,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 4
+      "daysToFiscalQuarterEnd": 3
     },
     {
       "builder": "kb-home",
@@ -271,7 +271,7 @@
       },
       "liveComponents": 5,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 65
+      "daysToFiscalQuarterEnd": 64
     },
     {
       "builder": "pacesetter",
@@ -359,17 +359,17 @@
     },
     {
       "builder": "toll-brothers",
-      "score": 54,
+      "score": 55,
       "components": {
         "depth": null,
         "urgency": 40,
         "churn": null,
-        "fiscal": 22,
+        "fiscal": 24,
         "strings": 100
       },
       "liveComponents": 3,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 35
+      "daysToFiscalQuarterEnd": 34
     },
     {
       "builder": "sitterle-homes",
@@ -485,17 +485,17 @@
     },
     {
       "builder": "century-communities",
-      "score": 38,
+      "score": 39,
       "components": {
         "depth": 0,
         "urgency": 0,
         "churn": 0,
-        "fiscal": 91,
+        "fiscal": 93,
         "strings": 100
       },
       "liveComponents": 5,
       "offersTracked": 2,
-      "daysToFiscalQuarterEnd": 4
+      "daysToFiscalQuarterEnd": 3
     },
     {
       "builder": "giddens-homes",
@@ -579,7 +579,7 @@
       },
       "liveComponents": 3,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 65
+      "daysToFiscalQuarterEnd": 64
     },
     {
       "builder": "tilson-homes",
