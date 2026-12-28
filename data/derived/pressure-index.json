@@ -1,7 +1,7 @@
 {
   "schema": "nhd-builder-pressure-index-v0.1",
   "metric": "Builder Pressure Index: observed motivation signals per builder (0-100)",
-  "lastUpdated": "2026-12-27T17:30:28.205Z",
+  "lastUpdated": "2026-12-28T21:41:45.256Z",
   "mature": true,
   "maturityNote": "Publish externally only when mature=true (28+ days of twice-daily event log). Until then this is an internal read.",
   "weights": "v0.1 equal-weights across live components; components with no data are excluded, never imputed.",
@@ -42,12 +42,12 @@
         "depth": 100,
         "urgency": 100,
         "churn": 94,
-        "fiscal": 96,
+        "fiscal": 98,
         "strings": 80
       },
       "liveComponents": 5,
       "offersTracked": 5,
-      "daysToFiscalQuarterEnd": 2
+      "daysToFiscalQuarterEnd": 1
     },
     {
       "builder": "united-built-homes",
@@ -149,17 +149,17 @@
     },
     {
       "builder": "mi-homes",
-      "score": 71,
+      "score": 72,
       "components": {
         "depth": null,
         "urgency": 20,
         "churn": null,
-        "fiscal": 93,
+        "fiscal": 96,
         "strings": 100
       },
       "liveComponents": 3,
       "offersTracked": 2,
-      "daysToFiscalQuarterEnd": 3
+      "daysToFiscalQuarterEnd": 2
     },
     {
       "builder": "del-webb",
@@ -196,12 +196,12 @@
         "depth": 100,
         "urgency": 0,
         "churn": 96,
-        "fiscal": 93,
+        "fiscal": 96,
         "strings": 50
       },
       "liveComponents": 5,
       "offersTracked": 2,
-      "daysToFiscalQuarterEnd": 3
+      "daysToFiscalQuarterEnd": 2
     },
     {
       "builder": "brookfield",
@@ -219,45 +219,45 @@
     },
     {
       "builder": "pulte-homes",
-      "score": 65,
+      "score": 66,
       "components": {
         "depth": 83,
         "urgency": 50,
         "churn": 100,
-        "fiscal": 93,
+        "fiscal": 96,
         "strings": 0
       },
       "liveComponents": 5,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 3
+      "daysToFiscalQuarterEnd": 2
     },
     {
       "builder": "meritage",
-      "score": 64,
+      "score": 65,
       "components": {
         "depth": null,
         "urgency": 0,
         "churn": null,
-        "fiscal": 93,
+        "fiscal": 96,
         "strings": 100
       },
       "liveComponents": 3,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 3
+      "daysToFiscalQuarterEnd": 2
     },
     {
       "builder": "centex",
-      "score": 64,
+      "score": 65,
       "components": {
         "depth": null,
         "urgency": 0,
         "churn": null,
-        "fiscal": 93,
+        "fiscal": 96,
         "strings": 100
       },
       "liveComponents": 3,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 3
+      "daysToFiscalQuarterEnd": 2
     },
     {
       "builder": "kb-home",
@@ -271,7 +271,7 @@
       },
       "liveComponents": 5,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 64
+      "daysToFiscalQuarterEnd": 63
     },
     {
       "builder": "pacesetter",
@@ -344,6 +344,20 @@
       "daysToFiscalQuarterEnd": null
     },
     {
+      "builder": "toll-brothers",
+      "score": 56,
+      "components": {
+        "depth": null,
+        "urgency": 40,
+        "churn": null,
+        "fiscal": 27,
+        "strings": 100
+      },
+      "liveComponents": 3,
+      "offersTracked": 1,
+      "daysToFiscalQuarterEnd": 33
+    },
+    {
       "builder": "coventry",
       "score": 55,
       "components": {
@@ -356,20 +370,6 @@
       "liveComponents": 4,
       "offersTracked": 4,
       "daysToFiscalQuarterEnd": null
-    },
-    {
-      "builder": "toll-brothers",
-      "score": 55,
-      "components": {
-        "depth": null,
-        "urgency": 40,
-        "churn": null,
-        "fiscal": 24,
-        "strings": 100
-      },
-      "liveComponents": 3,
-      "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 34
     },
     {
       "builder": "sitterle-homes",
@@ -490,12 +490,12 @@
         "depth": 0,
         "urgency": 0,
         "churn": 0,
-        "fiscal": 93,
+        "fiscal": 96,
         "strings": 100
       },
       "liveComponents": 5,
       "offersTracked": 2,
-      "daysToFiscalQuarterEnd": 3
+      "daysToFiscalQuarterEnd": 2
     },
     {
       "builder": "giddens-homes",
@@ -579,7 +579,7 @@
       },
       "liveComponents": 3,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 64
+      "daysToFiscalQuarterEnd": 63
     },
     {
       "builder": "tilson-homes",
