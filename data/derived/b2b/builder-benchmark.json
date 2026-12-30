@@ -2,7 +2,7 @@
   "schema": "nhd-builder-benchmark-v1",
   "product": "NHD Builder Benchmark (B2B product 1)",
   "disclosure": "Independent analytics derived from publicly advertised offers. Benchmark subscribers have no influence on New Home Dispatch editorial coverage. Sample sizes are labeled; verify all figures with the builder before acting.",
-  "generated": "2026-12-29T19:10:05.916Z",
+  "generated": "2026-12-30T18:43:32.619Z",
   "sample": {
     "verifiedOffers": 68,
     "builders": 43,
@@ -137,7 +137,7 @@
       "bestAdvertisedRate": null,
       "lenderTiedShare": 0.33,
       "deadlineExtensions": 0,
-      "expiredButDisplayed": 312,
+      "expiredButDisplayed": 314,
       "percentiles": {
         "incentiveDepth": 81,
         "rateAggressiveness": null
@@ -407,7 +407,7 @@
       "bestAdvertisedRate": null,
       "lenderTiedShare": 1,
       "deadlineExtensions": 4,
-      "expiredButDisplayed": 31,
+      "expiredButDisplayed": 33,
       "percentiles": {
         "incentiveDepth": 36,
         "rateAggressiveness": null
@@ -467,7 +467,7 @@
       "bestAdvertisedRate": null,
       "lenderTiedShare": 1,
       "deadlineExtensions": 2,
-      "expiredButDisplayed": 23,
+      "expiredButDisplayed": 25,
       "percentiles": {
         "incentiveDepth": 29,
         "rateAggressiveness": null
@@ -657,60 +657,6 @@
   ],
   "weeklyMoves": [
     {
-      "t": "2026-12-23T14:02:48.186Z",
-      "runKey": "2026-12-23-AM",
-      "type": "expired_but_displayed",
-      "id": "inc222",
-      "builder": "united-built-homes",
-      "community": "",
-      "expires": "\"available for a limited number of new home starts\" (no date given)"
-    },
-    {
-      "t": "2026-12-23T14:02:48.186Z",
-      "runKey": "2026-12-23-AM",
-      "type": "expired_but_displayed",
-      "id": "inc236",
-      "builder": "risewell-homes",
-      "community": "",
-      "expires": "12/31/2026"
-    },
-    {
-      "t": "2026-12-23T14:02:48.186Z",
-      "runKey": "2026-12-23-AM",
-      "type": "expired_but_displayed",
-      "id": "inc311",
-      "builder": "del-webb",
-      "community": "",
-      "expires": "06/28/25-07/31/2025"
-    },
-    {
-      "t": "2026-12-23T18:27:01.045Z",
-      "runKey": "2026-12-23-PM",
-      "type": "expired_but_displayed",
-      "id": "inc222",
-      "builder": "united-built-homes",
-      "community": "",
-      "expires": "\"available for a limited number of new home starts\" (no date given)"
-    },
-    {
-      "t": "2026-12-23T18:27:01.045Z",
-      "runKey": "2026-12-23-PM",
-      "type": "expired_but_displayed",
-      "id": "inc236",
-      "builder": "risewell-homes",
-      "community": "",
-      "expires": "12/31/2026"
-    },
-    {
-      "t": "2026-12-23T18:27:01.045Z",
-      "runKey": "2026-12-23-PM",
-      "type": "expired_but_displayed",
-      "id": "inc311",
-      "builder": "del-webb",
-      "community": "",
-      "expires": "06/28/25-07/31/2025"
-    },
-    {
       "t": "2026-12-24T14:02:47.738Z",
       "runKey": "2026-12-24-AM",
       "type": "expired_but_displayed",
@@ -1028,6 +974,60 @@
     {
       "t": "2026-12-29T18:26:53.154Z",
       "runKey": "2026-12-29-PM",
+      "type": "expired_but_displayed",
+      "id": "inc311",
+      "builder": "del-webb",
+      "community": "",
+      "expires": "06/28/25-07/31/2025"
+    },
+    {
+      "t": "2026-12-30T14:03:23.745Z",
+      "runKey": "2026-12-30-AM",
+      "type": "expired_but_displayed",
+      "id": "inc222",
+      "builder": "united-built-homes",
+      "community": "",
+      "expires": "\"available for a limited number of new home starts\" (no date given)"
+    },
+    {
+      "t": "2026-12-30T14:03:23.745Z",
+      "runKey": "2026-12-30-AM",
+      "type": "expired_but_displayed",
+      "id": "inc236",
+      "builder": "risewell-homes",
+      "community": "",
+      "expires": "12/31/2026"
+    },
+    {
+      "t": "2026-12-30T14:03:23.745Z",
+      "runKey": "2026-12-30-AM",
+      "type": "expired_but_displayed",
+      "id": "inc311",
+      "builder": "del-webb",
+      "community": "",
+      "expires": "06/28/25-07/31/2025"
+    },
+    {
+      "t": "2026-12-30T18:27:18.590Z",
+      "runKey": "2026-12-30-PM",
+      "type": "expired_but_displayed",
+      "id": "inc222",
+      "builder": "united-built-homes",
+      "community": "",
+      "expires": "\"available for a limited number of new home starts\" (no date given)"
+    },
+    {
+      "t": "2026-12-30T18:27:18.590Z",
+      "runKey": "2026-12-30-PM",
+      "type": "expired_but_displayed",
+      "id": "inc236",
+      "builder": "risewell-homes",
+      "community": "",
+      "expires": "12/31/2026"
+    },
+    {
+      "t": "2026-12-30T18:27:18.590Z",
+      "runKey": "2026-12-30-PM",
       "type": "expired_but_displayed",
       "id": "inc311",
       "builder": "del-webb",
