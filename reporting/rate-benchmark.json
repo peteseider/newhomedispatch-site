@@ -2,14 +2,10 @@
   "schema": "nhd-rate-benchmark-v1",
   "note": "Daily 30 year fixed benchmark. Refreshed automatically by scripts/sweep.mjs each sweep; falls back to the last good reading if the source cannot be parsed.",
   "rate30yr": 7.51,
-  "asOf": "2026-12-31",
-  "asOfLabel": "Dec 31, 2026",
+  "asOf": "2027-01-01",
+  "asOfLabel": "Jan 1, 2027",
   "source": "Mortgage News Daily",
   "history": [
-    {
-      "date": "2026-10-03",
-      "rate": 7.57
-    },
     {
       "date": "2026-10-04",
       "rate": 7.57
@@ -364,6 +360,10 @@
     },
     {
       "date": "2026-12-31",
+      "rate": 7.51
+    },
+    {
+      "date": "2027-01-01",
       "rate": 7.51
     }
   ]
