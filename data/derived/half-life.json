@@ -1,7 +1,7 @@
 {
   "schema": "nhd-incentive-half-life-v1",
   "metric": "Median days an advertised offer survives unchanged (offer persistence)",
-  "lastUpdated": "2027-01-01T18:27:04.273Z",
+  "lastUpdated": "2027-01-01T22:41:37.820Z",
   "runKey": "2027-01-01-PM",
   "mature": true,
   "maturityNote": null,
