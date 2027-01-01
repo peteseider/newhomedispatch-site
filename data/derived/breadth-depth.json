@@ -2577,7 +2577,15 @@
       "verifiedOffers": 105,
       "depthMedianUSD": 25000,
       "lenderTiedShare": 0.75
+    },
+    {
+      "t": "2027-01-01T14:03:07.767Z",
+      "runKey": "2027-01-01-AM",
+      "breadthBuilders": 34,
+      "verifiedOffers": 105,
+      "depthMedianUSD": 25000,
+      "lenderTiedShare": 0.75
     }
   ],
-  "lastUpdated": "2026-12-31T22:41:41.200Z"
+  "lastUpdated": "2027-01-01T14:03:07.767Z"
 }
