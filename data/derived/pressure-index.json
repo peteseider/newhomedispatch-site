@@ -1,7 +1,7 @@
 {
   "schema": "nhd-builder-pressure-index-v0.1",
   "metric": "Builder Pressure Index: observed motivation signals per builder (0-100)",
-  "lastUpdated": "2026-12-31T19:01:39.586Z",
+  "lastUpdated": "2027-01-01T19:03:45.834Z",
   "mature": true,
   "maturityNote": "Publish externally only when mature=true (28+ days of twice-daily event log). Until then this is an internal read.",
   "weights": "v0.1 equal-weights across live components; components with no data are excluded, never imputed.",
@@ -34,20 +34,6 @@
       "liveComponents": 4,
       "offersTracked": 1,
       "daysToFiscalQuarterEnd": null
-    },
-    {
-      "builder": "dr-horton",
-      "score": 95,
-      "components": {
-        "depth": 100,
-        "urgency": 100,
-        "churn": 94,
-        "fiscal": 100,
-        "strings": 80
-      },
-      "liveComponents": 5,
-      "offersTracked": 5,
-      "daysToFiscalQuarterEnd": -2
     },
     {
       "builder": "united-built-homes",
@@ -104,6 +90,20 @@
       "liveComponents": 4,
       "offersTracked": 1,
       "daysToFiscalQuarterEnd": null
+    },
+    {
+      "builder": "dr-horton",
+      "score": 75,
+      "components": {
+        "depth": 100,
+        "urgency": 100,
+        "churn": 94,
+        "fiscal": 0,
+        "strings": 80
+      },
+      "liveComponents": 5,
+      "offersTracked": 5,
+      "daysToFiscalQuarterEnd": 87
     },
     {
       "builder": "blackburn-homes",
@@ -201,7 +201,7 @@
       },
       "liveComponents": 5,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 60
+      "daysToFiscalQuarterEnd": 59
     },
     {
       "builder": "pacesetter",
@@ -275,17 +275,17 @@
     },
     {
       "builder": "toll-brothers",
-      "score": 58,
+      "score": 59,
       "components": {
         "depth": null,
         "urgency": 40,
         "churn": null,
-        "fiscal": 33,
+        "fiscal": 36,
         "strings": 100
       },
       "liveComponents": 3,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 30
+      "daysToFiscalQuarterEnd": 29
     },
     {
       "builder": "coventry",
@@ -425,7 +425,7 @@
       },
       "liveComponents": 5,
       "offersTracked": 2,
-      "daysToFiscalQuarterEnd": 89
+      "daysToFiscalQuarterEnd": 88
     },
     {
       "builder": "pulte-homes",
@@ -439,7 +439,7 @@
       },
       "liveComponents": 5,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 89
+      "daysToFiscalQuarterEnd": 88
     },
     {
       "builder": "mi-homes",
@@ -453,7 +453,7 @@
       },
       "liveComponents": 3,
       "offersTracked": 2,
-      "daysToFiscalQuarterEnd": 89
+      "daysToFiscalQuarterEnd": 88
     },
     {
       "builder": "giddens-homes",
@@ -495,7 +495,7 @@
       },
       "liveComponents": 3,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 89
+      "daysToFiscalQuarterEnd": 88
     },
     {
       "builder": "starlight-homes",
@@ -551,7 +551,7 @@
       },
       "liveComponents": 3,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 89
+      "daysToFiscalQuarterEnd": 88
     },
     {
       "builder": "century-communities",
@@ -565,7 +565,7 @@
       },
       "liveComponents": 5,
       "offersTracked": 2,
-      "daysToFiscalQuarterEnd": 89
+      "daysToFiscalQuarterEnd": 88
     },
     {
       "builder": "lennar",
@@ -579,7 +579,7 @@
       },
       "liveComponents": 3,
       "offersTracked": 1,
-      "daysToFiscalQuarterEnd": 60
+      "daysToFiscalQuarterEnd": 59
     },
     {
       "builder": "tilson-homes",
